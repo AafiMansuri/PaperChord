@@ -1,0 +1,3002 @@
+[
+  {
+    "input": "generate chords: trap style, silky feeling",
+    "output": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Atmospheric trap with ii-vi movement"
+    }
+  },
+  {
+    "input": "generate chords: I want dark popular music chords",
+    "output": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Building energy pop progression"
+    }
+  },
+  {
+    "input": "generate chords: major rnb with soulful mood",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Gospel-influenced R&B turnaround"
+    }
+  },
+  {
+    "input": "generate chords: create a happy soul progression",
+    "output": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis"
+    }
+  },
+  {
+    "input": "generate chords: brooding rnb in minor",
+    "output": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Sultry R&B with natural minor v"
+    }
+  },
+  {
+    "input": "generate chords: generate bouncy trap beat chords",
+    "output": "I vi I vi",
+    "metadata": {
+      "pattern_id": "trap_major_bouncy_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Bouncy trap alternating major-minor"
+    }
+  },
+  {
+    "input": "generate chords: minor pop with dancefloor mood",
+    "output": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove"
+    }
+  },
+  {
+    "input": "generate chords: write a rnb that sounds cheerful",
+    "output": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with strong tonic resolution"
+    }
+  },
+  {
+    "input": "generate chords: I want happy pop music chords",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Jazz-influenced pop progression"
+    }
+  },
+  {
+    "input": "generate chords: major trap with dreamy mood",
+    "output": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Atmospheric trap with ii-vi movement"
+    }
+  },
+  {
+    "input": "generate chords: looking for bright trap music vibes",
+    "output": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Atmospheric trap with ii-vi movement"
+    }
+  },
+  {
+    "input": "generate chords: can you make a happy rnb",
+    "output": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Smooth R&B with major III resolution"
+    }
+  },
+  {
+    "input": "generate chords: positive pop in major",
+    "output": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Emotional pop with iii color"
+    }
+  },
+  {
+    "input": "generate chords: trap style, menacing feeling",
+    "output": "i ii\u00b0 v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Jazz-influenced trap"
+    }
+  },
+  {
+    "input": "generate chords: I want cheerful trap chords",
+    "output": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Classic trap with resolution"
+    }
+  },
+  {
+    "input": "generate chords: make a chill major trap beat",
+    "output": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Two-chord bounce trap"
+    }
+  },
+  {
+    "input": "generate chords: I want silky trap style chords",
+    "output": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Smooth drill progression"
+    }
+  },
+  {
+    "input": "generate chords: I need a happy popular music",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Jazz-influenced pop progression"
+    }
+  },
+  {
+    "input": "generate chords: spacey neo-soul beat please",
+    "output": "VI v i VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_lifted_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "R&B starting on VI"
+    }
+  },
+  {
+    "input": "generate chords: pop chords",
+    "output": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Anthemic pop with major-heavy progression"
+    }
+  },
+  {
+    "input": "generate chords: give me something deep for pop music",
+    "output": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement"
+    }
+  },
+  {
+    "input": "generate chords: create a classic pop music progression",
+    "output": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "The 'four chord song' - timeless pop progression"
+    }
+  },
+  {
+    "input": "generate chords: I need a vintage rnb",
+    "output": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Classic soul with iii chord color"
+    }
+  },
+  {
+    "input": "generate chords: major trap with crossover mood",
+    "output": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Pop-trap crossover progression"
+    }
+  },
+  {
+    "input": "generate chords: trap: silky, minor",
+    "output": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Smooth drill progression"
+    }
+  },
+  {
+    "input": "generate chords: create a spacey trap music progression",
+    "output": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Two-chord bounce trap"
+    }
+  },
+  {
+    "input": "generate chords: looking for mellow neo-soul vibes",
+    "output": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_modern_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Modern R&B progression with smooth movement"
+    }
+  },
+  {
+    "input": "generate chords: I need a silky soul",
+    "output": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with repeated iii color tone"
+    }
+  },
+  {
+    "input": "generate chords: trap minor progression",
+    "output": "i iv i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_dark_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Dark trap with subdominant tension"
+    }
+  },
+  {
+    "input": "generate chords: pop chords",
+    "output": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Pop starting on IV for lift"
+    }
+  },
+  {
+    "input": "generate chords: trap chords",
+    "output": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Lifted trap starting on IV"
+    }
+  },
+  {
+    "input": "generate chords: rnb",
+    "output": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Gospel-influenced resolution to tonic"
+    }
+  },
+  {
+    "input": "generate chords: give me something church for r&b",
+    "output": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Gospel-influenced resolution to tonic"
+    }
+  },
+  {
+    "input": "generate chords: I need a happy trap production",
+    "output": "i VII iv iv",
+    "metadata": {
+      "pattern_id": "trap_minor_aggressive_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Aggressive trap with doubled iv ending"
+    }
+  },
+  {
+    "input": "generate chords: pop minor progression",
+    "output": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove"
+    }
+  },
+  {
+    "input": "generate chords: passionate trap in minor",
+    "output": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Minimal two-chord trap oscillation"
+    }
+  },
+  {
+    "input": "generate chords: cheerful trap production beat please",
+    "output": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Dark trap in major - starts on vi"
+    }
+  },
+  {
+    "input": "generate chords: make trap",
+    "output": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Smooth drill progression"
+    }
+  },
+  {
+    "input": "generate chords: create a smooth trap music progression",
+    "output": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Pop-trap crossover progression"
+    }
+  },
+  {
+    "input": "generate chords: generate silky pop chords",
+    "output": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet"
+    }
+  },
+  {
+    "input": "generate chords: make a silky major trap music",
+    "output": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Pop-trap crossover progression"
+    }
+  },
+  {
+    "input": "generate chords: evolving trap in major",
+    "output": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Building resolution trap"
+    }
+  },
+  {
+    "input": "generate chords: pop style, silky feeling",
+    "output": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Pop starting on IV for lift"
+    }
+  },
+  {
+    "input": "generate chords: pop",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dramatic pop with descending motion"
+    }
+  },
+  {
+    "input": "generate chords: timeless pop in major",
+    "output": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "The 'four chord song' - timeless pop progression"
+    }
+  },
+  {
+    "input": "generate chords: looking for deep pop song vibes",
+    "output": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Emotional pop with iii color"
+    }
+  },
+  {
+    "input": "generate chords: create a dreamy rnb progression",
+    "output": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with repeated iii color tone"
+    }
+  },
+  {
+    "input": "generate chords: pop major progression",
+    "output": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel"
+    }
+  },
+  {
+    "input": "generate chords: write a rhythm and blues that sounds groovy",
+    "output": "vi V IV V",
+    "metadata": {
+      "pattern_id": "rnb_major_groove_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Groovy R&B with V-IV-V movement"
+    }
+  },
+  {
+    "input": "generate chords: trap: sinister, major",
+    "output": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Minor start with major resolution"
+    }
+  },
+  {
+    "input": "generate chords: rnb chords",
+    "output": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Smooth R&B with iii passing chord"
+    }
+  },
+  {
+    "input": "generate chords: positive pop beat please",
+    "output": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Smooth pop with ii-V movement"
+    }
+  },
+  {
+    "input": "generate chords: make a tender minor popular music",
+    "output": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement"
+    }
+  },
+  {
+    "input": "generate chords: create a chill pop style progression",
+    "output": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Simple effective pop pattern"
+    }
+  },
+  {
+    "input": "generate chords: major rnb with uplifting mood",
+    "output": "I V vi iii",
+    "metadata": {
+      "pattern_id": "rnb_major_descending_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Descending R&B progression"
+    }
+  },
+  {
+    "input": "generate chords: pop minor progression",
+    "output": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Alternative pop starting on VII"
+    }
+  },
+  {
+    "input": "generate chords: ominous pop in minor",
+    "output": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Classic minor pop progression"
+    }
+  },
+  {
+    "input": "generate chords: generate cheerful pop style chords",
+    "output": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Modern pop progression"
+    }
+  },
+  {
+    "input": "generate chords: moving pop in major",
+    "output": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Emotional pop with iii color"
+    }
+  },
+  {
+    "input": "generate chords: create a heartfelt trap music progression",
+    "output": "i ii\u00b0 v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Jazz-influenced trap"
+    }
+  },
+  {
+    "input": "generate chords: looking for cheerful pop song vibes",
+    "output": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel"
+    }
+  },
+  {
+    "input": "generate chords: pop style, passionate feeling",
+    "output": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement"
+    }
+  },
+  {
+    "input": "generate chords: trap",
+    "output": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Dark trap in major - starts on vi"
+    }
+  },
+  {
+    "input": "generate chords: create a laid-back trap production progression",
+    "output": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Atmospheric trap with ii-vi movement"
+    }
+  },
+  {
+    "input": "generate chords: generate neo-soul soul chords",
+    "output": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution"
+    }
+  },
+  {
+    "input": "generate chords: rnb minor progression",
+    "output": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution"
+    }
+  },
+  {
+    "input": "generate chords: make a bright major trap style",
+    "output": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Two-chord bounce trap"
+    }
+  },
+  {
+    "input": "generate chords: pop progression",
+    "output": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Classic minor pop progression"
+    }
+  },
+  {
+    "input": "generate chords: I need a ominous neo-soul",
+    "output": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Groovy R&B starting on v"
+    }
+  },
+  {
+    "input": "generate chords: generate deep neo-soul chords",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Soulful descent progression"
+    }
+  },
+  {
+    "input": "generate chords: create a brooding popular music progression",
+    "output": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Uplifting minor with major chord focus"
+    }
+  },
+  {
+    "input": "generate chords: minor trap with passionate mood",
+    "output": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Menacing trap with extended tonic"
+    }
+  },
+  {
+    "input": "generate chords: pop style, laid-back feeling",
+    "output": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Pop starting on IV for lift"
+    }
+  },
+  {
+    "input": "generate chords: trap: ominous, minor",
+    "output": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Minimal two-chord trap oscillation"
+    }
+  },
+  {
+    "input": "generate chords: write a pop song that sounds positive",
+    "output": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Smooth pop with ii-V movement"
+    }
+  },
+  {
+    "input": "generate chords: brooding trap in minor",
+    "output": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Minimal two-chord trap oscillation"
+    }
+  },
+  {
+    "input": "generate chords: I want silky popular music chords",
+    "output": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Pop starting on IV for lift"
+    }
+  },
+  {
+    "input": "generate chords: I want ominous trap music chords",
+    "output": "i iv i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_dark_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Dark trap with subdominant tension"
+    }
+  },
+  {
+    "input": "generate chords: trap major progression",
+    "output": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Extended tonic trap"
+    }
+  },
+  {
+    "input": "generate chords: I want classic pop music chords",
+    "output": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "The 'four chord song' - timeless pop progression"
+    }
+  },
+  {
+    "input": "generate chords: happy pop song beat please",
+    "output": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet"
+    }
+  },
+  {
+    "input": "generate chords: pop",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Jazz-influenced pop progression"
+    }
+  },
+  {
+    "input": "generate chords: I want intimate rnb chords",
+    "output": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Sultry R&B with natural minor v"
+    }
+  },
+  {
+    "input": "generate chords: generate positive trap music chords",
+    "output": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Two-chord bounce trap"
+    }
+  },
+  {
+    "input": "generate chords: give me something passionate for trap production",
+    "output": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Menacing trap with extended tonic"
+    }
+  },
+  {
+    "input": "generate chords: generate traditional trap chords",
+    "output": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Classic trap with resolution"
+    }
+  },
+  {
+    "input": "generate chords: laid-back neo-soul beat please",
+    "output": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with deceptive resolution to vi"
+    }
+  },
+  {
+    "input": "generate chords: I need a chill trap production",
+    "output": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Extended tonic trap"
+    }
+  },
+  {
+    "input": "generate chords: make a spacey major trap music",
+    "output": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Extended tonic trap"
+    }
+  },
+  {
+    "input": "generate chords: soulful rnb beat please",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Gospel-influenced R&B turnaround"
+    }
+  },
+  {
+    "input": "generate chords: major rnb with vigorous mood",
+    "output": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with strong tonic resolution"
+    }
+  },
+  {
+    "input": "generate chords: rnb progression",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Soulful descent progression"
+    }
+  },
+  {
+    "input": "generate chords: can you make a chill trap production",
+    "output": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Smooth drill progression"
+    }
+  },
+  {
+    "input": "generate chords: I want dark popular music chords",
+    "output": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Uplifting minor with major chord focus"
+    }
+  },
+  {
+    "input": "generate chords: pop progression",
+    "output": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Pop starting on IV for lift"
+    }
+  },
+  {
+    "input": "generate chords: looking for drill trap beat vibes",
+    "output": "i ii\u00b0 VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Dissonant eerie trap/drill"
+    }
+  },
+  {
+    "input": "generate chords: I need a silky pop style",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Jazz-influenced pop progression"
+    }
+  },
+  {
+    "input": "generate chords: smooth trap in major",
+    "output": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Atmospheric trap with ii-vi movement"
+    }
+  },
+  {
+    "input": "generate chords: generate growing trap style chords",
+    "output": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Building resolution trap"
+    }
+  },
+  {
+    "input": "generate chords: give me something smooth for pop music",
+    "output": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Modern pop progression"
+    }
+  },
+  {
+    "input": "generate chords: smooth trap in major",
+    "output": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Extended tonic trap"
+    }
+  },
+  {
+    "input": "generate chords: I want theatrical pop music chords",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dramatic pop with descending motion"
+    }
+  },
+  {
+    "input": "generate chords: pop major progression",
+    "output": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Emotional pop with iii color"
+    }
+  },
+  {
+    "input": "generate chords: positive rnb in major",
+    "output": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with strong tonic resolution"
+    }
+  },
+  {
+    "input": "generate chords: pop major progression",
+    "output": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel"
+    }
+  },
+  {
+    "input": "generate chords: uk drill trap in minor",
+    "output": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Smooth drill progression"
+    }
+  },
+  {
+    "input": "generate chords: make a sinister major trap production",
+    "output": "I vi I vi",
+    "metadata": {
+      "pattern_id": "trap_major_bouncy_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Bouncy trap alternating major-minor"
+    }
+  },
+  {
+    "input": "generate chords: give me something eerie for trap production",
+    "output": "i ii\u00b0 VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Dissonant eerie trap/drill"
+    }
+  },
+  {
+    "input": "generate chords: gospel soul beat please",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Gospel-influenced R&B turnaround"
+    }
+  },
+  {
+    "input": "generate chords: minor pop with dark mood",
+    "output": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Uplifting minor with major chord focus"
+    }
+  },
+  {
+    "input": "generate chords: pop progression",
+    "output": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "The 'four chord song' - timeless pop progression"
+    }
+  },
+  {
+    "input": "generate chords: can you make a bright trap production",
+    "output": "i VII iv iv",
+    "metadata": {
+      "pattern_id": "trap_minor_aggressive_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Aggressive trap with doubled iv ending"
+    }
+  },
+  {
+    "input": "generate chords: rnb major progression",
+    "output": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with repeated iii color tone"
+    }
+  },
+  {
+    "input": "generate chords: vintage pop in minor",
+    "output": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Classic minor pop progression"
+    }
+  },
+  {
+    "input": "generate chords: write a trap music that sounds menacing",
+    "output": "i iv i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_dark_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Dark trap with subdominant tension"
+    }
+  },
+  {
+    "input": "generate chords: I need a positive rnb",
+    "output": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Smooth R&B with iii passing chord"
+    }
+  },
+  {
+    "input": "generate chords: trap: happy, major",
+    "output": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Extended tonic trap"
+    }
+  },
+  {
+    "input": "generate chords: rnb minor progression",
+    "output": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Sultry R&B with natural minor v"
+    }
+  },
+  {
+    "input": "generate chords: looking for powerful pop style vibes",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dramatic pop with descending motion"
+    }
+  },
+  {
+    "input": "generate chords: make a ethereal major neo-soul",
+    "output": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with repeated iii color tone"
+    }
+  },
+  {
+    "input": "generate chords: give me something bright for trap production",
+    "output": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Atmospheric trap with ii-vi movement"
+    }
+  },
+  {
+    "input": "generate chords: rnb minor progression",
+    "output": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_modern_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Modern R&B progression with smooth movement"
+    }
+  },
+  {
+    "input": "generate chords: rnb chords",
+    "output": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Smooth R&B with major III resolution"
+    }
+  },
+  {
+    "input": "generate chords: rnb",
+    "output": "I V vi iii",
+    "metadata": {
+      "pattern_id": "rnb_major_descending_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Descending R&B progression"
+    }
+  },
+  {
+    "input": "generate chords: trap major progression",
+    "output": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Extended tonic trap"
+    }
+  },
+  {
+    "input": "generate chords: make a spacey minor neo-soul",
+    "output": "VI v i VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_lifted_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "R&B starting on VI"
+    }
+  },
+  {
+    "input": "generate chords: trap chords",
+    "output": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Minor start with major resolution"
+    }
+  },
+  {
+    "input": "generate chords: make a intense minor pop song",
+    "output": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Anthemic pop with major-heavy progression"
+    }
+  },
+  {
+    "input": "generate chords: pop",
+    "output": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel"
+    }
+  },
+  {
+    "input": "generate chords: make a fresh major pop",
+    "output": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel"
+    }
+  },
+  {
+    "input": "generate chords: rnb progression",
+    "output": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis"
+    }
+  },
+  {
+    "input": "generate chords: generate brooding rhythm and blues chords",
+    "output": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Sultry R&B with natural minor v"
+    }
+  },
+  {
+    "input": "generate chords: I want spacey pop song chords",
+    "output": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Pop starting on IV for lift"
+    }
+  },
+  {
+    "input": "generate chords: I need a positive pop",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dramatic pop with descending motion"
+    }
+  },
+  {
+    "input": "generate chords: rnb progression",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Soulful descent progression"
+    }
+  },
+  {
+    "input": "generate chords: write a rnb that sounds atmospheric",
+    "output": "VI v i VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_lifted_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "R&B starting on VI"
+    }
+  },
+  {
+    "input": "generate chords: I need a positive neo-soul",
+    "output": "i VII III VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_ascending_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Ascending R&B progression"
+    }
+  },
+  {
+    "input": "generate chords: rnb major progression",
+    "output": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Smooth R&B with iii passing chord"
+    }
+  },
+  {
+    "input": "generate chords: triumphant pop song beat please",
+    "output": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Anthemic pop with major-heavy progression"
+    }
+  },
+  {
+    "input": "generate chords: create a repetitive pop style progression",
+    "output": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove"
+    }
+  },
+  {
+    "input": "generate chords: create a ominous trap production progression",
+    "output": "I vi I vi",
+    "metadata": {
+      "pattern_id": "trap_major_bouncy_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Bouncy trap alternating major-minor"
+    }
+  },
+  {
+    "input": "generate chords: mellow soul beat please",
+    "output": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with tension-release movement"
+    }
+  },
+  {
+    "input": "generate chords: pop: deep, minor",
+    "output": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement"
+    }
+  },
+  {
+    "input": "generate chords: looking for gospel rnb vibes",
+    "output": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Gospel-influenced resolution to tonic"
+    }
+  },
+  {
+    "input": "generate chords: can you make a neo r&b",
+    "output": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis"
+    }
+  },
+  {
+    "input": "generate chords: create a sinister pop progression",
+    "output": "i v iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_tension_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Melancholic pop with natural minor v - softer, introspective"
+    }
+  },
+  {
+    "input": "generate chords: minor trap with sinister mood",
+    "output": "i ii\u00b0 v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Jazz-influenced trap"
+    }
+  },
+  {
+    "input": "generate chords: rnb: retro, major",
+    "output": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Classic soul with iii chord color"
+    }
+  },
+  {
+    "input": "generate chords: pop: radio-friendly, minor",
+    "output": "VI VII i i",
+    "metadata": {
+      "pattern_id": "pop_minor_radio_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Radio-friendly minor - starts on VI for brighter entry"
+    }
+  },
+  {
+    "input": "generate chords: I need a silky pop song",
+    "output": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Simple effective pop pattern"
+    }
+  },
+  {
+    "input": "generate chords: major pop with classic mood",
+    "output": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet"
+    }
+  },
+  {
+    "input": "generate chords: trap minor progression",
+    "output": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Melancholic floating trap"
+    }
+  },
+  {
+    "input": "generate chords: write a trap production that sounds atmospheric",
+    "output": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Two-chord bounce trap"
+    }
+  },
+  {
+    "input": "generate chords: heartfelt rnb beat please",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Gospel-influenced R&B turnaround"
+    }
+  },
+  {
+    "input": "generate chords: pop style, contemplative feeling",
+    "output": "i v iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_tension_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Melancholic pop with natural minor v - softer, introspective"
+    }
+  },
+  {
+    "input": "generate chords: write a trap production that sounds uk drill",
+    "output": "i ii\u00b0 VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Dissonant eerie trap/drill"
+    }
+  },
+  {
+    "input": "generate chords: looking for cheerful trap production vibes",
+    "output": "i VII iv iv",
+    "metadata": {
+      "pattern_id": "trap_minor_aggressive_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Aggressive trap with doubled iv ending"
+    }
+  },
+  {
+    "input": "generate chords: jazz-influenced neo-soul beat please",
+    "output": "ii V I vi",
+    "metadata": {
+      "pattern_id": "rnb_major_jazz_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Jazz-influenced ii-V-I R&B"
+    }
+  },
+  {
+    "input": "generate chords: write a trap music that sounds mellow",
+    "output": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Pop-trap crossover progression"
+    }
+  },
+  {
+    "input": "generate chords: looking for theatrical pop song vibes",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dramatic pop with descending motion"
+    }
+  },
+  {
+    "input": "generate chords: major rnb with cheerful mood",
+    "output": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Smooth R&B with iii passing chord"
+    }
+  },
+  {
+    "input": "generate chords: create a dramatic rhythm and blues progression",
+    "output": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with tension-release movement"
+    }
+  },
+  {
+    "input": "generate chords: looking for spacey trap music vibes",
+    "output": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Two-chord bounce trap"
+    }
+  },
+  {
+    "input": "generate chords: timeless rnb in major",
+    "output": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Classic soul with iii chord color"
+    }
+  },
+  {
+    "input": "generate chords: generate timeless pop chords",
+    "output": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "The 'four chord song' - timeless pop progression"
+    }
+  },
+  {
+    "input": "generate chords: looking for timeless r&b vibes",
+    "output": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Classic soul with iii chord color"
+    }
+  },
+  {
+    "input": "generate chords: make trap",
+    "output": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Atmospheric trap with ii-vi movement"
+    }
+  },
+  {
+    "input": "generate chords: can you make a rising pop style",
+    "output": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement"
+    }
+  },
+  {
+    "input": "generate chords: trap: hard, minor",
+    "output": "i VII iv iv",
+    "metadata": {
+      "pattern_id": "trap_minor_aggressive_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Aggressive trap with doubled iv ending"
+    }
+  },
+  {
+    "input": "generate chords: looking for traditional rnb vibes",
+    "output": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Classic soul with iii chord color"
+    }
+  },
+  {
+    "input": "generate chords: make a soulful major r&b",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Gospel-influenced R&B turnaround"
+    }
+  },
+  {
+    "input": "generate chords: make trap",
+    "output": "I vi I vi",
+    "metadata": {
+      "pattern_id": "trap_major_bouncy_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Bouncy trap alternating major-minor"
+    }
+  },
+  {
+    "input": "generate chords: I want ascending trap style chords",
+    "output": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Building resolution trap"
+    }
+  },
+  {
+    "input": "generate chords: bright pop song beat please",
+    "output": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Emotional pop with iii color"
+    }
+  },
+  {
+    "input": "generate chords: write a soul that sounds classic",
+    "output": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Classic soul with iii chord color"
+    }
+  },
+  {
+    "input": "generate chords: looking for chill trap beat vibes",
+    "output": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Extended tonic trap"
+    }
+  },
+  {
+    "input": "generate chords: positive rnb in major",
+    "output": "I V vi iii",
+    "metadata": {
+      "pattern_id": "rnb_major_descending_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Descending R&B progression"
+    }
+  },
+  {
+    "input": "generate chords: make a uplifting major pop",
+    "output": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Pop starting on IV for lift"
+    }
+  },
+  {
+    "input": "generate chords: major rnb with happy mood",
+    "output": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with strong tonic resolution"
+    }
+  },
+  {
+    "input": "generate chords: make a chill major rnb",
+    "output": "ii V I vi",
+    "metadata": {
+      "pattern_id": "rnb_major_jazz_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Jazz-influenced ii-V-I R&B"
+    }
+  },
+  {
+    "input": "generate chords: pop major progression",
+    "output": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Smooth pop with ii-V movement"
+    }
+  },
+  {
+    "input": "generate chords: can you make a new rnb",
+    "output": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_modern_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Modern R&B progression with smooth movement"
+    }
+  },
+  {
+    "input": "generate chords: looking for club pop song vibes",
+    "output": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove"
+    }
+  },
+  {
+    "input": "generate chords: write a trap production that sounds happy",
+    "output": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Minor start with major resolution"
+    }
+  },
+  {
+    "input": "generate chords: cheerful rnb in major",
+    "output": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with tension-release movement"
+    }
+  },
+  {
+    "input": "generate chords: I want fierce pop song chords",
+    "output": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Anthemic pop with major-heavy progression"
+    }
+  },
+  {
+    "input": "generate chords: write a soul that sounds modern soul",
+    "output": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution"
+    }
+  },
+  {
+    "input": "generate chords: cheerful trap beat please",
+    "output": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Atmospheric trap with ii-vi movement"
+    }
+  },
+  {
+    "input": "generate chords: write a rhythm and blues that sounds bright",
+    "output": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with strong tonic resolution"
+    }
+  },
+  {
+    "input": "generate chords: looking for bright pop song vibes",
+    "output": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Simple effective pop pattern"
+    }
+  },
+  {
+    "input": "generate chords: cheerful pop in minor",
+    "output": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Uplifting minor with major chord focus"
+    }
+  },
+  {
+    "input": "generate chords: looking for silky trap beat vibes",
+    "output": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Lifted trap starting on IV"
+    }
+  },
+  {
+    "input": "generate chords: create a sinister trap beat progression",
+    "output": "i iv i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_dark_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Dark trap with subdominant tension"
+    }
+  },
+  {
+    "input": "generate chords: make pop",
+    "output": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Anthemic pop with major-heavy progression"
+    }
+  },
+  {
+    "input": "generate chords: trap progression",
+    "output": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Smooth drill progression"
+    }
+  },
+  {
+    "input": "generate chords: create a brooding pop music progression",
+    "output": "i v iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_tension_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Melancholic pop with natural minor v - softer, introspective"
+    }
+  },
+  {
+    "input": "generate chords: major rnb with bright mood",
+    "output": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with tension-release movement"
+    }
+  },
+  {
+    "input": "generate chords: rising trap music beat please",
+    "output": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Building resolution trap"
+    }
+  },
+  {
+    "input": "generate chords: chill trap music beat please",
+    "output": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Pop-trap crossover progression"
+    }
+  },
+  {
+    "input": "generate chords: major trap with ominous mood",
+    "output": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Dark trap in major - starts on vi"
+    }
+  },
+  {
+    "input": "generate chords: dark pop in minor",
+    "output": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Building energy pop progression"
+    }
+  },
+  {
+    "input": "generate chords: rnb style, uplifting feeling",
+    "output": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Smooth R&B with major III resolution"
+    }
+  },
+  {
+    "input": "generate chords: trap: cheerful, minor",
+    "output": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Classic trap with resolution"
+    }
+  },
+  {
+    "input": "generate chords: rnb minor progression",
+    "output": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Gospel-influenced resolution to tonic"
+    }
+  },
+  {
+    "input": "generate chords: give me something building for pop song",
+    "output": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement"
+    }
+  },
+  {
+    "input": "generate chords: dark pop music beat please",
+    "output": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Classic minor pop progression"
+    }
+  },
+  {
+    "input": "generate chords: rnb progression",
+    "output": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Classic soul with iii chord color"
+    }
+  },
+  {
+    "input": "generate chords: give me something cheerful for soul",
+    "output": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with repeated iii color tone"
+    }
+  },
+  {
+    "input": "generate chords: give me something laid-back for rnb",
+    "output": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with deceptive resolution to vi"
+    }
+  },
+  {
+    "input": "generate chords: looking for positive popular music vibes",
+    "output": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Pop starting on IV for lift"
+    }
+  },
+  {
+    "input": "generate chords: can you make a retro pop music",
+    "output": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet"
+    }
+  },
+  {
+    "input": "generate chords: trap style, cheerful feeling",
+    "output": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Atmospheric trap with ii-vi movement"
+    }
+  },
+  {
+    "input": "generate chords: looking for bright rhythm and blues vibes",
+    "output": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with repeated iii color tone"
+    }
+  },
+  {
+    "input": "generate chords: I need a moving r&b",
+    "output": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Groovy R&B starting on v"
+    }
+  },
+  {
+    "input": "generate chords: write a trap beat that sounds bright",
+    "output": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Dark trap in major - starts on vi"
+    }
+  },
+  {
+    "input": "generate chords: I want brooding trap music chords",
+    "output": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Minimal two-chord trap oscillation"
+    }
+  },
+  {
+    "input": "generate chords: pop style, moving feeling",
+    "output": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Alternative pop starting on VII"
+    }
+  },
+  {
+    "input": "generate chords: deep pop song beat please",
+    "output": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Alternative pop starting on VII"
+    }
+  },
+  {
+    "input": "generate chords: generate positive popular music chords",
+    "output": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement"
+    }
+  },
+  {
+    "input": "generate chords: rnb style, mellow feeling",
+    "output": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with deceptive resolution to vi"
+    }
+  },
+  {
+    "input": "generate chords: pop: ambient, major",
+    "output": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Pop starting on IV for lift"
+    }
+  },
+  {
+    "input": "generate chords: major pop with laid-back mood",
+    "output": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet"
+    }
+  },
+  {
+    "input": "generate chords: can you make a positive pop music",
+    "output": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Modern pop progression"
+    }
+  },
+  {
+    "input": "generate chords: give me something deep for rhythm and blues",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Soulful descent progression"
+    }
+  },
+  {
+    "input": "generate chords: looking for chill popular music vibes",
+    "output": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel"
+    }
+  },
+  {
+    "input": "generate chords: create a complex rnb progression",
+    "output": "ii V I vi",
+    "metadata": {
+      "pattern_id": "rnb_major_jazz_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Jazz-influenced ii-V-I R&B"
+    }
+  },
+  {
+    "input": "generate chords: funky rnb in major",
+    "output": "vi V IV V",
+    "metadata": {
+      "pattern_id": "rnb_major_groove_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Groovy R&B with V-IV-V movement"
+    }
+  },
+  {
+    "input": "generate chords: bright rnb in minor",
+    "output": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution"
+    }
+  },
+  {
+    "input": "generate chords: create a uplifting r&b progression",
+    "output": "vi V IV V",
+    "metadata": {
+      "pattern_id": "rnb_major_groove_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Groovy R&B with V-IV-V movement"
+    }
+  },
+  {
+    "input": "generate chords: generate gospel rnb chords",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Gospel-influenced R&B turnaround"
+    }
+  },
+  {
+    "input": "generate chords: make a evolving major trap production",
+    "output": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Building resolution trap"
+    }
+  },
+  {
+    "input": "generate chords: make a bright major pop music",
+    "output": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Smooth pop with ii-V movement"
+    }
+  },
+  {
+    "input": "generate chords: create a happy popular music progression",
+    "output": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Modern pop progression"
+    }
+  },
+  {
+    "input": "generate chords: create a brooding trap music progression",
+    "output": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Minimal two-chord trap oscillation"
+    }
+  },
+  {
+    "input": "generate chords: can you make a uplifting rnb",
+    "output": "vi V IV V",
+    "metadata": {
+      "pattern_id": "rnb_major_groove_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Groovy R&B with V-IV-V movement"
+    }
+  },
+  {
+    "input": "generate chords: can you make a positive popular music",
+    "output": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Simple effective pop pattern"
+    }
+  },
+  {
+    "input": "generate chords: jazzy trap style beat please",
+    "output": "i ii\u00b0 v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Jazz-influenced trap"
+    }
+  },
+  {
+    "input": "generate chords: write a r&b that sounds ominous",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Soulful descent progression"
+    }
+  },
+  {
+    "input": "generate chords: I want introspective trap style chords",
+    "output": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Moody trap emphasizing relative minor"
+    }
+  },
+  {
+    "input": "generate chords: make a smooth major popular music",
+    "output": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Smooth pop with ii-V movement"
+    }
+  },
+  {
+    "input": "generate chords: create a dark trap progression",
+    "output": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Dark trap in major - starts on vi"
+    }
+  },
+  {
+    "input": "generate chords: rnb: happy, minor",
+    "output": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Gospel-influenced resolution to tonic"
+    }
+  },
+  {
+    "input": "generate chords: make rnb",
+    "output": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Groovy R&B starting on v"
+    }
+  },
+  {
+    "input": "generate chords: rnb chords",
+    "output": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_modern_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Modern R&B progression with smooth movement"
+    }
+  },
+  {
+    "input": "generate chords: pop: chill, major",
+    "output": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Smooth pop with ii-V movement"
+    }
+  },
+  {
+    "input": "generate chords: gospel rnb in minor",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Soulful descent progression"
+    }
+  },
+  {
+    "input": "generate chords: looking for spiritual neo-soul vibes",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Gospel-influenced R&B turnaround"
+    }
+  },
+  {
+    "input": "generate chords: I want standard trap music chords",
+    "output": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Classic trap with resolution"
+    }
+  },
+  {
+    "input": "generate chords: uplifting pop in minor",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dramatic pop with descending motion"
+    }
+  },
+  {
+    "input": "generate chords: rnb style, emotional feeling",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Soulful descent progression"
+    }
+  },
+  {
+    "input": "generate chords: bright trap in major",
+    "output": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Minor start with major resolution"
+    }
+  },
+  {
+    "input": "generate chords: rnb style, cheerful feeling",
+    "output": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis"
+    }
+  },
+  {
+    "input": "generate chords: looking for laid-back pop vibes",
+    "output": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Pop starting on IV for lift"
+    }
+  },
+  {
+    "input": "generate chords: write a trap beat that sounds bright",
+    "output": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Extended tonic trap"
+    }
+  },
+  {
+    "input": "generate chords: rnb style, neo-soul feeling",
+    "output": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution"
+    }
+  },
+  {
+    "input": "generate chords: make a neo minor neo-soul",
+    "output": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution"
+    }
+  },
+  {
+    "input": "generate chords: generate ominous trap production chords",
+    "output": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Moody trap emphasizing relative minor"
+    }
+  },
+  {
+    "input": "generate chords: looking for happy pop vibes",
+    "output": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Smooth pop with ii-V movement"
+    }
+  },
+  {
+    "input": "generate chords: write a trap style that sounds drifting",
+    "output": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Melancholic floating trap"
+    }
+  },
+  {
+    "input": "generate chords: generate bright pop music chords",
+    "output": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dramatic pop with descending motion"
+    }
+  },
+  {
+    "input": "generate chords: I want mesmerizing pop style chords",
+    "output": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove"
+    }
+  },
+  {
+    "input": "generate chords: give me something silky for trap music",
+    "output": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Lifted trap starting on IV"
+    }
+  },
+  {
+    "input": "generate chords: classic rnb in major",
+    "output": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Classic soul with iii chord color"
+    }
+  },
+  {
+    "input": "generate chords: create a sensual rhythm and blues progression",
+    "output": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Sultry R&B with natural minor v"
+    }
+  },
+  {
+    "input": "generate chords: I need a cheerful pop music",
+    "output": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Modern pop progression"
+    }
+  },
+  {
+    "input": "generate chords: create a uplifting r&b progression",
+    "output": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution"
+    }
+  },
+  {
+    "input": "generate chords: I need a fusion trap production",
+    "output": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Pop-trap crossover progression"
+    }
+  },
+  {
+    "input": "generate chords: I need a blended trap music",
+    "output": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Pop-trap crossover progression"
+    }
+  },
+  {
+    "input": "generate chords: major pop with smooth mood",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Jazz-influenced pop progression"
+    }
+  },
+  {
+    "input": "generate chords: I need a introspective trap beat",
+    "output": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Moody trap emphasizing relative minor"
+    }
+  },
+  {
+    "input": "generate chords: write a soul that sounds ambient",
+    "output": "VI v i VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_lifted_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "R&B starting on VI"
+    }
+  },
+  {
+    "input": "generate chords: trap",
+    "output": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Pop-trap crossover progression"
+    }
+  },
+  {
+    "input": "generate chords: trap progression",
+    "output": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Dark trap in major - starts on vi"
+    }
+  },
+  {
+    "input": "generate chords: create a positive trap progression",
+    "output": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Building resolution trap"
+    }
+  },
+  {
+    "input": "generate chords: I want chill trap music chords",
+    "output": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Lifted trap starting on IV"
+    }
+  },
+  {
+    "input": "generate chords: I want hard trap beat chords",
+    "output": "i ii\u00b0 VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Dissonant eerie trap/drill"
+    }
+  },
+  {
+    "input": "generate chords: atmospheric trap in major",
+    "output": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Atmospheric trap with ii-vi movement"
+    }
+  },
+  {
+    "input": "generate chords: make a different minor pop music",
+    "output": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Alternative pop starting on VII"
+    }
+  },
+  {
+    "input": "generate chords: laid-back pop beat please",
+    "output": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Emotional pop with iii color"
+    }
+  },
+  {
+    "input": "generate chords: silky trap in minor",
+    "output": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Smooth drill progression"
+    }
+  },
+  {
+    "input": "generate chords: rnb progression",
+    "output": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Sultry R&B with natural minor v"
+    }
+  },
+  {
+    "input": "generate chords: I need a positive trap",
+    "output": "i VII iv iv",
+    "metadata": {
+      "pattern_id": "trap_minor_aggressive_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Aggressive trap with doubled iv ending"
+    }
+  },
+  {
+    "input": "generate chords: make a party minor popular music",
+    "output": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove"
+    }
+  },
+  {
+    "input": "generate chords: write a soul that sounds cheerful",
+    "output": "i VII III VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_ascending_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Ascending R&B progression"
+    }
+  },
+  {
+    "input": "generate chords: trap style, cheerful feeling",
+    "output": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Atmospheric trap with ii-vi movement"
+    }
+  },
+  {
+    "input": "generate chords: I need a modern soul rnb",
+    "output": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution"
+    }
+  },
+  {
+    "input": "generate chords: looking for cheerful pop style vibes",
+    "output": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "scale_type": "major",
+      "description": "Pop starting on IV for lift"
+    }
+  },
+  {
+    "input": "generate chords: powerful pop beat please",
+    "output": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "scale_type": "minor",
+      "description": "Anthemic pop with major-heavy progression"
+    }
+  },
+  {
+    "input": "generate chords: gospel-influenced neo-soul beat please",
+    "output": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Gospel-influenced R&B turnaround"
+    }
+  },
+  {
+    "input": "generate chords: make a melancholic minor trap production",
+    "output": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Melancholic floating trap"
+    }
+  },
+  {
+    "input": "generate chords: generate uplifting soul chords",
+    "output": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "R&B with repeated iii color tone"
+    }
+  },
+  {
+    "input": "generate chords: trap chords",
+    "output": "i ii\u00b0 v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Jazz-influenced trap"
+    }
+  },
+  {
+    "input": "generate chords: trap: sinister, major",
+    "output": "I vi I vi",
+    "metadata": {
+      "pattern_id": "trap_major_bouncy_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Bouncy trap alternating major-minor"
+    }
+  },
+  {
+    "input": "generate chords: create a cheerful trap beat progression",
+    "output": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Minor start with major resolution"
+    }
+  },
+  {
+    "input": "generate chords: generate nostalgic rnb chords",
+    "output": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "scale_type": "major",
+      "description": "Classic soul with iii chord color"
+    }
+  },
+  {
+    "input": "generate chords: give me something bright for soul",
+    "output": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "scale_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution"
+    }
+  },
+  {
+    "input": "generate chords: give me something aggressive for trap style",
+    "output": "i VII iv iv",
+    "metadata": {
+      "pattern_id": "trap_minor_aggressive_1",
+      "genre": "trap",
+      "scale_type": "minor",
+      "description": "Aggressive trap with doubled iv ending"
+    }
+  },
+  {
+    "input": "generate chords: trap chords",
+    "output": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Building resolution trap"
+    }
+  },
+  {
+    "input": "generate chords: make a positive major trap production",
+    "output": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Pop-trap crossover progression"
+    }
+  },
+  {
+    "input": "generate chords: brooding trap production beat please",
+    "output": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "scale_type": "major",
+      "description": "Moody trap emphasizing relative minor"
+    }
+  }
+]

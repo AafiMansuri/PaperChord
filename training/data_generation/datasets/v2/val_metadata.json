@@ -1,0 +1,6426 @@
+[
+  {
+    "input_prompt": "i need a moody trap a 4-bar loop",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "draft a rnb a chord sequence in a major key",
+    "output_progression": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with repeated iii color tone",
+      "progression": "vi iii V iii"
+    }
+  },
+  {
+    "input_prompt": "give me some chords in a minor key and emotional",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Classic minor pop progression",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "i want a catchy pop some chords",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "generate a minor key pop a chord progression",
+    "output_progression": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Uplifting minor with major chord focus",
+      "progression": "iv VI III VII"
+    }
+  },
+  {
+    "input_prompt": "give me a chord progression in a minor key and neo-soul",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "generate a sad trap a progression",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Smooth drill progression",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "give me a dark pop a chord progression",
+    "output_progression": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove",
+      "progression": "i i iv VI"
+    }
+  },
+  {
+    "input_prompt": "make a soulful rnb a progression",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Soulful descent progression",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "give me a trap some chords with a minor feel",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "give me a pop a chord sequence with a major feel",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "write a trap a progression in a major key",
+    "output_progression": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Atmospheric trap with ii-vi movement",
+      "progression": "ii vi IV IV"
+    }
+  },
+  {
+    "input_prompt": "create a trap some chords in a major key",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "give me a bright rnb a chord sequence",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Gospel-influenced R&B turnaround",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "show me a rnb some chords with a major feel",
+    "output_progression": "I V vi iii",
+    "metadata": {
+      "pattern_id": "rnb_major_descending_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Descending R&B progression",
+      "progression": "I V vi iii"
+    }
+  },
+  {
+    "input_prompt": "can i get a progression in a major key and radio-friendly",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "generate a chord progression with a minor feel and emotional",
+    "output_progression": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement",
+      "progression": "i VI III VII"
+    }
+  },
+  {
+    "input_prompt": "create a sequence in a minor key and minimal",
+    "output_progression": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Minimal two-chord trap oscillation",
+      "progression": "i VI i VI"
+    }
+  },
+  {
+    "input_prompt": "can i get a rnb a sequence with a minor feel",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_modern_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Modern R&B progression with smooth movement",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "i want a minimal trap a sequence",
+    "output_progression": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Minimal two-chord trap oscillation",
+      "progression": "i VI i VI"
+    }
+  },
+  {
+    "input_prompt": "write a uplifting trap some chords",
+    "output_progression": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Moody trap emphasizing relative minor",
+      "progression": "vi IV vi V"
+    }
+  },
+  {
+    "input_prompt": "give me a menacing pop a sequence",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Classic minor pop progression",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "generate a sequence with a minor feel and aggressive",
+    "output_progression": "i VII iv iv",
+    "metadata": {
+      "pattern_id": "trap_minor_aggressive_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Aggressive trap with doubled iv ending",
+      "progression": "i VII iv iv"
+    }
+  },
+  {
+    "input_prompt": "draft a smooth rnb a chord progression",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_lifted_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "R&B starting on VI",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "draft a atmospheric trap a progression",
+    "output_progression": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Atmospheric trap with ii-vi movement",
+      "progression": "ii vi IV IV"
+    }
+  },
+  {
+    "input_prompt": "create a 4-bar loop with a minor feel and atmospheric",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "i want a minimal trap a progression",
+    "output_progression": "VI iv i v",
+    "metadata": {
+      "pattern_id": "trap_minor_moody_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Moody and emotional trap",
+      "progression": "VI iv i v"
+    }
+  },
+  {
+    "input_prompt": "smooth moody rnb",
+    "output_progression": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Smooth R&B with major III resolution",
+      "progression": "i iv VII III"
+    }
+  },
+  {
+    "input_prompt": "i want a sad trap a 4-bar loop",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Smooth drill progression",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "generate a sequence with a minor feel and menacing",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Melancholic floating trap",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "can i get a pop a progression with a major feel",
+    "output_progression": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel",
+      "progression": "vi IV I V"
+    }
+  },
+  {
+    "input_prompt": "draft a chord sequence with a minor feel and sultry",
+    "output_progression": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Sultry R&B with natural minor v",
+      "progression": "i v i iv"
+    }
+  },
+  {
+    "input_prompt": "can i get a rnb a sequence in a minor key",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Gospel-influenced resolution to tonic",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "show me some chords in a major key and smooth",
+    "output_progression": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Classic soul with iii chord color",
+      "progression": "I iii vi V"
+    }
+  },
+  {
+    "input_prompt": "show me a pop a chord progression with a minor feel",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "show me a moody trap a sequence",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "i need a rnb a chord progression with a minor feel",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Gospel-influenced resolution to tonic",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "make a dark rnb a sequence",
+    "output_progression": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Smooth R&B with major III resolution",
+      "progression": "i iv VII III"
+    }
+  },
+  {
+    "input_prompt": "i need a uplifting trap a progression",
+    "output_progression": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Extended tonic trap",
+      "progression": "I I V vi"
+    }
+  },
+  {
+    "input_prompt": "can i get a pop a 4-bar loop with a major feel",
+    "output_progression": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Simple effective pop pattern",
+      "progression": "I vi I V"
+    }
+  },
+  {
+    "input_prompt": "make a progression in a minor key and smooth",
+    "output_progression": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Smooth R&B with major III resolution",
+      "progression": "i iv VII III"
+    }
+  },
+  {
+    "input_prompt": "give me a atmospheric trap a sequence",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "write a chord sequence with a minor feel and emotional",
+    "output_progression": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement",
+      "progression": "i VI III VII"
+    }
+  },
+  {
+    "input_prompt": "i need a menacing rnb a 4-bar loop",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "i want a smooth rnb a chord progression",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_modern_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Modern R&B progression with smooth movement",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "draft some chords with a minor feel and smooth",
+    "output_progression": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Smooth R&B with major III resolution",
+      "progression": "i iv VII III"
+    }
+  },
+  {
+    "input_prompt": "draft a pop a chord sequence with a minor feel",
+    "output_progression": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Uplifting minor with major chord focus",
+      "progression": "iv VI III VII"
+    }
+  },
+  {
+    "input_prompt": "make a radio-friendly pop a progression",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "pop_minor_radio_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Radio-friendly minor - starts on VI for brighter entry",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "draft a menacing trap a chord sequence",
+    "output_progression": "i VII iv iv",
+    "metadata": {
+      "pattern_id": "trap_minor_aggressive_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Aggressive trap with doubled iv ending",
+      "progression": "i VII iv iv"
+    }
+  },
+  {
+    "input_prompt": "moody trap",
+    "output_progression": "i VII iv iv",
+    "metadata": {
+      "pattern_id": "trap_minor_aggressive_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Aggressive trap with doubled iv ending",
+      "progression": "i VII iv iv"
+    }
+  },
+  {
+    "input_prompt": "make a atmospheric trap a chord sequence",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "i need a chord progression with a minor feel and atmospheric",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "make a rnb a sequence with a minor feel",
+    "output_progression": "i VII III VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_ascending_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Ascending R&B progression",
+      "progression": "i VII III VI"
+    }
+  },
+  {
+    "input_prompt": "i want a soulful rnb a sequence",
+    "output_progression": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with deceptive resolution to vi",
+      "progression": "I IV V vi"
+    }
+  },
+  {
+    "input_prompt": "sad trap",
+    "output_progression": "i iv i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_dark_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dark trap with subdominant tension",
+      "progression": "i iv i VI"
+    }
+  },
+  {
+    "input_prompt": "generate a menacing rnb a chord sequence",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Gospel-influenced resolution to tonic",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "write a chord sequence in a major key and dance",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "make a radio-friendly pop a sequence",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "uplifting pop",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Building energy pop progression",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "give me a minimal trap a 4-bar loop",
+    "output_progression": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Minor start with major resolution",
+      "progression": "vi IV I I"
+    }
+  },
+  {
+    "input_prompt": "create some chords with a major feel and dance",
+    "output_progression": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Simple effective pop pattern",
+      "progression": "I vi I V"
+    }
+  },
+  {
+    "input_prompt": "generate a chord progression with a minor feel and minimal",
+    "output_progression": "VI iv i v",
+    "metadata": {
+      "pattern_id": "trap_minor_moody_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Moody and emotional trap",
+      "progression": "VI iv i v"
+    }
+  },
+  {
+    "input_prompt": "can i get a catchy pop a sequence",
+    "output_progression": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "The 'four chord song' - timeless pop progression",
+      "progression": "I V vi IV"
+    }
+  },
+  {
+    "input_prompt": "i want a moody pop some chords",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dramatic pop with descending motion",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "create a neo-soul rnb a sequence",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "give me a happy trap a 4-bar loop",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "write a pop some chords in a major key",
+    "output_progression": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Pop starting on IV for lift",
+      "progression": "IV I vi V"
+    }
+  },
+  {
+    "input_prompt": "give me a 4-bar loop in a major key and smooth",
+    "output_progression": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with tension-release movement",
+      "progression": "vi V IV I"
+    }
+  },
+  {
+    "input_prompt": "create a uplifting rnb some chords",
+    "output_progression": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with deceptive resolution to vi",
+      "progression": "I IV V vi"
+    }
+  },
+  {
+    "input_prompt": "write a major key pop a chord progression",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "draft some chords in a minor key and neo-soul",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "draft a sad pop a sequence",
+    "output_progression": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove",
+      "progression": "i i iv VI"
+    }
+  },
+  {
+    "input_prompt": "draft a emotional pop a chord progression",
+    "output_progression": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Emotional pop with iii color",
+      "progression": "I iii IV vi"
+    }
+  },
+  {
+    "input_prompt": "draft a 4-bar loop in a minor key and neo-soul",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "aggressive moody trap",
+    "output_progression": "i VII iv iv",
+    "metadata": {
+      "pattern_id": "trap_minor_aggressive_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Aggressive trap with doubled iv ending",
+      "progression": "i VII iv iv"
+    }
+  },
+  {
+    "input_prompt": "draft a pop a progression in a minor key",
+    "output_progression": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove",
+      "progression": "i i iv VI"
+    }
+  },
+  {
+    "input_prompt": "i want a sequence with a minor feel and menacing",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "write a chord progression in a minor key and sultry",
+    "output_progression": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Groovy R&B starting on v",
+      "progression": "v i III VII"
+    }
+  },
+  {
+    "input_prompt": "make a chord progression in a minor key and emotional",
+    "output_progression": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement",
+      "progression": "i VI III VII"
+    }
+  },
+  {
+    "input_prompt": "sultry menacing rnb",
+    "output_progression": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Groovy R&B starting on v",
+      "progression": "v i III VII"
+    }
+  },
+  {
+    "input_prompt": "i want a bright rnb a 4-bar loop",
+    "output_progression": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with strong tonic resolution",
+      "progression": "vi I V I"
+    }
+  },
+  {
+    "input_prompt": "show me a 4-bar loop with a minor feel and neo-soul",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "create a pop a sequence with a minor feel",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "i need a happy rnb a chord sequence",
+    "output_progression": "ii V I vi",
+    "metadata": {
+      "pattern_id": "rnb_major_jazz_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Jazz-influenced ii-V-I R&B",
+      "progression": "ii V I vi"
+    }
+  },
+  {
+    "input_prompt": "create a rnb a chord sequence with a major feel",
+    "output_progression": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Classic soul with iii chord color",
+      "progression": "I iii vi V"
+    }
+  },
+  {
+    "input_prompt": "draft a dark trap some chords",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "draft a trap a sequence with a major feel",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "make some chords with a major feel and catchy",
+    "output_progression": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "The 'four chord song' - timeless pop progression",
+      "progression": "I V vi IV"
+    }
+  },
+  {
+    "input_prompt": "show me a pop a progression in a major key",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "dark trap",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "i want a pop some chords with a major feel",
+    "output_progression": "I iii IV V",
+    "metadata": {
+      "pattern_id": "pop_major_upbeat_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Bright uplifting pop with rare iii chord",
+      "progression": "I iii IV V"
+    }
+  },
+  {
+    "input_prompt": "can i get a rnb some chords with a minor feel",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "make a soulful rnb a chord sequence",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Soulful descent progression",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "write a dark pop a progression",
+    "output_progression": "i v iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_tension_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Melancholic pop with natural minor v - softer, introspective",
+      "progression": "i v iv VI"
+    }
+  },
+  {
+    "input_prompt": "give me a menacing trap a 4-bar loop",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "make a minimal trap a progression",
+    "output_progression": "VI iv i v",
+    "metadata": {
+      "pattern_id": "trap_minor_moody_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Moody and emotional trap",
+      "progression": "VI iv i v"
+    }
+  },
+  {
+    "input_prompt": "atmospheric sad trap",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "show me a rnb a progression in a major key",
+    "output_progression": "I V vi iii",
+    "metadata": {
+      "pattern_id": "rnb_major_descending_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Descending R&B progression",
+      "progression": "I V vi iii"
+    }
+  },
+  {
+    "input_prompt": "i need a progression in a major key and aggressive",
+    "output_progression": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Two-chord bounce trap",
+      "progression": "vi V vi V"
+    }
+  },
+  {
+    "input_prompt": "make a radio-friendly pop a sequence",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "uplifting sad pop",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dramatic pop with descending motion",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "create a menacing trap a chord sequence",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Smooth drill progression",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "i want a chord progression with a major feel and atmospheric",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "show me a chord sequence with a minor feel and neo-soul",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "write a sultry rnb a chord progression",
+    "output_progression": "ii V I vi",
+    "metadata": {
+      "pattern_id": "rnb_major_jazz_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Jazz-influenced ii-V-I R&B",
+      "progression": "ii V I vi"
+    }
+  },
+  {
+    "input_prompt": "menacing dark trap",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Melancholic floating trap",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "write a minor key trap a 4-bar loop",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "i need a aggressive trap a sequence",
+    "output_progression": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Two-chord bounce trap",
+      "progression": "vi V vi V"
+    }
+  },
+  {
+    "input_prompt": "i want a pop a sequence with a major feel",
+    "output_progression": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Simple effective pop pattern",
+      "progression": "I vi I V"
+    }
+  },
+  {
+    "input_prompt": "write a trap some chords in a minor key",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "show me a trap a sequence in a minor key",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Melancholic floating trap",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "give me a emotional pop a chord progression",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "menacing uplifting trap",
+    "output_progression": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Building resolution trap",
+      "progression": "vi IV V I"
+    }
+  },
+  {
+    "input_prompt": "create a chord progression in a minor key and dark",
+    "output_progression": "i iv i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_dark_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dark trap with subdominant tension",
+      "progression": "i iv i VI"
+    }
+  },
+  {
+    "input_prompt": "make a rnb a 4-bar loop in a minor key",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_lifted_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "R&B starting on VI",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "show me a dark trap a 4-bar loop",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "create a uplifting pop some chords",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Building energy pop progression",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "can i get a happy rnb a chord sequence",
+    "output_progression": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with repeated iii color tone",
+      "progression": "vi iii V iii"
+    }
+  },
+  {
+    "input_prompt": "generate a trap some chords in a major key",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "menacing happy trap",
+    "output_progression": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Building resolution trap",
+      "progression": "vi IV V I"
+    }
+  },
+  {
+    "input_prompt": "i want a bright rnb a progression",
+    "output_progression": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with strong tonic resolution",
+      "progression": "vi I V I"
+    }
+  },
+  {
+    "input_prompt": "sad rnb",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Soulful descent progression",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "give me a 4-bar loop with a minor feel and minimal",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Smooth drill progression",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "minor key pop",
+    "output_progression": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Uplifting minor with major chord focus",
+      "progression": "iv VI III VII"
+    }
+  },
+  {
+    "input_prompt": "i want a smooth rnb a 4-bar loop",
+    "output_progression": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with tension-release movement",
+      "progression": "vi V IV I"
+    }
+  },
+  {
+    "input_prompt": "write a progression in a major key and smooth",
+    "output_progression": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Classic soul with iii chord color",
+      "progression": "I iii vi V"
+    }
+  },
+  {
+    "input_prompt": "show me a menacing pop a progression",
+    "output_progression": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Anthemic pop with major-heavy progression",
+      "progression": "VII III VI i"
+    }
+  },
+  {
+    "input_prompt": "i want a pop some chords in a minor key",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "i want a happy pop a chord progression",
+    "output_progression": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "The 'four chord song' - timeless pop progression",
+      "progression": "I V vi IV"
+    }
+  },
+  {
+    "input_prompt": "make a uplifting pop a 4-bar loop",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "create a dark trap a chord sequence",
+    "output_progression": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Dark trap in major - starts on vi",
+      "progression": "vi vi ii V"
+    }
+  },
+  {
+    "input_prompt": "draft a chord progression with a major feel and groove",
+    "output_progression": "vi V IV V",
+    "metadata": {
+      "pattern_id": "rnb_major_groove_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Groovy R&B with V-IV-V movement",
+      "progression": "vi V IV V"
+    }
+  },
+  {
+    "input_prompt": "write a trap a chord progression in a major key",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "emotional menacing pop",
+    "output_progression": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Anthemic pop with major-heavy progression",
+      "progression": "VII III VI i"
+    }
+  },
+  {
+    "input_prompt": "bright pop",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "draft a rnb a 4-bar loop with a major feel",
+    "output_progression": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Classic soul with iii chord color",
+      "progression": "I iii vi V"
+    }
+  },
+  {
+    "input_prompt": "make a neo-soul rnb a sequence",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "generate a 4-bar loop with a major feel and uplifting",
+    "output_progression": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel",
+      "progression": "vi IV I V"
+    }
+  },
+  {
+    "input_prompt": "i need a happy pop a 4-bar loop",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "draft a rnb a progression in a minor key",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "i need some chords with a minor feel and emotional",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Classic minor pop progression",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "show me a dance pop a chord progression",
+    "output_progression": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove",
+      "progression": "i i iv VI"
+    }
+  },
+  {
+    "input_prompt": "i need a happy trap a sequence",
+    "output_progression": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Atmospheric trap with ii-vi movement",
+      "progression": "ii vi IV IV"
+    }
+  },
+  {
+    "input_prompt": "draft a pop some chords in a minor key",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dramatic pop with descending motion",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "show me a trap a chord progression in a minor key",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "smooth bright rnb",
+    "output_progression": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with tension-release movement",
+      "progression": "vi V IV I"
+    }
+  },
+  {
+    "input_prompt": "draft a trap a sequence in a minor key",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "make a rnb a sequence with a major feel",
+    "output_progression": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with strong tonic resolution",
+      "progression": "vi I V I"
+    }
+  },
+  {
+    "input_prompt": "show me a trap some chords with a minor feel",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "dark trap",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "can i get a smooth rnb a sequence",
+    "output_progression": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Classic soul with iii chord color",
+      "progression": "I iii vi V"
+    }
+  },
+  {
+    "input_prompt": "give me a menacing rnb a chord progression",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Soulful descent progression",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "make a uplifting pop some chords",
+    "output_progression": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Simple effective pop pattern",
+      "progression": "I vi I V"
+    }
+  },
+  {
+    "input_prompt": "give me a chord sequence with a major feel and soulful",
+    "output_progression": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with deceptive resolution to vi",
+      "progression": "I IV V vi"
+    }
+  },
+  {
+    "input_prompt": "i need a smooth rnb a progression",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Gospel-influenced resolution to tonic",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "draft a smooth rnb a chord sequence",
+    "output_progression": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Smooth R&B with iii passing chord",
+      "progression": "vi iii IV I"
+    }
+  },
+  {
+    "input_prompt": "emotional moody pop",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "generate a dance pop a chord sequence",
+    "output_progression": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Simple effective pop pattern",
+      "progression": "I vi I V"
+    }
+  },
+  {
+    "input_prompt": "make a 4-bar loop with a major feel and dark",
+    "output_progression": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Dark trap in major - starts on vi",
+      "progression": "vi vi ii V"
+    }
+  },
+  {
+    "input_prompt": "give me a uplifting pop a 4-bar loop",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Building energy pop progression",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "give me a uplifting trap some chords",
+    "output_progression": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Minor start with major resolution",
+      "progression": "vi IV I I"
+    }
+  },
+  {
+    "input_prompt": "can i get a trap a chord sequence in a minor key",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Melancholic floating trap",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "write a catchy pop a progression",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "draft a atmospheric trap a 4-bar loop",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "give me a chord sequence in a major key and smooth",
+    "output_progression": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Smooth R&B with iii passing chord",
+      "progression": "vi iii IV I"
+    }
+  },
+  {
+    "input_prompt": "i need a progression in a minor key and minimal",
+    "output_progression": "VI iv i v",
+    "metadata": {
+      "pattern_id": "trap_minor_moody_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Moody and emotional trap",
+      "progression": "VI iv i v"
+    }
+  },
+  {
+    "input_prompt": "create a sad rnb a progression",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "smooth happy rnb",
+    "output_progression": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with tension-release movement",
+      "progression": "vi V IV I"
+    }
+  },
+  {
+    "input_prompt": "show me a neo-soul rnb a progression",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "i want a progression with a minor feel and atmospheric",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "i want a rnb some chords in a minor key",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "draft a rnb a chord sequence with a major feel",
+    "output_progression": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with strong tonic resolution",
+      "progression": "vi I V I"
+    }
+  },
+  {
+    "input_prompt": "make some chords with a minor feel and uplifting",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Building energy pop progression",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "i need a trap a sequence with a major feel",
+    "output_progression": "I vi I vi",
+    "metadata": {
+      "pattern_id": "trap_major_bouncy_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Bouncy trap alternating major-minor",
+      "progression": "I vi I vi"
+    }
+  },
+  {
+    "input_prompt": "can i get a bright trap a chord progression",
+    "output_progression": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Building resolution trap",
+      "progression": "vi IV V I"
+    }
+  },
+  {
+    "input_prompt": "make a emotional pop a progression",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "create a menacing trap a progression",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "i need a progression in a minor key and soulful",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Soulful descent progression",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "i want a pop a sequence with a major feel",
+    "output_progression": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel",
+      "progression": "vi IV I V"
+    }
+  },
+  {
+    "input_prompt": "make a menacing trap a 4-bar loop",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Melancholic floating trap",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "write a progression in a major key and aggressive",
+    "output_progression": "I vi I vi",
+    "metadata": {
+      "pattern_id": "trap_major_bouncy_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Bouncy trap alternating major-minor",
+      "progression": "I vi I vi"
+    }
+  },
+  {
+    "input_prompt": "menacing pop",
+    "output_progression": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement",
+      "progression": "i VI III VII"
+    }
+  },
+  {
+    "input_prompt": "make a menacing trap a 4-bar loop",
+    "output_progression": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Building resolution trap",
+      "progression": "vi IV V I"
+    }
+  },
+  {
+    "input_prompt": "draft a minor key rnb a progression",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "generate a sultry rnb a chord progression",
+    "output_progression": "ii V I vi",
+    "metadata": {
+      "pattern_id": "rnb_major_jazz_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Jazz-influenced ii-V-I R&B",
+      "progression": "ii V I vi"
+    }
+  },
+  {
+    "input_prompt": "can i get a major key pop a 4-bar loop",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "show me a uplifting pop a chord sequence",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dramatic pop with descending motion",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "i need a pop a sequence in a major key",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "uplifting minor key pop",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dramatic pop with descending motion",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "give me a 4-bar loop with a major feel and groove",
+    "output_progression": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with repeated iii color tone",
+      "progression": "vi iii V iii"
+    }
+  },
+  {
+    "input_prompt": "can i get a moody trap a progression",
+    "output_progression": "VI iv i v",
+    "metadata": {
+      "pattern_id": "trap_minor_moody_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Moody and emotional trap",
+      "progression": "VI iv i v"
+    }
+  },
+  {
+    "input_prompt": "generate a bright pop a 4-bar loop",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "write a sad trap a chord sequence",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "write a trap a chord sequence with a minor feel",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "write a sultry rnb a progression",
+    "output_progression": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Groovy R&B starting on v",
+      "progression": "v i III VII"
+    }
+  },
+  {
+    "input_prompt": "create a atmospheric trap a 4-bar loop",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "give me a pop a chord sequence in a major key",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "draft a happy pop a sequence",
+    "output_progression": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "The 'four chord song' - timeless pop progression",
+      "progression": "I V vi IV"
+    }
+  },
+  {
+    "input_prompt": "create a chord progression in a major key and dance",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "make a minimal trap a progression",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Smooth drill progression",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "give me some chords with a minor feel and sultry",
+    "output_progression": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Sultry R&B with natural minor v",
+      "progression": "i v i iv"
+    }
+  },
+  {
+    "input_prompt": "can i get a minimal trap a chord progression",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Smooth drill progression",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "i want a sequence in a minor key and emotional",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "write a dark rnb a sequence",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "give me a major key trap a chord progression",
+    "output_progression": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Minor start with major resolution",
+      "progression": "vi IV I I"
+    }
+  },
+  {
+    "input_prompt": "show me a emotional pop a chord progression",
+    "output_progression": "i v iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_tension_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Melancholic pop with natural minor v - softer, introspective",
+      "progression": "i v iv VI"
+    }
+  },
+  {
+    "input_prompt": "i want a 4-bar loop with a major feel and catchy",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "create a sad pop a progression",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Building energy pop progression",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "can i get a 4-bar loop with a major feel and aggressive",
+    "output_progression": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Extended tonic trap",
+      "progression": "I I V vi"
+    }
+  },
+  {
+    "input_prompt": "can i get a pop a chord sequence in a major key",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "make a rnb a chord sequence with a major feel",
+    "output_progression": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Smooth R&B with iii passing chord",
+      "progression": "vi iii IV I"
+    }
+  },
+  {
+    "input_prompt": "make a sultry rnb a 4-bar loop",
+    "output_progression": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Sultry R&B with natural minor v",
+      "progression": "i v i iv"
+    }
+  },
+  {
+    "input_prompt": "generate a neo-soul rnb a chord progression",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "make a rnb some chords with a minor feel",
+    "output_progression": "i VII III VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_ascending_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Ascending R&B progression",
+      "progression": "i VII III VI"
+    }
+  },
+  {
+    "input_prompt": "draft a trap a chord sequence with a major feel",
+    "output_progression": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Building resolution trap",
+      "progression": "vi IV V I"
+    }
+  },
+  {
+    "input_prompt": "generate a trap a chord progression in a major key",
+    "output_progression": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Minor start with major resolution",
+      "progression": "vi IV I I"
+    }
+  },
+  {
+    "input_prompt": "i need a sequence with a minor feel and minimal",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Smooth drill progression",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "give me a chord sequence in a major key and catchy",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "write a emotional pop a 4-bar loop",
+    "output_progression": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Emotional pop with iii color",
+      "progression": "I iii IV vi"
+    }
+  },
+  {
+    "input_prompt": "i need a trap some chords in a minor key",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "show me a sultry rnb a chord progression",
+    "output_progression": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Sultry R&B with natural minor v",
+      "progression": "i v i iv"
+    }
+  },
+  {
+    "input_prompt": "write a emotional pop some chords",
+    "output_progression": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Emotional pop with iii color",
+      "progression": "I iii IV vi"
+    }
+  },
+  {
+    "input_prompt": "generate a uplifting pop a progression",
+    "output_progression": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Uplifting minor with major chord focus",
+      "progression": "iv VI III VII"
+    }
+  },
+  {
+    "input_prompt": "uplifting uplifting pop",
+    "output_progression": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel",
+      "progression": "vi IV I V"
+    }
+  },
+  {
+    "input_prompt": "make a emotional pop some chords",
+    "output_progression": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Anthemic pop with major-heavy progression",
+      "progression": "VII III VI i"
+    }
+  },
+  {
+    "input_prompt": "write a dark pop a sequence",
+    "output_progression": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove",
+      "progression": "i i iv VI"
+    }
+  },
+  {
+    "input_prompt": "generate a trap a chord sequence in a major key",
+    "output_progression": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Moody trap emphasizing relative minor",
+      "progression": "vi IV vi V"
+    }
+  },
+  {
+    "input_prompt": "make a trap a progression with a major feel",
+    "output_progression": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Moody trap emphasizing relative minor",
+      "progression": "vi IV vi V"
+    }
+  },
+  {
+    "input_prompt": "show me a groove rnb a 4-bar loop",
+    "output_progression": "vi V IV V",
+    "metadata": {
+      "pattern_id": "rnb_major_groove_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Groovy R&B with V-IV-V movement",
+      "progression": "vi V IV V"
+    }
+  },
+  {
+    "input_prompt": "give me a chord progression with a minor feel and menacing",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Melancholic floating trap",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "draft a trap a 4-bar loop in a major key",
+    "output_progression": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Extended tonic trap",
+      "progression": "I I V vi"
+    }
+  },
+  {
+    "input_prompt": "make a chord sequence with a minor feel and smooth",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_modern_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Modern R&B progression with smooth movement",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "give me a progression with a major feel and menacing",
+    "output_progression": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Building resolution trap",
+      "progression": "vi IV V I"
+    }
+  },
+  {
+    "input_prompt": "i want a major key trap a sequence",
+    "output_progression": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Two-chord bounce trap",
+      "progression": "vi V vi V"
+    }
+  },
+  {
+    "input_prompt": "show me a chord progression in a minor key and dark",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "write a minor key rnb a sequence",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Gospel-influenced resolution to tonic",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "write a happy trap a sequence",
+    "output_progression": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Two-chord bounce trap",
+      "progression": "vi V vi V"
+    }
+  },
+  {
+    "input_prompt": "show me a major key rnb a progression",
+    "output_progression": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Classic soul with iii chord color",
+      "progression": "I iii vi V"
+    }
+  },
+  {
+    "input_prompt": "draft a uplifting trap some chords",
+    "output_progression": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Extended tonic trap",
+      "progression": "I I V vi"
+    }
+  },
+  {
+    "input_prompt": "make a uplifting pop a progression",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Building energy pop progression",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "can i get a progression in a major key and groove",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Gospel-influenced R&B turnaround",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "give me a rnb a sequence with a major feel",
+    "output_progression": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Smooth R&B with iii passing chord",
+      "progression": "vi iii IV I"
+    }
+  },
+  {
+    "input_prompt": "write a chord progression in a major key and uplifting",
+    "output_progression": "I iii IV V",
+    "metadata": {
+      "pattern_id": "pop_major_upbeat_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Bright uplifting pop with rare iii chord",
+      "progression": "I iii IV V"
+    }
+  },
+  {
+    "input_prompt": "draft a trap a sequence in a minor key",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "can i get a chord sequence in a minor key and menacing",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "make a 4-bar loop with a minor feel and menacing",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "write a menacing trap a progression",
+    "output_progression": "i iv i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_dark_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dark trap with subdominant tension",
+      "progression": "i iv i VI"
+    }
+  },
+  {
+    "input_prompt": "i want a atmospheric trap a chord sequence",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "can i get a happy trap a progression",
+    "output_progression": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Extended tonic trap",
+      "progression": "I I V vi"
+    }
+  },
+  {
+    "input_prompt": "generate a progression in a minor key and minimal",
+    "output_progression": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Minimal two-chord trap oscillation",
+      "progression": "i VI i VI"
+    }
+  },
+  {
+    "input_prompt": "show me a emotional pop a progression",
+    "output_progression": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement",
+      "progression": "i VI III VII"
+    }
+  },
+  {
+    "input_prompt": "i want a 4-bar loop with a minor feel and smooth",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_lifted_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "R&B starting on VI",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "can i get a major key trap a sequence",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "i need a menacing trap a 4-bar loop",
+    "output_progression": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Moody trap emphasizing relative minor",
+      "progression": "vi IV vi V"
+    }
+  },
+  {
+    "input_prompt": "i want a pop a progression with a major feel",
+    "output_progression": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "The 'four chord song' - timeless pop progression",
+      "progression": "I V vi IV"
+    }
+  },
+  {
+    "input_prompt": "make a menacing pop a progression",
+    "output_progression": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement",
+      "progression": "i VI III VII"
+    }
+  },
+  {
+    "input_prompt": "i need a rnb a chord sequence with a minor feel",
+    "output_progression": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Sultry R&B with natural minor v",
+      "progression": "i v i iv"
+    }
+  },
+  {
+    "input_prompt": "generate a pop a 4-bar loop with a minor feel",
+    "output_progression": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Anthemic pop with major-heavy progression",
+      "progression": "VII III VI i"
+    }
+  },
+  {
+    "input_prompt": "write a major key pop a sequence",
+    "output_progression": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel",
+      "progression": "vi IV I V"
+    }
+  },
+  {
+    "input_prompt": "can i get a rnb a progression with a major feel",
+    "output_progression": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with deceptive resolution to vi",
+      "progression": "I IV V vi"
+    }
+  },
+  {
+    "input_prompt": "create a sequence with a major feel and groove",
+    "output_progression": "I V vi iii",
+    "metadata": {
+      "pattern_id": "rnb_major_descending_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Descending R&B progression",
+      "progression": "I V vi iii"
+    }
+  },
+  {
+    "input_prompt": "generate a uplifting pop a chord progression",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Building energy pop progression",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "generate a major key pop some chords",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "show me a 4-bar loop in a minor key and smooth",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Gospel-influenced resolution to tonic",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "can i get a dark pop a 4-bar loop",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "show me a rnb a sequence in a minor key",
+    "output_progression": "i VII III VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_ascending_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Ascending R&B progression",
+      "progression": "i VII III VI"
+    }
+  },
+  {
+    "input_prompt": "give me a trap a sequence in a minor key",
+    "output_progression": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Minimal two-chord trap oscillation",
+      "progression": "i VI i VI"
+    }
+  },
+  {
+    "input_prompt": "write a dark trap a chord progression",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "create a dark rnb a 4-bar loop",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Soulful descent progression",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "create a chord progression in a minor key and smooth",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_lifted_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "R&B starting on VI",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "i want a pop a progression with a minor feel",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dramatic pop with descending motion",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "i want a major key rnb a chord progression",
+    "output_progression": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Classic soul with iii chord color",
+      "progression": "I iii vi V"
+    }
+  },
+  {
+    "input_prompt": "create a emotional pop a sequence",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Classic minor pop progression",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "make a chord progression in a major key and dance",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "i need a atmospheric trap a sequence",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "can i get a chord sequence in a major key and minimal",
+    "output_progression": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Minor start with major resolution",
+      "progression": "vi IV I I"
+    }
+  },
+  {
+    "input_prompt": "show me a major key rnb a chord progression",
+    "output_progression": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with strong tonic resolution",
+      "progression": "vi I V I"
+    }
+  },
+  {
+    "input_prompt": "can i get a menacing pop a progression",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "i need a chord sequence in a major key and dance",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "i need a happy trap a progression",
+    "output_progression": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Dark trap in major - starts on vi",
+      "progression": "vi vi ii V"
+    }
+  },
+  {
+    "input_prompt": "create a chord sequence in a major key and dance",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "write a uplifting rnb a 4-bar loop",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Gospel-influenced R&B turnaround",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "menacing sad trap",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "i need a smooth rnb a chord progression",
+    "output_progression": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Classic soul with iii chord color",
+      "progression": "I iii vi V"
+    }
+  },
+  {
+    "input_prompt": "make a 4-bar loop in a minor key and dark",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "i want a happy pop a progression",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "i want a uplifting pop a sequence",
+    "output_progression": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel",
+      "progression": "vi IV I V"
+    }
+  },
+  {
+    "input_prompt": "can i get a major key rnb a chord sequence",
+    "output_progression": "I V vi iii",
+    "metadata": {
+      "pattern_id": "rnb_major_descending_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Descending R&B progression",
+      "progression": "I V vi iii"
+    }
+  },
+  {
+    "input_prompt": "menacing dark trap",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "generate a moody trap some chords",
+    "output_progression": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Minimal two-chord trap oscillation",
+      "progression": "i VI i VI"
+    }
+  },
+  {
+    "input_prompt": "uplifting uplifting pop",
+    "output_progression": "I iii IV V",
+    "metadata": {
+      "pattern_id": "pop_major_upbeat_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Bright uplifting pop with rare iii chord",
+      "progression": "I iii IV V"
+    }
+  },
+  {
+    "input_prompt": "make a happy pop some chords",
+    "output_progression": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel",
+      "progression": "vi IV I V"
+    }
+  },
+  {
+    "input_prompt": "draft a uplifting pop a chord progression",
+    "output_progression": "I iii IV V",
+    "metadata": {
+      "pattern_id": "pop_major_upbeat_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Bright uplifting pop with rare iii chord",
+      "progression": "I iii IV V"
+    }
+  },
+  {
+    "input_prompt": "give me a dark trap a chord sequence",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "generate a happy pop some chords",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "dark trap",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "show me a dark trap some chords",
+    "output_progression": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Dark trap in major - starts on vi",
+      "progression": "vi vi ii V"
+    }
+  },
+  {
+    "input_prompt": "i need a chord progression in a minor key and smooth",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_modern_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Modern R&B progression with smooth movement",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "i need a chord sequence with a minor feel and menacing",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Melancholic floating trap",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "make a rnb a chord sequence with a major feel",
+    "output_progression": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with strong tonic resolution",
+      "progression": "vi I V I"
+    }
+  },
+  {
+    "input_prompt": "draft a 4-bar loop with a minor feel and menacing",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "generate a trap a progression with a major feel",
+    "output_progression": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Building resolution trap",
+      "progression": "vi IV V I"
+    }
+  },
+  {
+    "input_prompt": "write a pop some chords with a major feel",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "i want a uplifting pop a progression",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dramatic pop with descending motion",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "draft a trap a chord sequence in a minor key",
+    "output_progression": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Minimal two-chord trap oscillation",
+      "progression": "i VI i VI"
+    }
+  },
+  {
+    "input_prompt": "create a sultry rnb a sequence",
+    "output_progression": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Sultry R&B with natural minor v",
+      "progression": "i v i iv"
+    }
+  },
+  {
+    "input_prompt": "create a trap a chord progression with a minor feel",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "i want a chord sequence with a minor feel and smooth",
+    "output_progression": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Smooth R&B with major III resolution",
+      "progression": "i iv VII III"
+    }
+  },
+  {
+    "input_prompt": "i need a rnb some chords in a major key",
+    "output_progression": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Smooth R&B with iii passing chord",
+      "progression": "vi iii IV I"
+    }
+  },
+  {
+    "input_prompt": "i want a 4-bar loop in a minor key and neo-soul",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "generate a sad rnb a sequence",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "rnb_minor_resolution_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Gospel-influenced resolution to tonic",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "make a uplifting pop a chord sequence",
+    "output_progression": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Uplifting minor with major chord focus",
+      "progression": "iv VI III VII"
+    }
+  },
+  {
+    "input_prompt": "smooth uplifting rnb",
+    "output_progression": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with tension-release movement",
+      "progression": "vi V IV I"
+    }
+  },
+  {
+    "input_prompt": "soulful rnb",
+    "output_progression": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with deceptive resolution to vi",
+      "progression": "I IV V vi"
+    }
+  },
+  {
+    "input_prompt": "can i get a progression in a major key and smooth",
+    "output_progression": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with tension-release movement",
+      "progression": "vi V IV I"
+    }
+  },
+  {
+    "input_prompt": "i want a bright trap a sequence",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "i want a chord sequence in a minor key and emotional",
+    "output_progression": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Anthemic pop with major-heavy progression",
+      "progression": "VII III VI i"
+    }
+  },
+  {
+    "input_prompt": "draft a emotional pop a 4-bar loop",
+    "output_progression": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement",
+      "progression": "i VI III VII"
+    }
+  },
+  {
+    "input_prompt": "create a sequence in a major key and smooth",
+    "output_progression": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Smooth R&B with iii passing chord",
+      "progression": "vi iii IV I"
+    }
+  },
+  {
+    "input_prompt": "write a rnb a sequence in a major key",
+    "output_progression": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with deceptive resolution to vi",
+      "progression": "I IV V vi"
+    }
+  },
+  {
+    "input_prompt": "can i get a chord progression with a minor feel and sultry",
+    "output_progression": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Sultry R&B with natural minor v",
+      "progression": "i v i iv"
+    }
+  },
+  {
+    "input_prompt": "make some chords with a major feel and groove",
+    "output_progression": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with repeated iii color tone",
+      "progression": "vi iii V iii"
+    }
+  },
+  {
+    "input_prompt": "can i get a rnb some chords with a major feel",
+    "output_progression": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with repeated iii color tone",
+      "progression": "vi iii V iii"
+    }
+  },
+  {
+    "input_prompt": "i want a happy trap a 4-bar loop",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "draft a sad trap a chord sequence",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "sad pop",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Classic minor pop progression",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "draft a 4-bar loop with a major feel and soulful",
+    "output_progression": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with deceptive resolution to vi",
+      "progression": "I IV V vi"
+    }
+  },
+  {
+    "input_prompt": "i want a uplifting rnb a sequence",
+    "output_progression": "I V vi iii",
+    "metadata": {
+      "pattern_id": "rnb_major_descending_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Descending R&B progression",
+      "progression": "I V vi iii"
+    }
+  },
+  {
+    "input_prompt": "write a chord progression with a major feel and minimal",
+    "output_progression": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Minor start with major resolution",
+      "progression": "vi IV I I"
+    }
+  },
+  {
+    "input_prompt": "generate a chord sequence in a minor key and dance",
+    "output_progression": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove",
+      "progression": "i i iv VI"
+    }
+  },
+  {
+    "input_prompt": "generate a dark trap a chord progression",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "give me a bright pop a progression",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "make a chord progression with a major feel and catchy",
+    "output_progression": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "The 'four chord song' - timeless pop progression",
+      "progression": "I V vi IV"
+    }
+  },
+  {
+    "input_prompt": "can i get a chord progression in a major key and smooth",
+    "output_progression": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Classic soul with iii chord color",
+      "progression": "I iii vi V"
+    }
+  },
+  {
+    "input_prompt": "i need a sad rnb a chord progression",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "create a sad rnb a sequence",
+    "output_progression": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Sultry R&B with natural minor v",
+      "progression": "i v i iv"
+    }
+  },
+  {
+    "input_prompt": "generate a major key trap a progression",
+    "output_progression": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Moody trap emphasizing relative minor",
+      "progression": "vi IV vi V"
+    }
+  },
+  {
+    "input_prompt": "write a progression in a major key and aggressive",
+    "output_progression": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Extended tonic trap",
+      "progression": "I I V vi"
+    }
+  },
+  {
+    "input_prompt": "make a major key pop a chord progression",
+    "output_progression": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "The 'four chord song' - timeless pop progression",
+      "progression": "I V vi IV"
+    }
+  },
+  {
+    "input_prompt": "create a happy trap a progression",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "give me a trap a sequence in a minor key",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "i need a 4-bar loop with a major feel and uplifting",
+    "output_progression": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Pop starting on IV for lift",
+      "progression": "IV I vi V"
+    }
+  },
+  {
+    "input_prompt": "generate a uplifting rnb a progression",
+    "output_progression": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Smooth R&B with iii passing chord",
+      "progression": "vi iii IV I"
+    }
+  },
+  {
+    "input_prompt": "i want a sequence in a major key and dark",
+    "output_progression": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Dark trap in major - starts on vi",
+      "progression": "vi vi ii V"
+    }
+  },
+  {
+    "input_prompt": "draft a chord progression with a minor feel and smooth",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_lifted_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "R&B starting on VI",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "write a menacing trap a sequence",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "show me a radio-friendly pop a sequence",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "pop_minor_radio_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Radio-friendly minor - starts on VI for brighter entry",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "give me a chord progression with a major feel and groove",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Gospel-influenced R&B turnaround",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "write a 4-bar loop in a major key and menacing",
+    "output_progression": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Moody trap emphasizing relative minor",
+      "progression": "vi IV vi V"
+    }
+  },
+  {
+    "input_prompt": "atmospheric bright trap",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "write a rnb some chords in a minor key",
+    "output_progression": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Groovy R&B starting on v",
+      "progression": "v i III VII"
+    }
+  },
+  {
+    "input_prompt": "generate some chords with a major feel and aggressive",
+    "output_progression": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Extended tonic trap",
+      "progression": "I I V vi"
+    }
+  },
+  {
+    "input_prompt": "make a trap a 4-bar loop in a major key",
+    "output_progression": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Atmospheric trap with ii-vi movement",
+      "progression": "ii vi IV IV"
+    }
+  },
+  {
+    "input_prompt": "can i get some chords in a minor key and emotional",
+    "output_progression": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement",
+      "progression": "i VI III VII"
+    }
+  },
+  {
+    "input_prompt": "show me a aggressive trap a sequence",
+    "output_progression": "I vi I vi",
+    "metadata": {
+      "pattern_id": "trap_major_bouncy_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Bouncy trap alternating major-minor",
+      "progression": "I vi I vi"
+    }
+  },
+  {
+    "input_prompt": "create a dance pop some chords",
+    "output_progression": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove",
+      "progression": "i i iv VI"
+    }
+  },
+  {
+    "input_prompt": "i want a rnb a 4-bar loop in a minor key",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "show me a happy trap a progression",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "i need a smooth rnb a progression",
+    "output_progression": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Classic soul with iii chord color",
+      "progression": "I iii vi V"
+    }
+  },
+  {
+    "input_prompt": "i want a smooth rnb a chord progression",
+    "output_progression": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Smooth R&B with major III resolution",
+      "progression": "i iv VII III"
+    }
+  },
+  {
+    "input_prompt": "give me a pop a chord sequence with a minor feel",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Classic minor pop progression",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "i need a sequence with a minor feel and minimal",
+    "output_progression": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Minimal two-chord trap oscillation",
+      "progression": "i VI i VI"
+    }
+  },
+  {
+    "input_prompt": "show me a chord sequence in a major key and dark",
+    "output_progression": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Dark trap in major - starts on vi",
+      "progression": "vi vi ii V"
+    }
+  },
+  {
+    "input_prompt": "i need a major key pop a chord sequence",
+    "output_progression": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Pop starting on IV for lift",
+      "progression": "IV I vi V"
+    }
+  },
+  {
+    "input_prompt": "write a bright pop a progression",
+    "output_progression": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Emotional pop with iii color",
+      "progression": "I iii IV vi"
+    }
+  },
+  {
+    "input_prompt": "i want a neo-soul rnb some chords",
+    "output_progression": "i VII III VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_ascending_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Ascending R&B progression",
+      "progression": "i VII III VI"
+    }
+  },
+  {
+    "input_prompt": "i want some chords with a major feel and radio-friendly",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "emotional menacing pop",
+    "output_progression": "i v iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_tension_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Melancholic pop with natural minor v - softer, introspective",
+      "progression": "i v iv VI"
+    }
+  },
+  {
+    "input_prompt": "make a trap some chords with a minor feel",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Melancholic floating trap",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "give me a radio-friendly pop a chord progression",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "can i get a progression in a minor key and emotional",
+    "output_progression": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement",
+      "progression": "i VI III VII"
+    }
+  },
+  {
+    "input_prompt": "can i get a pop some chords in a major key",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "minor key rnb",
+    "output_progression": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Groovy R&B starting on v",
+      "progression": "v i III VII"
+    }
+  },
+  {
+    "input_prompt": "can i get a bright trap a progression",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "i want a dark rnb a 4-bar loop",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_modern_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Modern R&B progression with smooth movement",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "generate a chord progression with a minor feel and dance",
+    "output_progression": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove",
+      "progression": "i i iv VI"
+    }
+  },
+  {
+    "input_prompt": "i need a chord sequence with a minor feel and emotional",
+    "output_progression": "i v iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_tension_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Melancholic pop with natural minor v - softer, introspective",
+      "progression": "i v iv VI"
+    }
+  },
+  {
+    "input_prompt": "draft a uplifting pop a chord sequence",
+    "output_progression": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Pop starting on IV for lift",
+      "progression": "IV I vi V"
+    }
+  },
+  {
+    "input_prompt": "give me a progression with a minor feel and uplifting",
+    "output_progression": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Uplifting minor with major chord focus",
+      "progression": "iv VI III VII"
+    }
+  },
+  {
+    "input_prompt": "draft a 4-bar loop in a major key and atmospheric",
+    "output_progression": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Atmospheric trap with ii-vi movement",
+      "progression": "ii vi IV IV"
+    }
+  },
+  {
+    "input_prompt": "i want a uplifting trap a chord progression",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "generate a bright pop a 4-bar loop",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "write a dance pop a progression",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "draft a rnb a sequence with a major feel",
+    "output_progression": "ii V I vi",
+    "metadata": {
+      "pattern_id": "rnb_major_jazz_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Jazz-influenced ii-V-I R&B",
+      "progression": "ii V I vi"
+    }
+  },
+  {
+    "input_prompt": "draft a minor key pop a chord progression",
+    "output_progression": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Anthemic pop with major-heavy progression",
+      "progression": "VII III VI i"
+    }
+  },
+  {
+    "input_prompt": "i want a dark rnb a sequence",
+    "output_progression": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Sultry R&B with natural minor v",
+      "progression": "i v i iv"
+    }
+  },
+  {
+    "input_prompt": "can i get a progression with a minor feel and dance",
+    "output_progression": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove",
+      "progression": "i i iv VI"
+    }
+  },
+  {
+    "input_prompt": "can i get a rnb a sequence with a minor feel",
+    "output_progression": "i VII III VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_ascending_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Ascending R&B progression",
+      "progression": "i VII III VI"
+    }
+  },
+  {
+    "input_prompt": "create a major key trap some chords",
+    "output_progression": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Dark trap in major - starts on vi",
+      "progression": "vi vi ii V"
+    }
+  },
+  {
+    "input_prompt": "draft a minor key pop a chord sequence",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Classic minor pop progression",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "i need a emotional pop some chords",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "write a dark pop a progression",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "pop_minor_radio_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Radio-friendly minor - starts on VI for brighter entry",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "show me a pop a chord progression with a major feel",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "draft a minor key trap a chord progression",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "i want a uplifting trap a 4-bar loop",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "can i get a trap a sequence with a minor feel",
+    "output_progression": "i iv i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_dark_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dark trap with subdominant tension",
+      "progression": "i iv i VI"
+    }
+  },
+  {
+    "input_prompt": "write a chord sequence in a major key and radio-friendly",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "can i get a dance pop a 4-bar loop",
+    "output_progression": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Simple effective pop pattern",
+      "progression": "I vi I V"
+    }
+  },
+  {
+    "input_prompt": "write a uplifting trap a chord progression",
+    "output_progression": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Two-chord bounce trap",
+      "progression": "vi V vi V"
+    }
+  },
+  {
+    "input_prompt": "i need a progression with a major feel and soulful",
+    "output_progression": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with deceptive resolution to vi",
+      "progression": "I IV V vi"
+    }
+  },
+  {
+    "input_prompt": "create a pop a chord progression with a major feel",
+    "output_progression": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Pop starting on IV for lift",
+      "progression": "IV I vi V"
+    }
+  },
+  {
+    "input_prompt": "write a happy rnb a chord progression",
+    "output_progression": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with strong tonic resolution",
+      "progression": "vi I V I"
+    }
+  },
+  {
+    "input_prompt": "i want a minor key trap a chord sequence",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "generate a menacing trap some chords",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "create a chord progression in a minor key and neo-soul",
+    "output_progression": "i VII III VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_ascending_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Ascending R&B progression",
+      "progression": "i VII III VI"
+    }
+  },
+  {
+    "input_prompt": "show me a pop a 4-bar loop with a minor feel",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "give me a rnb a chord sequence in a major key",
+    "output_progression": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with repeated iii color tone",
+      "progression": "vi iii V iii"
+    }
+  },
+  {
+    "input_prompt": "i need a uplifting pop a progression",
+    "output_progression": "vi IV I V",
+    "metadata": {
+      "pattern_id": "pop_major_alternative_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Start on vi for bittersweet modern pop feel",
+      "progression": "vi IV I V"
+    }
+  },
+  {
+    "input_prompt": "show me a rnb a progression with a major feel",
+    "output_progression": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with repeated iii color tone",
+      "progression": "vi iii V iii"
+    }
+  },
+  {
+    "input_prompt": "can i get a minor key pop a chord sequence",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "write a progression in a minor key and uplifting",
+    "output_progression": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Uplifting minor with major chord focus",
+      "progression": "iv VI III VII"
+    }
+  },
+  {
+    "input_prompt": "can i get a chord progression in a major key and emotional",
+    "output_progression": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Emotional pop with iii color",
+      "progression": "I iii IV vi"
+    }
+  },
+  {
+    "input_prompt": "generate a smooth rnb a chord sequence",
+    "output_progression": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with tension-release movement",
+      "progression": "vi V IV I"
+    }
+  },
+  {
+    "input_prompt": "give me a pop some chords with a minor feel",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Classic minor pop progression",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "show me a rnb a progression in a minor key",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Soulful descent progression",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "create some chords with a minor feel and soulful",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Soulful descent progression",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "create a pop a progression in a major key",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "can i get a trap a sequence with a major feel",
+    "output_progression": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Two-chord bounce trap",
+      "progression": "vi V vi V"
+    }
+  },
+  {
+    "input_prompt": "uplifting rnb",
+    "output_progression": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Smooth R&B with iii passing chord",
+      "progression": "vi iii IV I"
+    }
+  },
+  {
+    "input_prompt": "i need a pop a progression with a major feel",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "minor key pop",
+    "output_progression": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Anthemic pop with major-heavy progression",
+      "progression": "VII III VI i"
+    }
+  },
+  {
+    "input_prompt": "create a chord sequence with a major feel and radio-friendly",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "draft a dark trap a progression",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "give me a major key pop a progression",
+    "output_progression": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Pop starting on IV for lift",
+      "progression": "IV I vi V"
+    }
+  },
+  {
+    "input_prompt": "draft a progression in a major key and radio-friendly",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "create a major key pop a chord progression",
+    "output_progression": "I iii IV V",
+    "metadata": {
+      "pattern_id": "pop_major_upbeat_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Bright uplifting pop with rare iii chord",
+      "progression": "I iii IV V"
+    }
+  },
+  {
+    "input_prompt": "write a dance pop a chord progression",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "write a progression in a minor key and sultry",
+    "output_progression": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Sultry R&B with natural minor v",
+      "progression": "i v i iv"
+    }
+  },
+  {
+    "input_prompt": "i want a trap some chords in a major key",
+    "output_progression": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Atmospheric trap with ii-vi movement",
+      "progression": "ii vi IV IV"
+    }
+  },
+  {
+    "input_prompt": "create a rnb a chord sequence in a minor key",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "rnb_minor_soulful_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Soulful descent progression",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "i need a trap a progression in a major key",
+    "output_progression": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Dark trap in major - starts on vi",
+      "progression": "vi vi ii V"
+    }
+  },
+  {
+    "input_prompt": "neo-soul sad rnb",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "draft some chords in a minor key and radio-friendly",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "pop_minor_radio_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Radio-friendly minor - starts on VI for brighter entry",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "draft a emotional pop a 4-bar loop",
+    "output_progression": "i v iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_tension_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Melancholic pop with natural minor v - softer, introspective",
+      "progression": "i v iv VI"
+    }
+  },
+  {
+    "input_prompt": "create a trap a chord progression with a major feel",
+    "output_progression": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Extended tonic trap",
+      "progression": "I I V vi"
+    }
+  },
+  {
+    "input_prompt": "generate a menacing trap a 4-bar loop",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "make a dark pop a 4-bar loop",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Building energy pop progression",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "create a soulful rnb a chord sequence",
+    "output_progression": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with deceptive resolution to vi",
+      "progression": "I IV V vi"
+    }
+  },
+  {
+    "input_prompt": "show me a 4-bar loop in a major key and menacing",
+    "output_progression": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Building resolution trap",
+      "progression": "vi IV V I"
+    }
+  },
+  {
+    "input_prompt": "draft a rnb a chord progression in a major key",
+    "output_progression": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with repeated iii color tone",
+      "progression": "vi iii V iii"
+    }
+  },
+  {
+    "input_prompt": "can i get a pop a chord sequence in a major key",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "catchy pop",
+    "output_progression": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "The 'four chord song' - timeless pop progression",
+      "progression": "I V vi IV"
+    }
+  },
+  {
+    "input_prompt": "i want a sequence in a minor key and menacing",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "dark rnb",
+    "output_progression": "i v i iv",
+    "metadata": {
+      "pattern_id": "rnb_minor_sultry_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Sultry R&B with natural minor v",
+      "progression": "i v i iv"
+    }
+  },
+  {
+    "input_prompt": "i need a minimal trap some chords",
+    "output_progression": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Minor start with major resolution",
+      "progression": "vi IV I I"
+    }
+  },
+  {
+    "input_prompt": "i want a dance pop a chord sequence",
+    "output_progression": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Simple effective pop pattern",
+      "progression": "I vi I V"
+    }
+  },
+  {
+    "input_prompt": "draft a uplifting pop a progression",
+    "output_progression": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Simple effective pop pattern",
+      "progression": "I vi I V"
+    }
+  },
+  {
+    "input_prompt": "can i get a chord progression with a minor feel and minimal",
+    "output_progression": "i VI i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_minimal_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Minimal two-chord trap oscillation",
+      "progression": "i VI i VI"
+    }
+  },
+  {
+    "input_prompt": "draft a radio-friendly pop a 4-bar loop",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "write a bright rnb a progression",
+    "output_progression": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with strong tonic resolution",
+      "progression": "vi I V I"
+    }
+  },
+  {
+    "input_prompt": "i need a uplifting pop a sequence",
+    "output_progression": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Uplifting minor with major chord focus",
+      "progression": "iv VI III VII"
+    }
+  },
+  {
+    "input_prompt": "i want a 4-bar loop with a minor feel and uplifting",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Building energy pop progression",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "generate a chord progression with a major feel and groove",
+    "output_progression": "I V vi iii",
+    "metadata": {
+      "pattern_id": "rnb_major_descending_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Descending R&B progression",
+      "progression": "I V vi iii"
+    }
+  },
+  {
+    "input_prompt": "generate a major key pop some chords",
+    "output_progression": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "The 'four chord song' - timeless pop progression",
+      "progression": "I V vi IV"
+    }
+  },
+  {
+    "input_prompt": "generate a rnb a 4-bar loop in a major key",
+    "output_progression": "ii V I vi",
+    "metadata": {
+      "pattern_id": "rnb_major_jazz_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Jazz-influenced ii-V-I R&B",
+      "progression": "ii V I vi"
+    }
+  },
+  {
+    "input_prompt": "make a menacing trap some chords",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "generate a groove rnb a chord progression",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Gospel-influenced R&B turnaround",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "generate a happy rnb a chord progression",
+    "output_progression": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with tension-release movement",
+      "progression": "vi V IV I"
+    }
+  },
+  {
+    "input_prompt": "make a minor key rnb a chord sequence",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "show me a emotional pop a chord progression",
+    "output_progression": "I iii IV vi",
+    "metadata": {
+      "pattern_id": "pop_major_emotional_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Emotional pop with iii color",
+      "progression": "I iii IV vi"
+    }
+  },
+  {
+    "input_prompt": "i want a smooth rnb a chord sequence",
+    "output_progression": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with tension-release movement",
+      "progression": "vi V IV I"
+    }
+  },
+  {
+    "input_prompt": "show me a menacing pop some chords",
+    "output_progression": "VII III VI i",
+    "metadata": {
+      "pattern_id": "pop_minor_anthemic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Anthemic pop with major-heavy progression",
+      "progression": "VII III VI i"
+    }
+  },
+  {
+    "input_prompt": "can i get a bright pop a chord progression",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "write a major key rnb a chord sequence",
+    "output_progression": "I IV V vi",
+    "metadata": {
+      "pattern_id": "rnb_major_deceptive_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with deceptive resolution to vi",
+      "progression": "I IV V vi"
+    }
+  },
+  {
+    "input_prompt": "create a happy trap a 4-bar loop",
+    "output_progression": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Minor start with major resolution",
+      "progression": "vi IV I I"
+    }
+  },
+  {
+    "input_prompt": "draft a minor key trap a chord progression",
+    "output_progression": "VI iv i v",
+    "metadata": {
+      "pattern_id": "trap_minor_moody_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Moody and emotional trap",
+      "progression": "VI iv i v"
+    }
+  },
+  {
+    "input_prompt": "i need a chord progression in a minor key and aggressive",
+    "output_progression": "i VII iv iv",
+    "metadata": {
+      "pattern_id": "trap_minor_aggressive_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Aggressive trap with doubled iv ending",
+      "progression": "i VII iv iv"
+    }
+  },
+  {
+    "input_prompt": "minimal menacing trap",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Smooth drill progression",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "major key pop",
+    "output_progression": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Pop starting on IV for lift",
+      "progression": "IV I vi V"
+    }
+  },
+  {
+    "input_prompt": "write a sequence in a major key and catchy",
+    "output_progression": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "The 'four chord song' - timeless pop progression",
+      "progression": "I V vi IV"
+    }
+  },
+  {
+    "input_prompt": "make a trap a progression in a major key",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "i need a progression in a major key and sultry",
+    "output_progression": "ii V I vi",
+    "metadata": {
+      "pattern_id": "rnb_major_jazz_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Jazz-influenced ii-V-I R&B",
+      "progression": "ii V I vi"
+    }
+  },
+  {
+    "input_prompt": "draft a dark rnb a progression",
+    "output_progression": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Smooth R&B with major III resolution",
+      "progression": "i iv VII III"
+    }
+  },
+  {
+    "input_prompt": "happy trap",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "make a major key rnb a sequence",
+    "output_progression": "ii V I vi",
+    "metadata": {
+      "pattern_id": "rnb_major_jazz_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Jazz-influenced ii-V-I R&B",
+      "progression": "ii V I vi"
+    }
+  },
+  {
+    "input_prompt": "i need a uplifting pop a progression",
+    "output_progression": "I iii IV V",
+    "metadata": {
+      "pattern_id": "pop_major_upbeat_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Bright uplifting pop with rare iii chord",
+      "progression": "I iii IV V"
+    }
+  },
+  {
+    "input_prompt": "write a sequence in a major key and catchy",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "make a pop a progression in a minor key",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "pop_minor_building_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Building energy pop progression",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "generate a trap a chord progression with a minor feel",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "make a trap a progression with a minor feel",
+    "output_progression": "i iv i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_dark_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dark trap with subdominant tension",
+      "progression": "i iv i VI"
+    }
+  },
+  {
+    "input_prompt": "can i get a menacing rnb a chord sequence",
+    "output_progression": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Smooth R&B with major III resolution",
+      "progression": "i iv VII III"
+    }
+  },
+  {
+    "input_prompt": "i need a pop some chords with a major feel",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "draft a sequence in a major key and dance",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "i need a rnb a progression in a minor key",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_modern_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Modern R&B progression with smooth movement",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "generate a sequence in a minor key and emotional",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "groove happy rnb",
+    "output_progression": "I V vi iii",
+    "metadata": {
+      "pattern_id": "rnb_major_descending_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Descending R&B progression",
+      "progression": "I V vi iii"
+    }
+  },
+  {
+    "input_prompt": "generate a groove rnb a 4-bar loop",
+    "output_progression": "vi V IV V",
+    "metadata": {
+      "pattern_id": "rnb_major_groove_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Groovy R&B with V-IV-V movement",
+      "progression": "vi V IV V"
+    }
+  },
+  {
+    "input_prompt": "i want a uplifting pop a sequence",
+    "output_progression": "I iii IV V",
+    "metadata": {
+      "pattern_id": "pop_major_upbeat_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Bright uplifting pop with rare iii chord",
+      "progression": "I iii IV V"
+    }
+  },
+  {
+    "input_prompt": "i want a trap some chords with a major feel",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "i need a trap a chord sequence in a minor key",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Smooth drill progression",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "generate a uplifting trap a sequence",
+    "output_progression": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Minor start with major resolution",
+      "progression": "vi IV I I"
+    }
+  },
+  {
+    "input_prompt": "menacing rnb",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "can i get a chord progression in a minor key and smooth",
+    "output_progression": "i iv VII III",
+    "metadata": {
+      "pattern_id": "rnb_minor_smooth_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Smooth R&B with major III resolution",
+      "progression": "i iv VII III"
+    }
+  },
+  {
+    "input_prompt": "show me a trap a sequence in a major key",
+    "output_progression": "vi IV V I",
+    "metadata": {
+      "pattern_id": "trap_major_building_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Building resolution trap",
+      "progression": "vi IV V I"
+    }
+  },
+  {
+    "input_prompt": "i need some chords with a minor feel and neo-soul",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "write a smooth rnb a 4-bar loop",
+    "output_progression": "I iii vi V",
+    "metadata": {
+      "pattern_id": "rnb_major_soul_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Classic soul with iii chord color",
+      "progression": "I iii vi V"
+    }
+  },
+  {
+    "input_prompt": "i need a dark rnb some chords",
+    "output_progression": "i VI iv VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_modern_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Modern R&B progression with smooth movement",
+      "progression": "i VI iv VII"
+    }
+  },
+  {
+    "input_prompt": "make a minor key trap a chord progression",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "trap_minor_drifting_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Melancholic floating trap",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "write a atmospheric trap a 4-bar loop",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "i want a radio-friendly pop a chord sequence",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "give me a pop a chord sequence with a minor feel",
+    "output_progression": "i v iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_tension_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Melancholic pop with natural minor v - softer, introspective",
+      "progression": "i v iv VI"
+    }
+  },
+  {
+    "input_prompt": "draft a trap some chords with a major feel",
+    "output_progression": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Atmospheric trap with ii-vi movement",
+      "progression": "ii vi IV IV"
+    }
+  },
+  {
+    "input_prompt": "can i get a chord progression with a minor feel and emotional",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "give me a dark rnb a chord progression",
+    "output_progression": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Groovy R&B starting on v",
+      "progression": "v i III VII"
+    }
+  },
+  {
+    "input_prompt": "write a pop a progression with a major feel",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "draft a pop some chords in a major key",
+    "output_progression": "IV I vi V",
+    "metadata": {
+      "pattern_id": "pop_major_lifted_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Pop starting on IV for lift",
+      "progression": "IV I vi V"
+    }
+  },
+  {
+    "input_prompt": "i want a minor key rnb some chords",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "show me a 4-bar loop in a minor key and neo-soul",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "give me a aggressive trap a chord sequence",
+    "output_progression": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Two-chord bounce trap",
+      "progression": "vi V vi V"
+    }
+  },
+  {
+    "input_prompt": "write a sequence in a major key and groove",
+    "output_progression": "vi iii V iii",
+    "metadata": {
+      "pattern_id": "rnb_major_color_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with repeated iii color tone",
+      "progression": "vi iii V iii"
+    }
+  },
+  {
+    "input_prompt": "show me a uplifting pop a 4-bar loop",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "pop_major_jazz_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Jazz-influenced pop progression",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "i want a trap a 4-bar loop in a minor key",
+    "output_progression": "i iv i VI",
+    "metadata": {
+      "pattern_id": "trap_minor_dark_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dark trap with subdominant tension",
+      "progression": "i iv i VI"
+    }
+  },
+  {
+    "input_prompt": "can i get a minimal trap a chord sequence",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "write a dance pop a chord sequence",
+    "output_progression": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Simple effective pop pattern",
+      "progression": "I vi I V"
+    }
+  },
+  {
+    "input_prompt": "uplifting trap",
+    "output_progression": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Atmospheric trap with ii-vi movement",
+      "progression": "ii vi IV IV"
+    }
+  },
+  {
+    "input_prompt": "can i get a minor key trap a chord sequence",
+    "output_progression": "VI iv i v",
+    "metadata": {
+      "pattern_id": "trap_minor_moody_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Moody and emotional trap",
+      "progression": "VI iv i v"
+    }
+  },
+  {
+    "input_prompt": "draft a minimal trap a sequence",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "make some chords in a minor key and uplifting",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dramatic pop with descending motion",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "generate a sultry rnb a 4-bar loop",
+    "output_progression": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Groovy R&B starting on v",
+      "progression": "v i III VII"
+    }
+  },
+  {
+    "input_prompt": "draft a emotional pop a sequence",
+    "output_progression": "i VII iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_classic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Classic minor pop progression",
+      "progression": "i VII iv VI"
+    }
+  },
+  {
+    "input_prompt": "give me a moody trap a 4-bar loop",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "major key rnb",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Gospel-influenced R&B turnaround",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "can i get a minor key trap a chord progression",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "create some chords with a minor feel and menacing",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "minor key rnb",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "give me some chords in a major key and groove",
+    "output_progression": "I vi ii V",
+    "metadata": {
+      "pattern_id": "rnb_major_gospel_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Gospel-influenced R&B turnaround",
+      "progression": "I vi ii V"
+    }
+  },
+  {
+    "input_prompt": "generate a rnb some chords with a minor feel",
+    "output_progression": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Groovy R&B starting on v",
+      "progression": "v i III VII"
+    }
+  },
+  {
+    "input_prompt": "give me a pop some chords with a minor feel",
+    "output_progression": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Uplifting minor with major chord focus",
+      "progression": "iv VI III VII"
+    }
+  },
+  {
+    "input_prompt": "sad trap",
+    "output_progression": "VI iv i v",
+    "metadata": {
+      "pattern_id": "trap_minor_moody_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Moody and emotional trap",
+      "progression": "VI iv i v"
+    }
+  },
+  {
+    "input_prompt": "show me a menacing pop a chord progression",
+    "output_progression": "iv VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_uplifting_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Uplifting minor with major chord focus",
+      "progression": "iv VI III VII"
+    }
+  },
+  {
+    "input_prompt": "draft a 4-bar loop in a minor key and minimal",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Smooth drill progression",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "write a chord progression with a minor feel and neo-soul",
+    "output_progression": "i VII v VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_neo_soul_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul influenced with v-VI resolution",
+      "progression": "i VII v VI"
+    }
+  },
+  {
+    "input_prompt": "write a atmospheric trap a sequence",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "create a sequence in a major key and menacing",
+    "output_progression": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Moody trap emphasizing relative minor",
+      "progression": "vi IV vi V"
+    }
+  },
+  {
+    "input_prompt": "show me a bright rnb a chord progression",
+    "output_progression": "vi iii IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_smooth_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Smooth R&B with iii passing chord",
+      "progression": "vi iii IV I"
+    }
+  },
+  {
+    "input_prompt": "show me a radio-friendly pop a chord progression",
+    "output_progression": "vi I V IV",
+    "metadata": {
+      "pattern_id": "pop_major_modern_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Modern pop progression",
+      "progression": "vi I V IV"
+    }
+  },
+  {
+    "input_prompt": "write a chord sequence in a major key and radio-friendly",
+    "output_progression": "I IV ii V",
+    "metadata": {
+      "pattern_id": "pop_major_smooth_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Smooth pop with ii-V movement",
+      "progression": "I IV ii V"
+    }
+  },
+  {
+    "input_prompt": "i want a sequence in a major key and aggressive",
+    "output_progression": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Extended tonic trap",
+      "progression": "I I V vi"
+    }
+  },
+  {
+    "input_prompt": "create a 4-bar loop with a minor feel and dark",
+    "output_progression": "i iidim VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_dissonant_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Dissonant eerie trap/drill",
+      "progression": "i iidim VII i"
+    }
+  },
+  {
+    "input_prompt": "make a sultry rnb a sequence",
+    "output_progression": "ii V I vi",
+    "metadata": {
+      "pattern_id": "rnb_major_jazz_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Jazz-influenced ii-V-I R&B",
+      "progression": "ii V I vi"
+    }
+  },
+  {
+    "input_prompt": "i want a aggressive trap a chord progression",
+    "output_progression": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Two-chord bounce trap",
+      "progression": "vi V vi V"
+    }
+  },
+  {
+    "input_prompt": "show me a sequence in a major key and atmospheric",
+    "output_progression": "IV I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_lifted_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Lifted trap starting on IV",
+      "progression": "IV I V vi"
+    }
+  },
+  {
+    "input_prompt": "dark happy trap",
+    "output_progression": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Dark trap in major - starts on vi",
+      "progression": "vi vi ii V"
+    }
+  },
+  {
+    "input_prompt": "generate a minimal trap a 4-bar loop",
+    "output_progression": "VI iv i v",
+    "metadata": {
+      "pattern_id": "trap_minor_moody_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Moody and emotional trap",
+      "progression": "VI iv i v"
+    }
+  },
+  {
+    "input_prompt": "draft a progression in a minor key and emotional",
+    "output_progression": "VII v i iv",
+    "metadata": {
+      "pattern_id": "pop_minor_alternative_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Alternative pop starting on VII",
+      "progression": "VII v i iv"
+    }
+  },
+  {
+    "input_prompt": "draft a smooth rnb a progression",
+    "output_progression": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with tension-release movement",
+      "progression": "vi V IV I"
+    }
+  },
+  {
+    "input_prompt": "draft a trap a progression with a major feel",
+    "output_progression": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Dark trap in major - starts on vi",
+      "progression": "vi vi ii V"
+    }
+  },
+  {
+    "input_prompt": "can i get a minor key pop a chord progression",
+    "output_progression": "i VI III VII",
+    "metadata": {
+      "pattern_id": "pop_minor_emotional_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Emotional pop ballad - ascending hopeful movement",
+      "progression": "i VI III VII"
+    }
+  },
+  {
+    "input_prompt": "generate a rnb a sequence in a minor key",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "make a menacing rnb a sequence",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_lifted_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "R&B starting on VI",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "make a rnb a chord progression in a major key",
+    "output_progression": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with strong tonic resolution",
+      "progression": "vi I V I"
+    }
+  },
+  {
+    "input_prompt": "create a atmospheric trap a chord sequence",
+    "output_progression": "i iidim v i",
+    "metadata": {
+      "pattern_id": "trap_minor_jazz_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Jazz-influenced trap",
+      "progression": "i iidim v i"
+    }
+  },
+  {
+    "input_prompt": "happy rnb",
+    "output_progression": "vi I V I",
+    "metadata": {
+      "pattern_id": "rnb_major_resolution_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with strong tonic resolution",
+      "progression": "vi I V I"
+    }
+  },
+  {
+    "input_prompt": "neo-soul menacing rnb",
+    "output_progression": "i VII III VI",
+    "metadata": {
+      "pattern_id": "rnb_minor_ascending_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Ascending R&B progression",
+      "progression": "i VII III VI"
+    }
+  },
+  {
+    "input_prompt": "create a dark trap some chords",
+    "output_progression": "vi vi ii V",
+    "metadata": {
+      "pattern_id": "trap_major_dark_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Dark trap in major - starts on vi",
+      "progression": "vi vi ii V"
+    }
+  },
+  {
+    "input_prompt": "generate a trap a progression in a major key",
+    "output_progression": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Minor start with major resolution",
+      "progression": "vi IV I I"
+    }
+  },
+  {
+    "input_prompt": "give me a neo-soul rnb some chords",
+    "output_progression": "i III VI VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_bright_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Neo-soul bright with major chord emphasis",
+      "progression": "i III VI VII"
+    }
+  },
+  {
+    "input_prompt": "give me a pop a progression with a minor feel",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dramatic pop with descending motion",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "write a sequence in a major key and aggressive",
+    "output_progression": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Two-chord bounce trap",
+      "progression": "vi V vi V"
+    }
+  },
+  {
+    "input_prompt": "i need a atmospheric trap a chord sequence",
+    "output_progression": "ii vi IV IV",
+    "metadata": {
+      "pattern_id": "trap_major_atmospheric_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Atmospheric trap with ii-vi movement",
+      "progression": "ii vi IV IV"
+    }
+  },
+  {
+    "input_prompt": "i need a chord sequence in a major key and catchy",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "draft a dance pop a chord sequence",
+    "output_progression": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove",
+      "progression": "i i iv VI"
+    }
+  },
+  {
+    "input_prompt": "i need a rnb a chord sequence with a minor feel",
+    "output_progression": "v i III VII",
+    "metadata": {
+      "pattern_id": "rnb_minor_groove_1",
+      "genre": "rnb",
+      "key_type": "minor",
+      "description": "Groovy R&B starting on v",
+      "progression": "v i III VII"
+    }
+  },
+  {
+    "input_prompt": "give me a chord sequence with a major feel and aggressive",
+    "output_progression": "I vi I vi",
+    "metadata": {
+      "pattern_id": "trap_major_bouncy_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Bouncy trap alternating major-minor",
+      "progression": "I vi I vi"
+    }
+  },
+  {
+    "input_prompt": "make a sequence in a minor key and radio-friendly",
+    "output_progression": "VI VII i i",
+    "metadata": {
+      "pattern_id": "pop_minor_radio_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Radio-friendly minor - starts on VI for brighter entry",
+      "progression": "VI VII i i"
+    }
+  },
+  {
+    "input_prompt": "give me a sequence with a major feel and smooth",
+    "output_progression": "vi V IV I",
+    "metadata": {
+      "pattern_id": "rnb_major_tension_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "R&B with tension-release movement",
+      "progression": "vi V IV I"
+    }
+  },
+  {
+    "input_prompt": "i need a happy pop a chord sequence",
+    "output_progression": "I iii IV V",
+    "metadata": {
+      "pattern_id": "pop_major_upbeat_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Bright uplifting pop with rare iii chord",
+      "progression": "I iii IV V"
+    }
+  },
+  {
+    "input_prompt": "show me a chord sequence in a minor key and minimal",
+    "output_progression": "VI iv i v",
+    "metadata": {
+      "pattern_id": "trap_minor_moody_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Moody and emotional trap",
+      "progression": "VI iv i v"
+    }
+  },
+  {
+    "input_prompt": "give me a catchy pop a sequence",
+    "output_progression": "I V vi IV",
+    "metadata": {
+      "pattern_id": "pop_major_classic_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "The 'four chord song' - timeless pop progression",
+      "progression": "I V vi IV"
+    }
+  },
+  {
+    "input_prompt": "generate a chord progression in a major key and dance",
+    "output_progression": "I vi I V",
+    "metadata": {
+      "pattern_id": "pop_major_simple_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "Simple effective pop pattern",
+      "progression": "I vi I V"
+    }
+  },
+  {
+    "input_prompt": "draft a bright trap a chord sequence",
+    "output_progression": "vi IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_moody_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Moody trap emphasizing relative minor",
+      "progression": "vi IV vi V"
+    }
+  },
+  {
+    "input_prompt": "give me a chord progression with a major feel and aggressive",
+    "output_progression": "vi V vi V",
+    "metadata": {
+      "pattern_id": "trap_major_bounce_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Two-chord bounce trap",
+      "progression": "vi V vi V"
+    }
+  },
+  {
+    "input_prompt": "draft a major key pop some chords",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "draft a menacing trap a sequence",
+    "output_progression": "i i v VI",
+    "metadata": {
+      "pattern_id": "trap_minor_menacing_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Menacing trap with extended tonic",
+      "progression": "i i v VI"
+    }
+  },
+  {
+    "input_prompt": "write a progression with a major feel and catchy",
+    "output_progression": "I vi IV V",
+    "metadata": {
+      "pattern_id": "pop_major_doo_wop_1",
+      "genre": "pop",
+      "key_type": "major",
+      "description": "50s doo-wop progression - nostalgic and sweet",
+      "progression": "I vi IV V"
+    }
+  },
+  {
+    "input_prompt": "groove rnb",
+    "output_progression": "I V vi iii",
+    "metadata": {
+      "pattern_id": "rnb_major_descending_1",
+      "genre": "rnb",
+      "key_type": "major",
+      "description": "Descending R&B progression",
+      "progression": "I V vi iii"
+    }
+  },
+  {
+    "input_prompt": "make a progression with a major feel and minimal",
+    "output_progression": "I IV vi V",
+    "metadata": {
+      "pattern_id": "trap_major_crossover_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Pop-trap crossover progression",
+      "progression": "I IV vi V"
+    }
+  },
+  {
+    "input_prompt": "create a trap a chord sequence in a minor key",
+    "output_progression": "VI v i VII",
+    "metadata": {
+      "pattern_id": "trap_minor_smooth_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Smooth drill progression",
+      "progression": "VI v i VII"
+    }
+  },
+  {
+    "input_prompt": "give me a minimal trap a sequence",
+    "output_progression": "vi IV I I",
+    "metadata": {
+      "pattern_id": "trap_major_resolution_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Minor start with major resolution",
+      "progression": "vi IV I I"
+    }
+  },
+  {
+    "input_prompt": "i want a chord progression with a minor feel and uplifting",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dramatic pop with descending motion",
+      "progression": "i VII VI v"
+    }
+  },
+  {
+    "input_prompt": "i need a happy trap a chord progression",
+    "output_progression": "I I V vi",
+    "metadata": {
+      "pattern_id": "trap_major_extended_1",
+      "genre": "trap",
+      "key_type": "major",
+      "description": "Extended tonic trap",
+      "progression": "I I V vi"
+    }
+  },
+  {
+    "input_prompt": "dance sad pop",
+    "output_progression": "i i iv VI",
+    "metadata": {
+      "pattern_id": "pop_minor_dance_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dance pop with persistent tonic - creates hypnotic groove",
+      "progression": "i i iv VI"
+    }
+  },
+  {
+    "input_prompt": "show me a menacing trap a chord progression",
+    "output_progression": "i VI VII i",
+    "metadata": {
+      "pattern_id": "trap_minor_resolution_1",
+      "genre": "trap",
+      "key_type": "minor",
+      "description": "Classic trap with resolution",
+      "progression": "i VI VII i"
+    }
+  },
+  {
+    "input_prompt": "make a chord progression in a minor key and uplifting",
+    "output_progression": "i VII VI v",
+    "metadata": {
+      "pattern_id": "pop_minor_dramatic_1",
+      "genre": "pop",
+      "key_type": "minor",
+      "description": "Dramatic pop with descending motion",
+      "progression": "i VII VI v"
+    }
+  }
+]

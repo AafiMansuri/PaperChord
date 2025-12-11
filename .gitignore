@@ -1,0 +1,102 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Model files
+*.safetensors
+*.pt
+*.bin
+*.pth
+*.ckpt
+*.h5
+*.pkl
+
+# Model directories
+t5-chord-generator/
+
+# Checkpoints
+checkpoint-*/
+checkpoints/
+
+# Logs
+logs/
+*.log
+*.out
+tensorboard/
+wandb/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Generated MIDI files
+*.mid
+gen_*.mid
+test_*.mid
+generated_midi/
+backend/generated_midi/
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Next.js
+.next/
+out/
+.vercel
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files
+*.json.bak
+*.csv.bak
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+

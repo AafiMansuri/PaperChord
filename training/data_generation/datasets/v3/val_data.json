@@ -1,0 +1,4802 @@
+[
+  {
+    "input": "uplifting trap a chord progression",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "serious pop a chord sequence",
+    "output": "iv VI III VII"
+  },
+  {
+    "input": "draft a serious confident trap a progression",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "create a major key floating rnb a pattern",
+    "output": "iii I IV ii"
+  },
+  {
+    "input": "write a warm fresh pop a progression",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "i need a positive urban trap a pattern",
+    "output": "vi IV vi V"
+  },
+  {
+    "input": "i need a trap a sequence that sounds sad",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "create a rnb a pattern that sounds happy",
+    "output": "vi iii IV I"
+  },
+  {
+    "input": "compose a pop a loop with a anthemic vibe",
+    "output": "VII III VI i"
+  },
+  {
+    "input": "can i get a rnb a progression with a soulful vibe",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "create a trap a chord sequence with a hypnotic vibe",
+    "output": "VII VI i i"
+  },
+  {
+    "input": "create a pop some chords that sounds sad",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "open pop some chords",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "can i get a trap a pattern with a haunted vibe",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "i need a trap a sequence with a major feel",
+    "output": "I I V vi"
+  },
+  {
+    "input": "draft a pop a progression with a fresh vibe",
+    "output": "I vi IV V"
+  },
+  {
+    "input": "show me a minor key cinematic pop some chords",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "warm rnb a chord sequence",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "floating rnb some chords",
+    "output": "I IV V vi"
+  },
+  {
+    "input": "give me a dark moody pop a 4-bar loop",
+    "output": "i v iv VI"
+  },
+  {
+    "input": "draft a pop a sequence with a laid-back vibe",
+    "output": "V I vi iii"
+  },
+  {
+    "input": "create a menacing foggy trap a chord sequence",
+    "output": "i v iv iv"
+  },
+  {
+    "input": "i want a trap a chord sequence with a dark vibe",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "compose a sad sensual rnb a chord progression",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "show me a trap a loop that sounds happy",
+    "output": "vi IV V I"
+  },
+  {
+    "input": "write a trap a 4-bar loop with a dissonant vibe",
+    "output": "VI iv i v"
+  },
+  {
+    "input": "can i get a warm ruthless trap a loop",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "fresh pop a loop",
+    "output": "VII v i iv"
+  },
+  {
+    "input": "serious trap a progression",
+    "output": "VI VII i v"
+  },
+  {
+    "input": "i want a pop a 4-bar loop that sounds sad",
+    "output": "v i VII iv"
+  },
+  {
+    "input": "create a pop a chord sequence with a indie vibe",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "give me a rnb a progression in a major key",
+    "output": "I vi IV ii"
+  },
+  {
+    "input": "sunny rnb a 4-bar loop",
+    "output": "vi I V I"
+  },
+  {
+    "input": "produce a trap some chords with a hard vibe",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "i need a pop a loop with a minor feel",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "radio-friendly pop a chord progression",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "moody pop a pattern",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "compose a trap a 4-bar loop in a minor key",
+    "output": "i VII iv iv"
+  },
+  {
+    "input": "i want a moody soulful rnb some chords",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "generate a uplifting romantic pop a chord sequence",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "sunny rnb a loop",
+    "output": "vi iii IV I"
+  },
+  {
+    "input": "sensual rnb a chord sequence",
+    "output": "v VII III i"
+  },
+  {
+    "input": "give me a warm soulful rnb a loop",
+    "output": "vi ii IV I"
+  },
+  {
+    "input": "make a major key floating rnb a progression",
+    "output": "iii I IV ii"
+  },
+  {
+    "input": "i need a emotional sultry rnb a 4-bar loop",
+    "output": "i v i iv"
+  },
+  {
+    "input": "dark trap a chord progression",
+    "output": "i VII v v"
+  },
+  {
+    "input": "produce a rnb a 4-bar loop with a minor feel",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "create a pop a progression with a minor feel",
+    "output": "VII v i iv"
+  },
+  {
+    "input": "can i get a melancholic dissonant trap a chord sequence",
+    "output": "VI iv i v"
+  },
+  {
+    "input": "show me a moody dissonant trap a 4-bar loop",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "open trap a 4-bar loop",
+    "output": "IV vi V I"
+  },
+  {
+    "input": "hard trap a chord progression",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "hopeful pop a pattern",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "create a warm lifted rnb a sequence",
+    "output": "ii V I vi"
+  },
+  {
+    "input": "produce a trap a 4-bar loop with a floating vibe",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "produce a moody bittersweet pop a 4-bar loop",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "positive pop a progression",
+    "output": "I IV ii V"
+  },
+  {
+    "input": "make a trap a chord progression that sounds happy",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "major key trap a loop",
+    "output": "vi V vi V"
+  },
+  {
+    "input": "produce a pop a sequence with a cinematic vibe",
+    "output": "III iv i v"
+  },
+  {
+    "input": "i need a pop a loop with a dreamy vibe",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "write a rnb a loop in a minor key",
+    "output": "i v i iv"
+  },
+  {
+    "input": "i want a happy confident trap a loop",
+    "output": "V I vi IV"
+  },
+  {
+    "input": "write a pop some chords that sounds happy",
+    "output": "IV vi I V"
+  },
+  {
+    "input": "generate a pop a pattern in a major key",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "create a minor key moody pop a loop",
+    "output": "i v iv VI"
+  },
+  {
+    "input": "positive pop a progression",
+    "output": "V I vi iii"
+  },
+  {
+    "input": "i need a rnb a chord progression that sounds sad",
+    "output": "III VI iv i"
+  },
+  {
+    "input": "generate a uplifting emotional pop a progression",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "urban trap a chord sequence",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "give me a rnb a progression with a midnight vibe",
+    "output": "vi V IV V"
+  },
+  {
+    "input": "create a rnb a sequence that sounds happy",
+    "output": "IV ii I V"
+  },
+  {
+    "input": "i need a rnb a loop that sounds happy",
+    "output": "I V vi iii"
+  },
+  {
+    "input": "can i get a rnb a progression with a tension vibe",
+    "output": "v iv i III"
+  },
+  {
+    "input": "major key pop a chord sequence",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "open trap a chord sequence",
+    "output": "ii V IV I"
+  },
+  {
+    "input": "open trap some chords",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "can i get a trap a pattern with a ruthless vibe",
+    "output": "I IV vi V"
+  },
+  {
+    "input": "i need a hopeful indie pop a chord progression",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "drill trap a loop",
+    "output": "i iidim v VI"
+  },
+  {
+    "input": "generate a trap a chord progression in a major key",
+    "output": "I iii vi IV"
+  },
+  {
+    "input": "give me a pop a chord sequence with a retro vibe",
+    "output": "V vi IV I"
+  },
+  {
+    "input": "i want a rnb a chord progression that sounds happy",
+    "output": "I IV V vi"
+  },
+  {
+    "input": "create a trap a chord progression that sounds sad",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "give me a pop a pattern that sounds sad",
+    "output": "III iv i v"
+  },
+  {
+    "input": "make a pop a chord progression that sounds sad",
+    "output": "VI v III i"
+  },
+  {
+    "input": "i want a trap a 4-bar loop with a confident vibe",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "menacing trap a 4-bar loop",
+    "output": "VII i v iv"
+  },
+  {
+    "input": "write a melancholic atmospheric trap a progression",
+    "output": "i VI VII i"
+  },
+  {
+    "input": "hard trap some chords",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "i need a pop a sequence that sounds sad",
+    "output": "iv VI III VII"
+  },
+  {
+    "input": "i need a pop some chords with a emotional vibe",
+    "output": "V iii vi IV"
+  },
+  {
+    "input": "melancholic rnb a sequence",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "show me a rnb a progression with a minor feel",
+    "output": "i v i iv"
+  },
+  {
+    "input": "compose a happy midnight rnb a chord progression",
+    "output": "vi V IV V"
+  },
+  {
+    "input": "dark rnb a loop",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "warm rnb a sequence",
+    "output": "I V IV ii"
+  },
+  {
+    "input": "draft a pop a progression with a emotional vibe",
+    "output": "ii vi IV I"
+  },
+  {
+    "input": "i need a trap a sequence with a melodic vibe",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "give me a warm deep rnb a sequence",
+    "output": "I iii vi V"
+  },
+  {
+    "input": "dark pop a progression",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "give me a rnb a loop with a major feel",
+    "output": "I IV V vi"
+  },
+  {
+    "input": "write a trap a 4-bar loop with a minor feel",
+    "output": "i i v VI"
+  },
+  {
+    "input": "compose a moody atmospheric trap a progression",
+    "output": "i VI VII i"
+  },
+  {
+    "input": "generate a moody epic pop some chords",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "i need a positive ruthless trap a chord sequence",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "warm pop a 4-bar loop",
+    "output": "V I vi iii"
+  },
+  {
+    "input": "generate a rnb a progression with a smooth vibe",
+    "output": "vi iii IV I"
+  },
+  {
+    "input": "hopeful trap some chords",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "generate a pop a chord progression with a minor feel",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "i need a pop a progression with a major feel",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "write a sad smooth rnb a loop",
+    "output": "i iv VII III"
+  },
+  {
+    "input": "dark pop a progression",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "make a warm minimal trap a 4-bar loop",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "give me a rnb a loop that sounds sad",
+    "output": "III VI iv i"
+  },
+  {
+    "input": "can i get a pop a sequence with a minor feel",
+    "output": "i v iv VI"
+  },
+  {
+    "input": "make a melancholic anthemic pop a loop",
+    "output": "VII III VI i"
+  },
+  {
+    "input": "show me a major key romantic rnb some chords",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "dissonant trap a loop",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "can i get a rnb a chord sequence with a sensual vibe",
+    "output": "v VII III i"
+  },
+  {
+    "input": "menacing pop a chord progression",
+    "output": "VII iv i v"
+  },
+  {
+    "input": "emotional rnb a chord sequence",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "minor key rnb a chord progression",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "romantic rnb a chord sequence",
+    "output": "v i III VII"
+  },
+  {
+    "input": "make a positive indie pop a progression",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "relentless trap a 4-bar loop",
+    "output": "IV I iii vi"
+  },
+  {
+    "input": "produce a sunny smooth rnb a loop",
+    "output": "vi iii IV I"
+  },
+  {
+    "input": "show me a pop a chord progression with a major feel",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "bright rnb some chords",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "make a rnb a 4-bar loop with a neo-soul vibe",
+    "output": "IV iii vi ii"
+  },
+  {
+    "input": "draft a menacing ethereal rnb a sequence",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "draft a pop a progression in a minor key",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "draft a tense soulful rnb a pattern",
+    "output": "iv i VI III"
+  },
+  {
+    "input": "melodic trap a progression",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "give me a trap a progression with a major feel",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "show me a rnb a loop with a floating vibe",
+    "output": "iii I IV ii"
+  },
+  {
+    "input": "hopeful rnb some chords",
+    "output": "I V vi iii"
+  },
+  {
+    "input": "draft a rnb a 4-bar loop that sounds sad",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "give me a open flowy rnb a pattern",
+    "output": "IV ii I V"
+  },
+  {
+    "input": "atmospheric trap a chord progression",
+    "output": "IV vi V I"
+  },
+  {
+    "input": "compose a warm melodic trap a loop",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "tense rnb a 4-bar loop",
+    "output": "i iv VII III"
+  },
+  {
+    "input": "laid-back pop a progression",
+    "output": "V I vi iii"
+  },
+  {
+    "input": "give me a rnb a pattern with a neo-soul vibe",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "i want a minor key tension rnb a progression",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "i need a rnb a progression with a minor feel",
+    "output": "i III VI VII"
+  },
+  {
+    "input": "compose a rnb a loop with a sensual vibe",
+    "output": "IV iii vi ii"
+  },
+  {
+    "input": "make a trap a 4-bar loop with a dissonant vibe",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "bittersweet pop a pattern",
+    "output": "vi IV I V"
+  },
+  {
+    "input": "i want a pop a pattern with a emotional vibe",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "i want a pop a sequence with a minor feel",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "create a trap some chords with a brooding vibe",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "i need a trap a loop that sounds happy",
+    "output": "vi vi I I"
+  },
+  {
+    "input": "draft a pop a progression with a epic vibe",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "generate a happy melodic trap a chord progression",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "show me a warm melodic trap a pattern",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "cinematic pop some chords",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "i want a menacing smooth rnb some chords",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "generate a trap a chord progression with a haunted vibe",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "show me a pop a chord sequence with a bittersweet vibe",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "compose a rnb some chords with a dreamy vibe",
+    "output": "I IV ii vi"
+  },
+  {
+    "input": "romantic pop a chord sequence",
+    "output": "V vi IV I"
+  },
+  {
+    "input": "make a moody ascending rnb a loop",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "create a trap a 4-bar loop with a minor feel",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "dreamy rnb a sequence",
+    "output": "vi V IV I"
+  },
+  {
+    "input": "create a rnb a chord progression in a major key",
+    "output": "vi ii IV I"
+  },
+  {
+    "input": "can i get a pop a chord progression with a wholesome vibe",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "give me a sad cinematic pop a chord progression",
+    "output": "III iv i v"
+  },
+  {
+    "input": "i want a rnb a loop with a major feel",
+    "output": "vi V IV I"
+  },
+  {
+    "input": "draft a emotional dissonant trap a progression",
+    "output": "VI iv i v"
+  },
+  {
+    "input": "give me a serious melodic trap a 4-bar loop",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "open rnb a loop",
+    "output": "vi V IV I"
+  },
+  {
+    "input": "draft a trap a progression with a aggressive vibe",
+    "output": "i VII v v"
+  },
+  {
+    "input": "compose a pop a pattern with a anthemic vibe",
+    "output": "IV vi I V"
+  },
+  {
+    "input": "minor key pop a chord sequence",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "generate a pop a chord progression with a cinematic vibe",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "sunny rnb a progression",
+    "output": "ii V I vi"
+  },
+  {
+    "input": "write a rnb a chord progression with a minor feel",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "major key pop a 4-bar loop",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "i want a major key romantic rnb a chord sequence",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "produce a trap a pattern that sounds happy",
+    "output": "vi vi ii V"
+  },
+  {
+    "input": "dark trap some chords",
+    "output": "VI iv i v"
+  },
+  {
+    "input": "happy trap a sequence",
+    "output": "I I V vi"
+  },
+  {
+    "input": "compose a pop a progression with a epic vibe",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "make a pop a sequence with a minor feel",
+    "output": "iv VI III VII"
+  },
+  {
+    "input": "produce a rnb some chords that sounds sad",
+    "output": "VII v i III"
+  },
+  {
+    "input": "i want a pop some chords in a minor key",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "can i get a dark haunted trap a pattern",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "produce a bright smooth rnb a loop",
+    "output": "I vi IV ii"
+  },
+  {
+    "input": "make a hopeful mystery pop a chord progression",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "i need a trap a sequence with a ruthless vibe",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "make a rnb a chord sequence that sounds happy",
+    "output": "vi iii IV I"
+  },
+  {
+    "input": "draft a minor key floating rnb a chord progression",
+    "output": "iv i VII VI"
+  },
+  {
+    "input": "compose a pop a chord progression with a cinematic vibe",
+    "output": "I vi I V"
+  },
+  {
+    "input": "compose a rnb a loop with a soulful vibe",
+    "output": "vi ii IV I"
+  },
+  {
+    "input": "show me a pop a progression in a minor key",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "write a warm minimal trap a chord progression",
+    "output": "vi vi I I"
+  },
+  {
+    "input": "i want a rnb a 4-bar loop with a minor feel",
+    "output": "iv i VII VI"
+  },
+  {
+    "input": "can i get a pop a progression in a minor key",
+    "output": "VII v i iv"
+  },
+  {
+    "input": "bright trap a sequence",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "minor key pop a progression",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "compose a trap a 4-bar loop with a floating vibe",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "generate a rnb a chord progression with a major feel",
+    "output": "V iii I IV"
+  },
+  {
+    "input": "show me a moody romantic rnb a 4-bar loop",
+    "output": "v i III VII"
+  },
+  {
+    "input": "can i get a trap a chord progression with a major feel",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "compose a moody menacing trap some chords",
+    "output": "i i v VI"
+  },
+  {
+    "input": "write a rnb a progression in a minor key",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "i want a warm hard trap some chords",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "create a trap a 4-bar loop with a dark vibe",
+    "output": "I ii viidim V"
+  },
+  {
+    "input": "produce a trap a pattern with a brooding vibe",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "uplifting trap a loop",
+    "output": "IV I iii vi"
+  },
+  {
+    "input": "dark rnb a progression",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "create a rnb a pattern in a major key",
+    "output": "I V vi iii"
+  },
+  {
+    "input": "make a bright fresh pop a loop",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "draft a pop a 4-bar loop with a retro vibe",
+    "output": "V vi IV I"
+  },
+  {
+    "input": "can i get a melancholic tension rnb a progression",
+    "output": "v iv i III"
+  },
+  {
+    "input": "tension rnb a 4-bar loop",
+    "output": "v iv i III"
+  },
+  {
+    "input": "flowy rnb a progression",
+    "output": "IV ii I V"
+  },
+  {
+    "input": "show me a rnb a pattern with a bright vibe",
+    "output": "i III VI VII"
+  },
+  {
+    "input": "emotional rnb some chords",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "make a rnb a chord progression that sounds happy",
+    "output": "iii I IV ii"
+  },
+  {
+    "input": "minor key trap a loop",
+    "output": "i iidim v VI"
+  },
+  {
+    "input": "make a trap a pattern with a bounce vibe",
+    "output": "I iii vi IV"
+  },
+  {
+    "input": "neo-soul rnb a chord progression",
+    "output": "IV iii vi ii"
+  },
+  {
+    "input": "sunny pop a 4-bar loop",
+    "output": "V iii vi IV"
+  },
+  {
+    "input": "produce a trap some chords in a minor key",
+    "output": "VII i v iv"
+  },
+  {
+    "input": "i want a rnb a 4-bar loop with a nostalgic vibe",
+    "output": "V iii I IV"
+  },
+  {
+    "input": "produce a trap a chord sequence with a ruthless vibe",
+    "output": "I IV vi V"
+  },
+  {
+    "input": "happy trap a sequence",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "i want a positive fresh pop a progression",
+    "output": "I vi IV V"
+  },
+  {
+    "input": "positive pop a chord sequence",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "minor key rnb a chord progression",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "serious trap a loop",
+    "output": "VII i v iv"
+  },
+  {
+    "input": "dark trap a sequence",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "produce a tense foggy trap a sequence",
+    "output": "i v iv iv"
+  },
+  {
+    "input": "i want a uplifting relentless trap a progression",
+    "output": "IV I iii vi"
+  },
+  {
+    "input": "make a pop a chord progression in a major key",
+    "output": "I vi IV V"
+  },
+  {
+    "input": "generate a tense cinematic pop some chords",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "create a open emotional pop a loop",
+    "output": "ii vi IV I"
+  },
+  {
+    "input": "atmospheric trap a 4-bar loop",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "produce a rnb a 4-bar loop with a wavy vibe",
+    "output": "VII v i III"
+  },
+  {
+    "input": "write a sad dissonant trap a loop",
+    "output": "VI iv i v"
+  },
+  {
+    "input": "write a serious melty rnb a loop",
+    "output": "III VI iv i"
+  },
+  {
+    "input": "produce a moody floating trap a 4-bar loop",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "i want a trap a 4-bar loop that sounds sad",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "draft a pop a chord sequence in a minor key",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "create a melancholic minimal trap a chord sequence",
+    "output": "i VI i VI"
+  },
+  {
+    "input": "romantic pop a pattern",
+    "output": "VI v III i"
+  },
+  {
+    "input": "create a happy laid-back pop a sequence",
+    "output": "V I vi iii"
+  },
+  {
+    "input": "draft a pop a 4-bar loop with a moody vibe",
+    "output": "iv i VI v"
+  },
+  {
+    "input": "give me a sad smooth rnb a progression",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "draft a rnb a sequence that sounds sad",
+    "output": "III VII VI i"
+  },
+  {
+    "input": "write a pop a chord sequence with a cinematic vibe",
+    "output": "I vi I V"
+  },
+  {
+    "input": "can i get a trap a 4-bar loop with a minor feel",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "happy pop a 4-bar loop",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "draft a pop a 4-bar loop with a emotional vibe",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "generate a trap a chord progression that sounds happy",
+    "output": "V I vi IV"
+  },
+  {
+    "input": "draft a rnb a loop in a major key",
+    "output": "vi iii IV I"
+  },
+  {
+    "input": "i want a trap a chord sequence with a minor feel",
+    "output": "i iidim v i"
+  },
+  {
+    "input": "i need a rnb some chords in a major key",
+    "output": "I vi IV ii"
+  },
+  {
+    "input": "show me a trap a loop in a minor key",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "create a emotional dreamy pop a chord progression",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "draft a open neo-soul rnb a chord progression",
+    "output": "I V vi iii"
+  },
+  {
+    "input": "create a trap a pattern with a confident vibe",
+    "output": "V I vi IV"
+  },
+  {
+    "input": "nostalgic rnb a sequence",
+    "output": "V iii I IV"
+  },
+  {
+    "input": "generate a trap some chords in a minor key",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "i need a hopeful wistful pop a sequence",
+    "output": "I IV ii V"
+  },
+  {
+    "input": "i need a trap a chord sequence that sounds sad",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "sunny trap a chord progression",
+    "output": "vi vi ii V"
+  },
+  {
+    "input": "create a pop a chord sequence with a fresh vibe",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "can i get a happy minimal trap a chord sequence",
+    "output": "vi vi I I"
+  },
+  {
+    "input": "midnight rnb a loop",
+    "output": "vi V IV V"
+  },
+  {
+    "input": "produce a rnb a chord progression in a minor key",
+    "output": "iv i VII VI"
+  },
+  {
+    "input": "make a hopeful romantic rnb a loop",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "generate a positive minimal trap a progression",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "draft a positive dark trap some chords",
+    "output": "vi vi ii V"
+  },
+  {
+    "input": "i want a trap a 4-bar loop that sounds happy",
+    "output": "vi IV vi V"
+  },
+  {
+    "input": "make a trap a pattern that sounds happy",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "open trap a chord progression",
+    "output": "I vi I vi"
+  },
+  {
+    "input": "sad pop a progression",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "generate a trap a 4-bar loop with a dissonant vibe",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "generate a rnb a chord sequence with a soulful vibe",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "draft a pop a sequence with a catchy vibe",
+    "output": "i v III VII"
+  },
+  {
+    "input": "show me a rnb a chord progression that sounds happy",
+    "output": "IV iii vi ii"
+  },
+  {
+    "input": "moody rnb a pattern",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "fresh pop a progression",
+    "output": "I vi IV V"
+  },
+  {
+    "input": "moody rnb a 4-bar loop",
+    "output": "III VI iv i"
+  },
+  {
+    "input": "generate a sunny indie pop a pattern",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "bounce trap a chord sequence",
+    "output": "vi V vi V"
+  },
+  {
+    "input": "can i get a pop a progression with a major feel",
+    "output": "V vi IV I"
+  },
+  {
+    "input": "i need a rnb a progression with a major feel",
+    "output": "vi V IV I"
+  },
+  {
+    "input": "show me a pop some chords that sounds happy",
+    "output": "vi IV I V"
+  },
+  {
+    "input": "give me a rnb some chords with a ethereal vibe",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "uplifting rnb some chords",
+    "output": "I IV ii vi"
+  },
+  {
+    "input": "generate a positive minimal trap a progression",
+    "output": "vi vi I I"
+  },
+  {
+    "input": "create a pop a sequence with a epic vibe",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "give me a rnb a chord sequence in a minor key",
+    "output": "III VI iv i"
+  },
+  {
+    "input": "compose a pop a chord sequence that sounds sad",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "write a warm emotional pop a progression",
+    "output": "ii vi IV I"
+  },
+  {
+    "input": "compose a pop a 4-bar loop with a emotional vibe",
+    "output": "IV I vi V"
+  },
+  {
+    "input": "compose a sunny nostalgic rnb a sequence",
+    "output": "V iii I IV"
+  },
+  {
+    "input": "compose a pop a 4-bar loop with a indie vibe",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "produce a trap a 4-bar loop in a minor key",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "i want a rnb a progression that sounds sad",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "generate a pop a chord progression with a major feel",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "produce a bright dark trap a pattern",
+    "output": "I ii viidim V"
+  },
+  {
+    "input": "make a open confident trap a chord sequence",
+    "output": "V I vi IV"
+  },
+  {
+    "input": "write a menacing dark trap a 4-bar loop",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "draft a open neo-soul rnb a chord sequence",
+    "output": "IV iii vi ii"
+  },
+  {
+    "input": "create a rnb some chords that sounds sad",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "warm rnb a chord sequence",
+    "output": "vi I iii IV"
+  },
+  {
+    "input": "give me a pop a loop in a major key",
+    "output": "I vi IV V"
+  },
+  {
+    "input": "melancholic trap a chord sequence",
+    "output": "VII i v iv"
+  },
+  {
+    "input": "write a pop a progression that sounds sad",
+    "output": "III iv i v"
+  },
+  {
+    "input": "i want a rnb a pattern with a sultry vibe",
+    "output": "i v i iv"
+  },
+  {
+    "input": "produce a rnb a pattern with a neo-soul vibe",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "create a rnb a chord sequence with a soulful vibe",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "serious trap some chords",
+    "output": "i VI VII i"
+  },
+  {
+    "input": "produce a serious brooding trap a pattern",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "generate a rnb a loop with a melty vibe",
+    "output": "vi I iii IV"
+  },
+  {
+    "input": "flowy rnb a sequence",
+    "output": "IV ii I V"
+  },
+  {
+    "input": "hopeful rnb some chords",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "positive rnb a chord progression",
+    "output": "iii I IV ii"
+  },
+  {
+    "input": "dark pop a progression",
+    "output": "VII III VI i"
+  },
+  {
+    "input": "produce a warm melty rnb some chords",
+    "output": "vi I iii IV"
+  },
+  {
+    "input": "compose a bright romantic rnb some chords",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "moody pop a pattern",
+    "output": "i v iv VI"
+  },
+  {
+    "input": "open pop a pattern",
+    "output": "vi IV I V"
+  },
+  {
+    "input": "generate a pop a 4-bar loop in a minor key",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "i want a trap a chord sequence with a brooding vibe",
+    "output": "I I V vi"
+  },
+  {
+    "input": "draft a trap a 4-bar loop in a minor key",
+    "output": "VI VII i v"
+  },
+  {
+    "input": "dark trap a loop",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "draft a open dreamy rnb a sequence",
+    "output": "vi V IV I"
+  },
+  {
+    "input": "sad trap a sequence",
+    "output": "i VII iv iv"
+  },
+  {
+    "input": "draft a positive romantic rnb a 4-bar loop",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "emotional rnb some chords",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "generate a dark soulful rnb a loop",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "give me a rnb a chord progression in a major key",
+    "output": "vi I iii IV"
+  },
+  {
+    "input": "generate a uplifting cinematic pop a progression",
+    "output": "I vi I V"
+  },
+  {
+    "input": "generate a minor key uplifting pop a chord sequence",
+    "output": "iv VI III VII"
+  },
+  {
+    "input": "make a pop some chords in a minor key",
+    "output": "VI v III i"
+  },
+  {
+    "input": "i need a pop a loop with a radio-friendly vibe",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "uplifting pop a sequence",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "make a dark neo-soul rnb a progression",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "can i get a dark romantic pop a 4-bar loop",
+    "output": "VI v III i"
+  },
+  {
+    "input": "write a trap a sequence with a relentless vibe",
+    "output": "IV I iii vi"
+  },
+  {
+    "input": "open pop a progression",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "i want a melancholic tension rnb some chords",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "write a rnb a chord sequence with a melty vibe",
+    "output": "III VI iv i"
+  },
+  {
+    "input": "bright pop a 4-bar loop",
+    "output": "I IV ii V"
+  },
+  {
+    "input": "show me a pop a pattern in a major key",
+    "output": "V vi IV I"
+  },
+  {
+    "input": "i need a trap some chords in a major key",
+    "output": "vi IV vi V"
+  },
+  {
+    "input": "produce a trap a chord progression with a minor feel",
+    "output": "i i v VI"
+  },
+  {
+    "input": "write a serious romantic pop a 4-bar loop",
+    "output": "VI v III i"
+  },
+  {
+    "input": "compose a trap a 4-bar loop with a aggressive vibe",
+    "output": "i VII iv iv"
+  },
+  {
+    "input": "i want a rnb a loop that sounds happy",
+    "output": "I iii vi V"
+  },
+  {
+    "input": "draft a rnb a chord sequence with a lifted vibe",
+    "output": "ii V I vi"
+  },
+  {
+    "input": "produce a trap a pattern with a atmospheric vibe",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "dark rnb a chord sequence",
+    "output": "i v i iv"
+  },
+  {
+    "input": "write a pop a chord sequence with a minor feel",
+    "output": "v i VII iv"
+  },
+  {
+    "input": "create a uplifting relentless trap a 4-bar loop",
+    "output": "IV I iii vi"
+  },
+  {
+    "input": "sunny trap a chord progression",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "write a pop a pattern that sounds happy",
+    "output": "I vi I V"
+  },
+  {
+    "input": "generate a pop some chords with a minor feel",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "dreamy pop a loop",
+    "output": "V iii vi IV"
+  },
+  {
+    "input": "can i get a rnb a chord progression with a sultry vibe",
+    "output": "i v i iv"
+  },
+  {
+    "input": "create a positive dark trap a sequence",
+    "output": "vi vi ii V"
+  },
+  {
+    "input": "create a minor key minimal trap some chords",
+    "output": "i VI i VI"
+  },
+  {
+    "input": "write a pop a pattern with a minor feel",
+    "output": "VII iv i v"
+  },
+  {
+    "input": "make a tense catchy pop a chord sequence",
+    "output": "i v III VII"
+  },
+  {
+    "input": "write a trap a 4-bar loop in a minor key",
+    "output": "VII i v iv"
+  },
+  {
+    "input": "show me a pop a sequence in a major key",
+    "output": "ii vi IV I"
+  },
+  {
+    "input": "i want a rnb a 4-bar loop that sounds sad",
+    "output": "iv i VI III"
+  },
+  {
+    "input": "compose a trap a loop in a minor key",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "compose a open wholesome pop some chords",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "happy pop some chords",
+    "output": "IV V iii vi"
+  },
+  {
+    "input": "create a uplifting atmospheric trap a chord sequence",
+    "output": "IV vi V I"
+  },
+  {
+    "input": "bright rnb a chord sequence",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "serious trap a chord progression",
+    "output": "i VII iv iv"
+  },
+  {
+    "input": "give me a trap a 4-bar loop with a bounce vibe",
+    "output": "vi V vi V"
+  },
+  {
+    "input": "floating trap a 4-bar loop",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "melancholic rnb some chords",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "tense pop a chord sequence",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "menacing rnb a chord progression",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "sad pop a chord progression",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "warm rnb a progression",
+    "output": "I vi IV ii"
+  },
+  {
+    "input": "minor key rnb a chord progression",
+    "output": "iv i VI III"
+  },
+  {
+    "input": "hopeful pop a progression",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "emotional rnb a 4-bar loop",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "generate a dark aggressive trap some chords",
+    "output": "i VII iv iv"
+  },
+  {
+    "input": "draft a pop a pattern with a fresh vibe",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "radio-friendly pop a sequence",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "hard trap a chord progression",
+    "output": "VII i v iv"
+  },
+  {
+    "input": "show me a minor key tension rnb a chord progression",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "generate a tense cinematic pop a chord progression",
+    "output": "III iv i v"
+  },
+  {
+    "input": "dark trap a chord sequence",
+    "output": "i iidim v VI"
+  },
+  {
+    "input": "generate a rnb a loop that sounds happy",
+    "output": "iii I IV ii"
+  },
+  {
+    "input": "urban trap a chord progression",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "create a pop a pattern with a epic vibe",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "generate a trap some chords with a minor feel",
+    "output": "VI VII i v"
+  },
+  {
+    "input": "hopeful trap a sequence",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "draft a pop a pattern with a indie vibe",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "create a trap a chord sequence that sounds sad",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "generate a pop some chords with a cinematic vibe",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "generate a trap some chords with a minor feel",
+    "output": "i VII iv iv"
+  },
+  {
+    "input": "wholesome pop a 4-bar loop",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "emotional trap a loop",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "give me a trap a chord progression that sounds sad",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "make a trap a pattern with a major feel",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "can i get a pop a chord sequence that sounds happy",
+    "output": "I IV ii V"
+  },
+  {
+    "input": "generate a hopeful melodic trap a 4-bar loop",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "write a minor key deep rnb a sequence",
+    "output": "iv i VI III"
+  },
+  {
+    "input": "give me a tense dreamy pop a loop",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "sunny trap a loop",
+    "output": "I vi I vi"
+  },
+  {
+    "input": "give me a pop a loop with a cinematic vibe",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "can i get a moody confident trap a chord progression",
+    "output": "VI VII i v"
+  },
+  {
+    "input": "neo-soul rnb a 4-bar loop",
+    "output": "I V vi iii"
+  },
+  {
+    "input": "give me a pop a chord progression with a fresh vibe",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "give me a pop a chord sequence with a emotional vibe",
+    "output": "IV I vi V"
+  },
+  {
+    "input": "emotional trap a 4-bar loop",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "moody rnb a progression",
+    "output": "i iv VII III"
+  },
+  {
+    "input": "produce a rnb a pattern that sounds sad",
+    "output": "III VII VI i"
+  },
+  {
+    "input": "show me a trap a 4-bar loop with a atmospheric vibe",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "give me a pop a chord progression with a uplifting vibe",
+    "output": "iv VI III VII"
+  },
+  {
+    "input": "compose a pop a chord sequence with a major feel",
+    "output": "IV V iii vi"
+  },
+  {
+    "input": "create a hopeful fresh pop a progression",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "luxurious rnb a chord progression",
+    "output": "III VII VI i"
+  },
+  {
+    "input": "sad rnb a loop",
+    "output": "i v i iv"
+  },
+  {
+    "input": "i want a trap a 4-bar loop with a minimal vibe",
+    "output": "vi vi I I"
+  },
+  {
+    "input": "can i get a rnb a chord progression with a bright vibe",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "emotional trap a sequence",
+    "output": "i VI VII i"
+  },
+  {
+    "input": "produce a pop a chord sequence with a major feel",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "bright pop a chord progression",
+    "output": "ii vi IV I"
+  },
+  {
+    "input": "show me a positive melodic trap a pattern",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "generate a warm emotional pop a sequence",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "bright rnb a loop",
+    "output": "i III VI VII"
+  },
+  {
+    "input": "show me a menacing bounce trap a progression",
+    "output": "VII i v iv"
+  },
+  {
+    "input": "show me a rnb a sequence with a major feel",
+    "output": "ii V I vi"
+  },
+  {
+    "input": "create a sunny romantic pop a sequence",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "i want a rnb some chords with a major feel",
+    "output": "vi I V I"
+  },
+  {
+    "input": "make a pop a progression in a minor key",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "make a serious dark trap a progression",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "write a uplifting ruthless trap a pattern",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "generate a sunny minimal trap a loop",
+    "output": "vi vi I I"
+  },
+  {
+    "input": "create a major key ruthless trap a loop",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "create a happy uplifting pop a pattern",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "sensual rnb a chord progression",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "write a pop a loop in a major key",
+    "output": "V I vi iii"
+  },
+  {
+    "input": "warm rnb some chords",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "happy trap a sequence",
+    "output": "vi vi ii V"
+  },
+  {
+    "input": "moody pop a progression",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "draft a happy romantic pop a pattern",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "make a uplifting atmospheric trap a pattern",
+    "output": "IV vi V I"
+  },
+  {
+    "input": "serious pop a sequence",
+    "output": "VII v i iv"
+  },
+  {
+    "input": "show me a hopeful warm rnb a chord progression",
+    "output": "I vi IV ii"
+  },
+  {
+    "input": "generate a warm fresh pop a pattern",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "menacing rnb a chord progression",
+    "output": "i v i iv"
+  },
+  {
+    "input": "i want a pop a chord sequence that sounds happy",
+    "output": "IV I vi V"
+  },
+  {
+    "input": "i need a trap a pattern that sounds sad",
+    "output": "i iidim v VI"
+  },
+  {
+    "input": "create a moody confident trap a sequence",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "give me a pop a chord progression with a chill vibe",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "compose a pop a chord sequence with a major feel",
+    "output": "V iii vi IV"
+  },
+  {
+    "input": "generate a hopeful deep rnb a progression",
+    "output": "I iii vi V"
+  },
+  {
+    "input": "i want a serious moody pop a 4-bar loop",
+    "output": "VII iv i v"
+  },
+  {
+    "input": "ascending rnb a loop",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "minimal trap some chords",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "make a menacing romantic pop a progression",
+    "output": "VI v III i"
+  },
+  {
+    "input": "show me a trap a 4-bar loop with a bounce vibe",
+    "output": "I iii vi IV"
+  },
+  {
+    "input": "minor key rnb a progression",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "uplifting rnb a chord sequence",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "happy trap a sequence",
+    "output": "IV vi V I"
+  },
+  {
+    "input": "produce a uplifting confident trap a pattern",
+    "output": "V I vi IV"
+  },
+  {
+    "input": "bright trap a chord progression",
+    "output": "I iii vi IV"
+  },
+  {
+    "input": "produce a dark emotional pop a progression",
+    "output": "iv i VI v"
+  },
+  {
+    "input": "i want a trap a loop in a major key",
+    "output": "V I vi IV"
+  },
+  {
+    "input": "draft a sunny emotional pop a chord sequence",
+    "output": "V iii vi IV"
+  },
+  {
+    "input": "make a rnb a pattern with a soulful vibe",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "make a trap a 4-bar loop that sounds sad",
+    "output": "i VI i VI"
+  },
+  {
+    "input": "make a major key flowy rnb a pattern",
+    "output": "IV ii I V"
+  },
+  {
+    "input": "create a major key dreamy pop a 4-bar loop",
+    "output": "V iii vi IV"
+  },
+  {
+    "input": "produce a serious emotional pop some chords",
+    "output": "iv i VI v"
+  },
+  {
+    "input": "dark trap a loop",
+    "output": "i v iv iv"
+  },
+  {
+    "input": "generate a rnb a sequence with a minor feel",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "make a rnb a sequence with a major feel",
+    "output": "IV iii vi ii"
+  },
+  {
+    "input": "hopeful pop a sequence",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "show me a trap a pattern with a melodic vibe",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "produce a hopeful confident trap some chords",
+    "output": "V I vi IV"
+  },
+  {
+    "input": "produce a pop a sequence that sounds sad",
+    "output": "III iv i v"
+  },
+  {
+    "input": "write a pop a loop with a laid-back vibe",
+    "output": "V I vi iii"
+  },
+  {
+    "input": "draft a pop some chords with a minor feel",
+    "output": "III iv i v"
+  },
+  {
+    "input": "draft a pop a loop that sounds happy",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "dark trap a chord sequence",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "sensual rnb a sequence",
+    "output": "IV iii vi ii"
+  },
+  {
+    "input": "draft a rnb a 4-bar loop with a smooth vibe",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "cinematic pop a chord progression",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "make a rnb a sequence with a soulful vibe",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "give me a moody aggressive trap a chord sequence",
+    "output": "i VII iv iv"
+  },
+  {
+    "input": "draft a emotional dance pop a pattern",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "generate a trap a chord sequence in a minor key",
+    "output": "i VII v v"
+  },
+  {
+    "input": "warm trap a progression",
+    "output": "vi IV V I"
+  },
+  {
+    "input": "melancholic trap a loop",
+    "output": "VI VII i v"
+  },
+  {
+    "input": "minor key trap a chord sequence",
+    "output": "i iidim v i"
+  },
+  {
+    "input": "give me a hopeful hard trap a progression",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "show me a tense luxurious rnb a progression",
+    "output": "III VII VI i"
+  },
+  {
+    "input": "i need a trap a pattern with a minor feel",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "write a warm emotional pop a sequence",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "i need a tense brooding trap some chords",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "can i get a happy deep rnb a progression",
+    "output": "I iii vi V"
+  },
+  {
+    "input": "write a rnb a chord progression with a warm vibe",
+    "output": "iv i VI III"
+  },
+  {
+    "input": "epic pop a loop",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "sad rnb a loop",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "compose a rnb a chord sequence with a flowy vibe",
+    "output": "vi I V I"
+  },
+  {
+    "input": "sad rnb a pattern",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "hopeful rnb a chord sequence",
+    "output": "I V IV ii"
+  },
+  {
+    "input": "generate a rnb a chord sequence in a minor key",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "sad rnb a chord sequence",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "i want a pop a loop with a chill vibe",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "open trap a pattern",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "generate a tense bounce trap a loop",
+    "output": "VII i v iv"
+  },
+  {
+    "input": "ruthless trap a progression",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "uplifting pop a progression",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "i need a pop a progression with a emotional vibe",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "serious rnb a pattern",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "serious rnb a progression",
+    "output": "i iv VII III"
+  },
+  {
+    "input": "produce a trap a chord progression with a dissonant vibe",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "i need a pop a pattern with a radio-friendly vibe",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "atmospheric trap a sequence",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "make a rnb a chord progression with a romantic vibe",
+    "output": "I V IV ii"
+  },
+  {
+    "input": "produce a pop a progression that sounds sad",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "i need a pop a sequence with a uplifting vibe",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "give me a uplifting melty rnb a loop",
+    "output": "vi I iii IV"
+  },
+  {
+    "input": "emotional rnb a sequence",
+    "output": "i III VI VII"
+  },
+  {
+    "input": "happy rnb a progression",
+    "output": "V iii I IV"
+  },
+  {
+    "input": "hopeful rnb a chord progression",
+    "output": "I vi IV ii"
+  },
+  {
+    "input": "can i get a sunny emotional pop a pattern",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "sunny pop a 4-bar loop",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "serious rnb a sequence",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "generate a pop a chord sequence with a bittersweet vibe",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "make a pop a sequence in a major key",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "moody rnb a chord progression",
+    "output": "III VI iv i"
+  },
+  {
+    "input": "can i get a rnb a loop with a neo-soul vibe",
+    "output": "I V vi iii"
+  },
+  {
+    "input": "show me a rnb a 4-bar loop with a floating vibe",
+    "output": "I IV V vi"
+  },
+  {
+    "input": "can i get a trap a progression with a minimal vibe",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "drill trap a 4-bar loop",
+    "output": "i iidim v i"
+  },
+  {
+    "input": "generate a open bounce trap a loop",
+    "output": "vi V vi V"
+  },
+  {
+    "input": "draft a rnb a progression with a minor feel",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "dark trap a loop",
+    "output": "VI iv i v"
+  },
+  {
+    "input": "can i get a trap a chord sequence with a dissonant vibe",
+    "output": "VI iv i v"
+  },
+  {
+    "input": "produce a serious moody pop a pattern",
+    "output": "iv i VI v"
+  },
+  {
+    "input": "flowy rnb a progression",
+    "output": "vi I V I"
+  },
+  {
+    "input": "make a rnb a chord sequence with a smooth vibe",
+    "output": "vi iii IV I"
+  },
+  {
+    "input": "give me a menacing menacing trap some chords",
+    "output": "i i v VI"
+  },
+  {
+    "input": "make a pop a loop with a fresh vibe",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "serious pop some chords",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "create a pop a chord progression in a minor key",
+    "output": "VI v III i"
+  },
+  {
+    "input": "hopeful trap a chord sequence",
+    "output": "vi IV V I"
+  },
+  {
+    "input": "give me a open minimal trap a pattern",
+    "output": "vi vi I I"
+  },
+  {
+    "input": "show me a uplifting melty rnb a sequence",
+    "output": "vi I iii IV"
+  },
+  {
+    "input": "show me a rnb a progression with a bright vibe",
+    "output": "I IV ii vi"
+  },
+  {
+    "input": "make a open cinematic pop a progression",
+    "output": "I vi I V"
+  },
+  {
+    "input": "bounce trap a progression",
+    "output": "vi V vi V"
+  },
+  {
+    "input": "i want a uplifting wistful pop a chord sequence",
+    "output": "I IV ii V"
+  },
+  {
+    "input": "major key pop a loop",
+    "output": "IV I vi V"
+  },
+  {
+    "input": "show me a dark romantic rnb a loop",
+    "output": "v i III VII"
+  },
+  {
+    "input": "can i get a moody drill trap a loop",
+    "output": "i iidim v i"
+  },
+  {
+    "input": "create a sad dreamy pop a progression",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "serious trap a progression",
+    "output": "i iidim v VI"
+  },
+  {
+    "input": "generate a emotional sultry rnb a loop",
+    "output": "i v i iv"
+  },
+  {
+    "input": "draft a rnb a chord sequence with a major feel",
+    "output": "vi iii IV I"
+  },
+  {
+    "input": "soulful rnb a pattern",
+    "output": "iv i VI III"
+  },
+  {
+    "input": "hopeful pop a sequence",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "melancholic pop a 4-bar loop",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "draft a trap a chord progression that sounds happy",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "draft a trap some chords with a dark vibe",
+    "output": "i v iv iv"
+  },
+  {
+    "input": "melancholic rnb a chord sequence",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "sunny pop some chords",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "i need a trap some chords with a atmospheric vibe",
+    "output": "vi IV V I"
+  },
+  {
+    "input": "generate a melancholic anthemic pop a progression",
+    "output": "VII III VI i"
+  },
+  {
+    "input": "produce a rnb a loop that sounds sad",
+    "output": "III VII VI i"
+  },
+  {
+    "input": "show me a positive dreamy pop a loop",
+    "output": "IV V iii vi"
+  },
+  {
+    "input": "produce a trap a loop with a major feel",
+    "output": "I I V vi"
+  },
+  {
+    "input": "show me a rnb some chords that sounds happy",
+    "output": "vi ii IV I"
+  },
+  {
+    "input": "give me a rnb a chord progression with a melty vibe",
+    "output": "vi I iii IV"
+  },
+  {
+    "input": "moody rnb a progression",
+    "output": "i v i iv"
+  },
+  {
+    "input": "show me a serious wavy rnb a chord progression",
+    "output": "VII v i III"
+  },
+  {
+    "input": "i need a uplifting bright rnb a sequence",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "give me a pop a chord progression that sounds happy",
+    "output": "I vi I V"
+  },
+  {
+    "input": "major key trap a 4-bar loop",
+    "output": "I ii viidim V"
+  },
+  {
+    "input": "create a trap a pattern with a confident vibe",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "can i get a rnb a chord sequence in a minor key",
+    "output": "VI iv III i"
+  },
+  {
+    "input": "open trap a progression",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "minor key pop a progression",
+    "output": "v i VII iv"
+  },
+  {
+    "input": "emotional pop a chord sequence",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "major key rnb a chord progression",
+    "output": "V iii I IV"
+  },
+  {
+    "input": "i need a trap a chord progression with a drill vibe",
+    "output": "i iidim v i"
+  },
+  {
+    "input": "create a trap a chord progression with a dissonant vibe",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "draft a rnb a pattern with a smooth vibe",
+    "output": "i iv VII III"
+  },
+  {
+    "input": "uplifting pop a 4-bar loop",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "positive rnb a sequence",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "warm pop a 4-bar loop",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "i need a pop a chord sequence in a minor key",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "compose a trap a 4-bar loop in a minor key",
+    "output": "VI iv i v"
+  },
+  {
+    "input": "atmospheric trap a chord progression",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "bright rnb a pattern",
+    "output": "vi V IV I"
+  },
+  {
+    "input": "make a menacing dark trap a loop",
+    "output": "i v iv iv"
+  },
+  {
+    "input": "i want a positive bittersweet pop a 4-bar loop",
+    "output": "vi IV I V"
+  },
+  {
+    "input": "bright pop a pattern",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "warm trap some chords",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "make a trap a sequence with a drill vibe",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "draft a pop a pattern with a anthemic vibe",
+    "output": "IV vi I V"
+  },
+  {
+    "input": "show me a serious dark trap a chord sequence",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "create a trap a progression in a major key",
+    "output": "IV I iii vi"
+  },
+  {
+    "input": "can i get a pop a loop in a minor key",
+    "output": "v i VII iv"
+  },
+  {
+    "input": "tense pop a 4-bar loop",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "soulful rnb a chord progression",
+    "output": "vi ii IV I"
+  },
+  {
+    "input": "i need a serious confident trap a progression",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "give me a rnb a progression that sounds sad",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "generate a pop a sequence with a major feel",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "bright pop some chords",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "can i get a rnb a chord progression in a major key",
+    "output": "V iii I IV"
+  },
+  {
+    "input": "sad trap a sequence",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "tense rnb a chord sequence",
+    "output": "VI iv III i"
+  },
+  {
+    "input": "hopeful trap a progression",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "dark trap a pattern",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "warm trap a loop",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "can i get a pop a chord sequence with a wistful vibe",
+    "output": "I IV ii V"
+  },
+  {
+    "input": "produce a trap a 4-bar loop in a major key",
+    "output": "vi IV vi V"
+  },
+  {
+    "input": "make a rnb some chords that sounds happy",
+    "output": "V iii I IV"
+  },
+  {
+    "input": "anthemic pop a 4-bar loop",
+    "output": "i v III VII"
+  },
+  {
+    "input": "give me a open cinematic pop a chord progression",
+    "output": "I vi I V"
+  },
+  {
+    "input": "produce a pop some chords with a anthemic vibe",
+    "output": "VII III VI i"
+  },
+  {
+    "input": "give me a rnb a pattern that sounds happy",
+    "output": "I IV ii vi"
+  },
+  {
+    "input": "generate a pop a sequence with a emotional vibe",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "i need a trap a chord sequence with a foggy vibe",
+    "output": "i v iv iv"
+  },
+  {
+    "input": "warm pop a progression",
+    "output": "I vi IV V"
+  },
+  {
+    "input": "write a rnb some chords with a major feel",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "dark rnb a loop",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "show me a trap a progression that sounds sad",
+    "output": "i v iv iv"
+  },
+  {
+    "input": "give me a serious sultry rnb a chord progression",
+    "output": "i v i iv"
+  },
+  {
+    "input": "give me a pop a 4-bar loop that sounds happy",
+    "output": "IV V iii vi"
+  },
+  {
+    "input": "generate a pop a progression with a fresh vibe",
+    "output": "I vi IV V"
+  },
+  {
+    "input": "midnight rnb a progression",
+    "output": "vi V IV V"
+  },
+  {
+    "input": "happy rnb a chord progression",
+    "output": "V iii I IV"
+  },
+  {
+    "input": "happy pop a loop",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "tense trap a sequence",
+    "output": "VII VI i i"
+  },
+  {
+    "input": "draft a rnb some chords in a minor key",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "i need a trap a sequence with a minor feel",
+    "output": "i VII iv iv"
+  },
+  {
+    "input": "hypnotic trap some chords",
+    "output": "VII VI i i"
+  },
+  {
+    "input": "draft a trap a progression that sounds sad",
+    "output": "i VII v v"
+  },
+  {
+    "input": "serious trap some chords",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "write a rnb a loop that sounds sad",
+    "output": "i iv VII III"
+  },
+  {
+    "input": "ascending rnb a pattern",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "romantic rnb a pattern",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "positive rnb some chords",
+    "output": "vi I V I"
+  },
+  {
+    "input": "produce a rnb a pattern that sounds sad",
+    "output": "v VII III i"
+  },
+  {
+    "input": "tense trap some chords",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "generate a pop a progression with a major feel",
+    "output": "V vi IV I"
+  },
+  {
+    "input": "menacing rnb a loop",
+    "output": "III VII VI i"
+  },
+  {
+    "input": "i want a rnb a loop with a neo-soul vibe",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "dark rnb a 4-bar loop",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "hopeful pop a progression",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "draft a trap a loop with a brooding vibe",
+    "output": "ii V IV I"
+  },
+  {
+    "input": "show me a trap a loop that sounds sad",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "can i get a rnb a progression that sounds sad",
+    "output": "v iv i III"
+  },
+  {
+    "input": "can i get a happy hard trap a chord progression",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "can i get a pop a pattern in a major key",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "show me a happy floating rnb a pattern",
+    "output": "iii I IV ii"
+  },
+  {
+    "input": "can i get a happy lifted rnb a pattern",
+    "output": "ii V I vi"
+  },
+  {
+    "input": "i want a menacing melancholy rnb a 4-bar loop",
+    "output": "v iv i III"
+  },
+  {
+    "input": "i want a happy smooth rnb a chord sequence",
+    "output": "vi iii IV I"
+  },
+  {
+    "input": "write a rnb a progression with a sensual vibe",
+    "output": "v VII III i"
+  },
+  {
+    "input": "draft a rnb a 4-bar loop with a wavy vibe",
+    "output": "VII v i III"
+  },
+  {
+    "input": "i want a pop a chord sequence with a elegant vibe",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "write a trap a loop with a menacing vibe",
+    "output": "i i v VI"
+  },
+  {
+    "input": "i want a trap some chords in a major key",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "create a minor key dark trap a sequence",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "write a rnb a chord sequence with a tension vibe",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "can i get a rnb some chords with a ascending vibe",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "menacing pop a progression",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "dark pop some chords",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "give me a trap a 4-bar loop with a drill vibe",
+    "output": "i iidim v i"
+  },
+  {
+    "input": "generate a pop a chord sequence with a cinematic vibe",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "i want a rnb a loop with a major feel",
+    "output": "vi V IV V"
+  },
+  {
+    "input": "open pop a chord sequence",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "show me a pop a chord sequence with a dreamy vibe",
+    "output": "V iii vi IV"
+  },
+  {
+    "input": "i want a trap a progression that sounds sad",
+    "output": "i iidim v i"
+  },
+  {
+    "input": "emotional rnb a sequence",
+    "output": "III VII VI i"
+  },
+  {
+    "input": "i need a moody haunted trap a pattern",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "moody pop a 4-bar loop",
+    "output": "iv VI III VII"
+  },
+  {
+    "input": "generate a sunny dreamy rnb a sequence",
+    "output": "vi V IV I"
+  },
+  {
+    "input": "melancholic trap a progression",
+    "output": "VI VII i v"
+  },
+  {
+    "input": "emotional pop a loop",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "romantic pop a chord progression",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "produce a trap a loop with a minor feel",
+    "output": "i VII v v"
+  },
+  {
+    "input": "write a trap a pattern with a major feel",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "draft a positive bounce trap a chord sequence",
+    "output": "vi V vi V"
+  },
+  {
+    "input": "i want a rnb a sequence in a minor key",
+    "output": "i iv VII III"
+  },
+  {
+    "input": "ascending rnb a 4-bar loop",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "write a pop a chord progression with a wholesome vibe",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "write a trap some chords with a melodic vibe",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "give me a pop a progression with a anthemic vibe",
+    "output": "v i VII iv"
+  },
+  {
+    "input": "i want a rnb a sequence in a minor key",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "create a dark dance pop some chords",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "give me a trap a chord progression with a drill vibe",
+    "output": "i iidim v i"
+  },
+  {
+    "input": "i need a rnb a loop in a major key",
+    "output": "vi V IV V"
+  },
+  {
+    "input": "i want a trap a loop with a atmospheric vibe",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "i need a trap a chord progression with a urban vibe",
+    "output": "vi IV vi V"
+  },
+  {
+    "input": "write a rnb a chord progression with a minor feel",
+    "output": "iv i VI III"
+  },
+  {
+    "input": "melancholic pop a loop",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "give me a rnb a pattern with a sultry vibe",
+    "output": "i v i iv"
+  },
+  {
+    "input": "produce a rnb some chords with a romantic vibe",
+    "output": "I V IV ii"
+  },
+  {
+    "input": "uplifting trap some chords",
+    "output": "ii V IV I"
+  },
+  {
+    "input": "give me a rnb a pattern with a sensual vibe",
+    "output": "IV iii vi ii"
+  },
+  {
+    "input": "draft a bright mystery pop a 4-bar loop",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "uplifting rnb a loop",
+    "output": "vi V IV V"
+  },
+  {
+    "input": "i need a trap some chords that sounds sad",
+    "output": "i VI VII i"
+  },
+  {
+    "input": "compose a pop a chord sequence with a cinematic vibe",
+    "output": "III iv i v"
+  },
+  {
+    "input": "dark pop a loop",
+    "output": "v i VII iv"
+  },
+  {
+    "input": "tense trap a progression",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "make a pop a 4-bar loop with a dance vibe",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "produce a dark tension rnb a pattern",
+    "output": "v iv i III"
+  },
+  {
+    "input": "moody rnb a pattern",
+    "output": "i v i iv"
+  },
+  {
+    "input": "tense rnb a 4-bar loop",
+    "output": "i v i iv"
+  },
+  {
+    "input": "produce a trap a chord progression with a hard vibe",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "draft a minor key bittersweet pop some chords",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "write a melancholic sultry rnb a chord progression",
+    "output": "i v i iv"
+  },
+  {
+    "input": "produce a rnb some chords that sounds happy",
+    "output": "I V IV ii"
+  },
+  {
+    "input": "write a rnb a sequence with a major feel",
+    "output": "vi I V I"
+  },
+  {
+    "input": "i want a pop a chord progression with a cinematic vibe",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "show me a rnb a 4-bar loop with a sensual vibe",
+    "output": "v VII III i"
+  },
+  {
+    "input": "tense rnb a chord sequence",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "i need a happy neo-soul rnb a loop",
+    "output": "I V vi iii"
+  },
+  {
+    "input": "moody trap some chords",
+    "output": "i i v VI"
+  },
+  {
+    "input": "make a pop a progression that sounds happy",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "can i get a warm melodic trap a loop",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "anthemic pop some chords",
+    "output": "v i VII iv"
+  },
+  {
+    "input": "can i get a trap a loop in a minor key",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "draft a dark tension rnb a loop",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "confident trap some chords",
+    "output": "VI VII i v"
+  },
+  {
+    "input": "luxurious rnb a pattern",
+    "output": "III VII VI i"
+  },
+  {
+    "input": "produce a rnb a chord sequence with a soulful vibe",
+    "output": "iv i VI III"
+  },
+  {
+    "input": "hopeful rnb a chord sequence",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "uplifting pop a 4-bar loop",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "produce a rnb a sequence with a romantic vibe",
+    "output": "v i III VII"
+  },
+  {
+    "input": "compose a serious haunted trap a loop",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "draft a rnb a 4-bar loop with a minor feel",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "compose a trap some chords that sounds happy",
+    "output": "vi V vi V"
+  },
+  {
+    "input": "draft a pop a progression that sounds happy",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "make a trap some chords in a major key",
+    "output": "I IV vi V"
+  },
+  {
+    "input": "produce a sad brooding trap some chords",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "give me a pop a 4-bar loop with a emotional vibe",
+    "output": "IV I vi V"
+  },
+  {
+    "input": "write a sunny ruthless trap a pattern",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "give me a trap some chords with a melodic vibe",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "make a menacing neo-soul rnb a progression",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "i need a trap some chords with a atmospheric vibe",
+    "output": "i VI VII i"
+  },
+  {
+    "input": "generate a rnb a chord sequence with a soulful vibe",
+    "output": "vi ii IV I"
+  },
+  {
+    "input": "sad trap a chord progression",
+    "output": "i VI i VI"
+  },
+  {
+    "input": "i want a trap a loop in a major key",
+    "output": "vi vi ii V"
+  },
+  {
+    "input": "draft a pop a pattern with a dance vibe",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "minor key pop some chords",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "can i get a rnb a chord progression that sounds happy",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "compose a rnb some chords with a major feel",
+    "output": "vi V IV V"
+  },
+  {
+    "input": "compose a uplifting melodic trap some chords",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "generate a rnb a pattern with a major feel",
+    "output": "I V IV ii"
+  },
+  {
+    "input": "i need a rnb a loop with a neo-soul vibe",
+    "output": "I V vi iii"
+  },
+  {
+    "input": "menacing trap a chord sequence",
+    "output": "i VII v v"
+  },
+  {
+    "input": "produce a rnb a loop with a soulful vibe",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "neo-soul rnb a progression",
+    "output": "iv i VII VI"
+  },
+  {
+    "input": "can i get a bright ruthless trap a chord progression",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "write a pop a loop with a chill vibe",
+    "output": "V vi IV I"
+  },
+  {
+    "input": "produce a menacing bittersweet pop a chord progression",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "write a rnb a progression in a minor key",
+    "output": "v VII III i"
+  },
+  {
+    "input": "show me a hopeful emotional pop a progression",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "show me a dark aggressive trap a 4-bar loop",
+    "output": "i VII v v"
+  },
+  {
+    "input": "minor key rnb a chord sequence",
+    "output": "iv i VII VI"
+  },
+  {
+    "input": "uplifting pop a chord sequence",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "write a moody uplifting pop a 4-bar loop",
+    "output": "iv VI III VII"
+  },
+  {
+    "input": "make a pop a progression with a cinematic vibe",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "tense rnb a chord progression",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "compose a hopeful fresh pop some chords",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "uplifting pop a 4-bar loop",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "i need a rnb a 4-bar loop with a major feel",
+    "output": "vi I iii IV"
+  },
+  {
+    "input": "compose a trap a 4-bar loop with a ruthless vibe",
+    "output": "I IV vi V"
+  },
+  {
+    "input": "give me a open elegant pop a chord progression",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "show me a rnb a 4-bar loop with a smooth vibe",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "warm pop a sequence",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "give me a menacing cinematic pop a progression",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "write a pop a sequence that sounds sad",
+    "output": "i v iv VI"
+  },
+  {
+    "input": "can i get a happy soulful rnb a 4-bar loop",
+    "output": "vi ii IV I"
+  },
+  {
+    "input": "give me a pop some chords in a major key",
+    "output": "IV vi I V"
+  },
+  {
+    "input": "melancholic rnb a 4-bar loop",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "emotional rnb some chords",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "show me a trap a chord progression that sounds happy",
+    "output": "I iii vi IV"
+  },
+  {
+    "input": "i want a trap some chords with a ruthless vibe",
+    "output": "I IV vi V"
+  },
+  {
+    "input": "give me a major key dark trap some chords",
+    "output": "I ii viidim V"
+  },
+  {
+    "input": "can i get a pop a pattern with a minor feel",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "i want a rnb a pattern with a warm vibe",
+    "output": "I IV ii vi"
+  },
+  {
+    "input": "can i get a menacing anthemic pop a 4-bar loop",
+    "output": "i v III VII"
+  },
+  {
+    "input": "show me a uplifting soulful rnb a chord sequence",
+    "output": "vi ii IV I"
+  },
+  {
+    "input": "produce a pop a loop with a cinematic vibe",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "make a rnb a sequence that sounds sad",
+    "output": "i III VI VII"
+  },
+  {
+    "input": "i need a trap a loop with a urban vibe",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "give me a hopeful minimal trap a progression",
+    "output": "vi vi I I"
+  },
+  {
+    "input": "compose a pop a sequence with a bittersweet vibe",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "draft a pop a progression with a mystery vibe",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "give me a pop a loop that sounds sad",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "generate a trap a pattern with a hard vibe",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "write a hopeful relentless trap a sequence",
+    "output": "IV I iii vi"
+  },
+  {
+    "input": "give me a pop a 4-bar loop with a major feel",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "create a trap a chord progression with a minor feel",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "produce a pop a 4-bar loop with a uplifting vibe",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "dark trap a sequence",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "write a bright wholesome pop a chord progression",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "can i get a pop a sequence with a minor feel",
+    "output": "iv VI III VII"
+  },
+  {
+    "input": "produce a pop a chord progression with a major feel",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "moody trap some chords",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "create a pop some chords with a dance vibe",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "compose a trap a chord progression in a major key",
+    "output": "I IV vi V"
+  },
+  {
+    "input": "serious pop a chord sequence",
+    "output": "v i VII iv"
+  },
+  {
+    "input": "create a trap a chord sequence in a minor key",
+    "output": "VII VI i i"
+  },
+  {
+    "input": "can i get a open romantic rnb a chord sequence",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "bounce trap a chord progression",
+    "output": "VII i v iv"
+  },
+  {
+    "input": "melancholic pop a chord sequence",
+    "output": "iv VI III VII"
+  },
+  {
+    "input": "show me a rnb a sequence in a minor key",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "draft a menacing floating trap a loop",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "smooth rnb a pattern",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "give me a serious anthemic pop a chord sequence",
+    "output": "v i VII iv"
+  },
+  {
+    "input": "sunny trap a progression",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "draft a pop a pattern with a moody vibe",
+    "output": "iv i VI v"
+  },
+  {
+    "input": "generate a rnb a pattern in a major key",
+    "output": "vi ii IV I"
+  },
+  {
+    "input": "write a trap a chord progression that sounds happy",
+    "output": "vi vi I I"
+  },
+  {
+    "input": "dark pop a 4-bar loop",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "draft a sunny brooding trap a sequence",
+    "output": "I I V vi"
+  },
+  {
+    "input": "draft a rnb a loop with a floating vibe",
+    "output": "iv i VII VI"
+  },
+  {
+    "input": "create a rnb a 4-bar loop in a minor key",
+    "output": "iv i VII VI"
+  },
+  {
+    "input": "i need a trap a pattern in a major key",
+    "output": "vi IV vi V"
+  },
+  {
+    "input": "write a tense emotional pop a 4-bar loop",
+    "output": "iv i VI v"
+  },
+  {
+    "input": "show me a rnb some chords with a romantic vibe",
+    "output": "v i III VII"
+  },
+  {
+    "input": "i need a trap a progression with a confident vibe",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "make a trap some chords with a dark vibe",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "i need a pop some chords in a major key",
+    "output": "ii vi IV I"
+  },
+  {
+    "input": "create a rnb a loop with a bright vibe",
+    "output": "i III VI VII"
+  },
+  {
+    "input": "happy pop a chord progression",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "ethereal rnb some chords",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "can i get a rnb a progression that sounds happy",
+    "output": "I IV V vi"
+  },
+  {
+    "input": "i need a menacing confident trap a chord sequence",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "draft a trap a chord progression in a minor key",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "give me a rnb a chord progression in a minor key",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "create a trap a sequence that sounds sad",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "can i get a trap a loop with a minor feel",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "warm pop a chord progression",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "show me a trap a chord sequence in a major key",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "create a trap some chords with a brooding vibe",
+    "output": "I I V vi"
+  },
+  {
+    "input": "hopeful rnb a progression",
+    "output": "I IV ii vi"
+  },
+  {
+    "input": "can i get a moody wavy rnb a sequence",
+    "output": "VII v i III"
+  },
+  {
+    "input": "warm trap a chord progression",
+    "output": "I vi I vi"
+  },
+  {
+    "input": "give me a pop a chord progression that sounds sad",
+    "output": "VI v III i"
+  },
+  {
+    "input": "show me a pop a pattern that sounds sad",
+    "output": "VII III VI i"
+  },
+  {
+    "input": "produce a positive melodic trap a chord progression",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "give me a rnb a sequence in a minor key",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "deep rnb a sequence",
+    "output": "I iii vi V"
+  },
+  {
+    "input": "uplifting trap a chord sequence",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "give me a open midnight rnb a progression",
+    "output": "vi V IV V"
+  },
+  {
+    "input": "generate a rnb a chord sequence with a minor feel",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "make a pop a pattern with a anthemic vibe",
+    "output": "i v III VII"
+  },
+  {
+    "input": "give me a rnb some chords with a major feel",
+    "output": "I iii vi V"
+  },
+  {
+    "input": "i need a moody foggy trap a chord sequence",
+    "output": "i v iv iv"
+  },
+  {
+    "input": "give me a bright uplifting pop a loop",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "positive trap a chord sequence",
+    "output": "ii V IV I"
+  },
+  {
+    "input": "create a rnb a sequence with a lifted vibe",
+    "output": "ii V I vi"
+  },
+  {
+    "input": "i need a rnb some chords with a romantic vibe",
+    "output": "v i III VII"
+  },
+  {
+    "input": "produce a trap a 4-bar loop with a ruthless vibe",
+    "output": "I IV vi V"
+  },
+  {
+    "input": "i need a trap a loop with a minor feel",
+    "output": "i VI VII i"
+  },
+  {
+    "input": "show me a pop some chords that sounds happy",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "compose a rnb a loop in a major key",
+    "output": "IV ii I V"
+  },
+  {
+    "input": "positive pop a loop",
+    "output": "I vi I V"
+  },
+  {
+    "input": "i need a moody smooth rnb a sequence",
+    "output": "i iv VII III"
+  },
+  {
+    "input": "aggressive trap a chord progression",
+    "output": "i VII v v"
+  },
+  {
+    "input": "i want a trap a pattern with a minimal vibe",
+    "output": "VII VI i i"
+  },
+  {
+    "input": "i want a positive romantic pop a sequence",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "i want a trap some chords with a dark vibe",
+    "output": "vi vi ii V"
+  },
+  {
+    "input": "happy rnb a sequence",
+    "output": "IV ii I V"
+  },
+  {
+    "input": "i need a sad fresh pop some chords",
+    "output": "VII v i iv"
+  },
+  {
+    "input": "i want a rnb some chords with a sensual vibe",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "brooding trap some chords",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "compose a rnb a sequence in a major key",
+    "output": "I V IV ii"
+  },
+  {
+    "input": "i need a moody emotional pop a progression",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "i want a trap a 4-bar loop with a relentless vibe",
+    "output": "IV I iii vi"
+  },
+  {
+    "input": "draft a dark dissonant trap a chord progression",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "write a pop some chords with a minor feel",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "positive trap a progression",
+    "output": "I ii viidim V"
+  },
+  {
+    "input": "can i get a positive neo-soul rnb a loop",
+    "output": "I V vi iii"
+  },
+  {
+    "input": "produce a positive laid-back pop a chord progression",
+    "output": "V I vi iii"
+  },
+  {
+    "input": "hopeful rnb a loop",
+    "output": "vi V IV I"
+  },
+  {
+    "input": "draft a moody fresh pop a progression",
+    "output": "VII v i iv"
+  },
+  {
+    "input": "can i get a pop a chord sequence with a emotional vibe",
+    "output": "ii vi IV I"
+  },
+  {
+    "input": "haunted trap a chord progression",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "write a melancholic sultry rnb a chord sequence",
+    "output": "i v i iv"
+  },
+  {
+    "input": "generate a hopeful relentless trap a chord progression",
+    "output": "I vi I vi"
+  },
+  {
+    "input": "i need a trap a sequence with a bounce vibe",
+    "output": "I iii vi IV"
+  },
+  {
+    "input": "draft a trap a progression in a minor key",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "i need a trap a pattern with a major feel",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "emotional pop some chords",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "make a pop a 4-bar loop with a wholesome vibe",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "show me a trap a chord progression with a dark vibe",
+    "output": "vi vi ii V"
+  },
+  {
+    "input": "give me a uplifting uplifting pop some chords",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "smooth rnb a chord sequence",
+    "output": "i iv VII III"
+  },
+  {
+    "input": "compose a bright melty rnb a chord progression",
+    "output": "vi I iii IV"
+  },
+  {
+    "input": "draft a rnb some chords that sounds happy",
+    "output": "vi V IV V"
+  },
+  {
+    "input": "produce a rnb a pattern with a warm vibe",
+    "output": "I vi IV ii"
+  },
+  {
+    "input": "show me a pop a pattern with a romantic vibe",
+    "output": "V vi IV I"
+  },
+  {
+    "input": "give me a trap some chords in a major key",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "i need a pop a pattern with a major feel",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "positive trap a progression",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "positive pop a 4-bar loop",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "open pop a sequence",
+    "output": "V I vi iii"
+  },
+  {
+    "input": "generate a trap some chords with a brooding vibe",
+    "output": "I I V vi"
+  },
+  {
+    "input": "show me a pop a chord progression with a fresh vibe",
+    "output": "VII v i iv"
+  },
+  {
+    "input": "write a rnb a loop with a smooth vibe",
+    "output": "i iv VII III"
+  },
+  {
+    "input": "give me a bright relentless trap a chord sequence",
+    "output": "IV I iii vi"
+  },
+  {
+    "input": "create a pop a 4-bar loop with a romantic vibe",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "generate a rnb a loop in a major key",
+    "output": "I V vi iii"
+  },
+  {
+    "input": "generate a trap a chord sequence with a minor feel",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "produce a rnb a sequence with a deep vibe",
+    "output": "I iii vi V"
+  },
+  {
+    "input": "menacing rnb a 4-bar loop",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "moody rnb a loop",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "can i get a pop a chord sequence with a minor feel",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "emotional pop a 4-bar loop",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "write a melancholic cinematic pop some chords",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "show me a serious floating trap a loop",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "show me a rnb a chord progression with a major feel",
+    "output": "vi iii IV I"
+  },
+  {
+    "input": "draft a pop a loop with a fresh vibe",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "produce a moody dissonant trap a 4-bar loop",
+    "output": "VI iv i v"
+  },
+  {
+    "input": "uplifting pop a chord sequence",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "give me a minor key sensual rnb a chord sequence",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "make a melancholic moody pop a chord progression",
+    "output": "i v iv VI"
+  },
+  {
+    "input": "generate a sunny melodic trap a sequence",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "write a pop some chords in a major key",
+    "output": "IV I vi V"
+  },
+  {
+    "input": "open trap a loop",
+    "output": "vi V vi V"
+  },
+  {
+    "input": "i want a rnb a pattern with a ethereal vibe",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "compose a rnb a 4-bar loop in a major key",
+    "output": "I iii vi V"
+  },
+  {
+    "input": "generate a rnb a chord sequence with a minor feel",
+    "output": "v iv i III"
+  },
+  {
+    "input": "compose a hopeful fresh pop a loop",
+    "output": "iii vi IV V"
+  },
+  {
+    "input": "compose a rnb a pattern with a major feel",
+    "output": "IV ii I V"
+  },
+  {
+    "input": "create a moody floating rnb a 4-bar loop",
+    "output": "iv i VII VI"
+  },
+  {
+    "input": "write a pop a loop with a cinematic vibe",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "draft a uplifting romantic rnb a sequence",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "minor key trap a pattern",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "major key pop a 4-bar loop",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "dark rnb a 4-bar loop",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "compose a major key atmospheric trap a progression",
+    "output": "IV vi V I"
+  },
+  {
+    "input": "warm trap a progression",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "produce a positive romantic rnb a pattern",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "compose a trap some chords with a melodic vibe",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "melancholic rnb a loop",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "write a rnb a sequence with a flowy vibe",
+    "output": "IV ii I V"
+  },
+  {
+    "input": "i want a trap some chords in a minor key",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "show me a uplifting elegant pop a 4-bar loop",
+    "output": "ii IV I V"
+  },
+  {
+    "input": "happy trap a chord progression",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "create a trap a chord progression in a minor key",
+    "output": "i v iv iv"
+  },
+  {
+    "input": "compose a trap a chord progression with a aggressive vibe",
+    "output": "i VII iv iv"
+  },
+  {
+    "input": "open trap a progression",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "make a pop a chord progression with a anthemic vibe",
+    "output": "v i VII iv"
+  },
+  {
+    "input": "emotional pop a sequence",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "write a trap a loop with a major feel",
+    "output": "ii V IV I"
+  },
+  {
+    "input": "compose a open hard trap a 4-bar loop",
+    "output": "vi IV I I"
+  },
+  {
+    "input": "sunny pop a pattern",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "compose a pop a chord sequence with a mystery vibe",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "open trap a chord progression",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "produce a happy wistful pop some chords",
+    "output": "I IV ii V"
+  },
+  {
+    "input": "i want a melancholic soulful rnb a chord progression",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "moody trap a 4-bar loop",
+    "output": "i VII v v"
+  },
+  {
+    "input": "write a pop a pattern with a emotional vibe",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "compose a emotional emotional pop some chords",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "can i get a trap a loop with a confident vibe",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "give me a rnb a sequence that sounds happy",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "give me a moody smooth rnb a progression",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "cinematic pop a loop",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "compose a trap a progression with a minor feel",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "compose a rnb a progression with a romantic vibe",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "give me a hopeful minimal trap a progression",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "mystery pop a progression",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "i want a trap a pattern with a minimal vibe",
+    "output": "i VI i VI"
+  },
+  {
+    "input": "minimal trap a pattern",
+    "output": "i VI i VI"
+  },
+  {
+    "input": "soulful rnb a 4-bar loop",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "atmospheric trap a progression",
+    "output": "vi IV V I"
+  },
+  {
+    "input": "draft a trap a sequence with a brooding vibe",
+    "output": "I I V vi"
+  },
+  {
+    "input": "compose a pop a sequence with a major feel",
+    "output": "I IV ii V"
+  },
+  {
+    "input": "compose a pop a 4-bar loop with a major feel",
+    "output": "V iii vi IV"
+  },
+  {
+    "input": "moody rnb a loop",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "produce a pop a chord sequence that sounds happy",
+    "output": "V vi IV I"
+  },
+  {
+    "input": "moody pop a loop",
+    "output": "VII iv i v"
+  },
+  {
+    "input": "show me a trap a chord progression with a floating vibe",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "show me a melancholic melty rnb a loop",
+    "output": "III VI iv i"
+  },
+  {
+    "input": "make a pop a sequence with a emotional vibe",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "generate a tense ascending rnb a progression",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "i need a happy romantic rnb some chords",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "produce a uplifting romantic pop a chord sequence",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "make a hopeful bright rnb a 4-bar loop",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "melty rnb a chord sequence",
+    "output": "III VI iv i"
+  },
+  {
+    "input": "create a trap a pattern with a minor feel",
+    "output": "i III VII iv"
+  },
+  {
+    "input": "happy rnb a pattern",
+    "output": "vi ii IV I"
+  },
+  {
+    "input": "atmospheric trap some chords",
+    "output": "vi IV V I"
+  },
+  {
+    "input": "draft a rnb a pattern that sounds sad",
+    "output": "i iv VII III"
+  },
+  {
+    "input": "uplifting pop a pattern",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "write a pop a progression in a major key",
+    "output": "IV vi I V"
+  },
+  {
+    "input": "sunny rnb a sequence",
+    "output": "iii I IV ii"
+  },
+  {
+    "input": "major key trap a pattern",
+    "output": "IV vi V I"
+  },
+  {
+    "input": "make a trap a sequence that sounds sad",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "i need a trap some chords with a dissonant vibe",
+    "output": "VI iv i v"
+  },
+  {
+    "input": "i want a trap a sequence in a major key",
+    "output": "V I vi IV"
+  },
+  {
+    "input": "write a dark atmospheric trap a pattern",
+    "output": "i VI VII i"
+  },
+  {
+    "input": "i need a bright indie pop some chords",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "can i get a trap a sequence with a haunted vibe",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "romantic rnb a loop",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "dark trap a chord sequence",
+    "output": "i VII v v"
+  },
+  {
+    "input": "create a trap a chord progression with a melodic vibe",
+    "output": "vi IV iii V"
+  },
+  {
+    "input": "i want a positive bounce trap a progression",
+    "output": "vi V vi V"
+  },
+  {
+    "input": "show me a trap a sequence with a menacing vibe",
+    "output": "i i v VI"
+  },
+  {
+    "input": "i want a dark soulful rnb a sequence",
+    "output": "VII VI iv i"
+  },
+  {
+    "input": "can i get a trap a 4-bar loop with a atmospheric vibe",
+    "output": "vi IV V I"
+  },
+  {
+    "input": "write a pop a chord sequence that sounds sad",
+    "output": "v i VII iv"
+  },
+  {
+    "input": "generate a rnb a loop with a romantic vibe",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "write a hopeful bounce trap some chords",
+    "output": "vi V vi V"
+  },
+  {
+    "input": "i need a dark minimal trap a pattern",
+    "output": "i VI i VI"
+  },
+  {
+    "input": "compose a trap a pattern with a brooding vibe",
+    "output": "I I V vi"
+  },
+  {
+    "input": "uplifting trap a loop",
+    "output": "vi vi ii V"
+  },
+  {
+    "input": "create a pop a loop that sounds happy",
+    "output": "I vi IV V"
+  },
+  {
+    "input": "write a pop a progression in a minor key",
+    "output": "VII iv i v"
+  },
+  {
+    "input": "give me a menacing ethereal rnb a sequence",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "sad trap a sequence",
+    "output": "i iidim III i"
+  },
+  {
+    "input": "sunny pop a sequence",
+    "output": "IV I vi V"
+  },
+  {
+    "input": "generate a rnb a sequence with a minor feel",
+    "output": "VII v i III"
+  },
+  {
+    "input": "give me a pop some chords with a major feel",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "draft a warm dreamy rnb a sequence",
+    "output": "vi V IV I"
+  },
+  {
+    "input": "compose a pop a chord sequence with a radio-friendly vibe",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "major key trap a chord sequence",
+    "output": "I IV vi V"
+  },
+  {
+    "input": "compose a pop a sequence that sounds happy",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "can i get a pop some chords in a minor key",
+    "output": "iv VI III VII"
+  },
+  {
+    "input": "create a sunny brooding trap a progression",
+    "output": "ii V IV I"
+  },
+  {
+    "input": "produce a pop a progression with a emotional vibe",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "melancholic trap a 4-bar loop",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "can i get a happy minimal trap a loop",
+    "output": "vi vi I I"
+  },
+  {
+    "input": "menacing pop some chords",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "can i get a pop a 4-bar loop with a major feel",
+    "output": "I vi IV V"
+  },
+  {
+    "input": "make a trap a progression with a relentless vibe",
+    "output": "I vi I vi"
+  },
+  {
+    "input": "create a pop a loop with a moody vibe",
+    "output": "i v iv VI"
+  },
+  {
+    "input": "draft a rnb a sequence with a minor feel",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "draft a rnb a 4-bar loop with a sensual vibe",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "show me a pop a chord sequence with a chill vibe",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "create a sunny romantic pop a pattern",
+    "output": "I V vi IV"
+  },
+  {
+    "input": "warm rnb a sequence",
+    "output": "vi I V I"
+  },
+  {
+    "input": "sad pop a loop",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "create a pop some chords with a emotional vibe",
+    "output": "ii vi IV I"
+  },
+  {
+    "input": "compose a open flowy rnb a progression",
+    "output": "vi I V I"
+  },
+  {
+    "input": "write a trap a pattern with a atmospheric vibe",
+    "output": "i VI VII i"
+  },
+  {
+    "input": "bounce trap a chord progression",
+    "output": "vi V vi V"
+  },
+  {
+    "input": "compose a rnb a progression with a warm vibe",
+    "output": "I vi IV ii"
+  },
+  {
+    "input": "can i get a pop a sequence with a cinematic vibe",
+    "output": "III iv i v"
+  },
+  {
+    "input": "create a major key floating rnb a chord sequence",
+    "output": "I IV V vi"
+  },
+  {
+    "input": "make a rnb a chord progression with a dreamy vibe",
+    "output": "I IV ii vi"
+  },
+  {
+    "input": "draft a trap a loop with a relentless vibe",
+    "output": "I vi I vi"
+  },
+  {
+    "input": "i want a pop some chords that sounds sad",
+    "output": "iv i VI v"
+  },
+  {
+    "input": "melancholic pop some chords",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "draft a rnb a 4-bar loop that sounds happy",
+    "output": "vi I iii IV"
+  },
+  {
+    "input": "generate a pop some chords in a minor key",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "i need a major key confident trap a chord sequence",
+    "output": "V I vi IV"
+  },
+  {
+    "input": "give me a trap some chords in a minor key",
+    "output": "i iv i VI"
+  },
+  {
+    "input": "compose a rnb some chords that sounds happy",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "i want a rnb a 4-bar loop with a soulful vibe",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "i want a rnb a chord sequence with a romantic vibe",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "tense trap a loop",
+    "output": "i VII iv iv"
+  },
+  {
+    "input": "write a trap a 4-bar loop in a minor key",
+    "output": "VI VII i v"
+  },
+  {
+    "input": "draft a hopeful minimal trap a chord progression",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "show me a rnb a progression with a flowy vibe",
+    "output": "vi I V I"
+  },
+  {
+    "input": "draft a rnb a sequence that sounds sad",
+    "output": "VI iv III i"
+  },
+  {
+    "input": "compose a rnb a pattern with a flowy vibe",
+    "output": "IV ii I V"
+  },
+  {
+    "input": "compose a hopeful dreamy rnb a chord sequence",
+    "output": "vi V IV I"
+  },
+  {
+    "input": "minor key rnb a progression",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "show me a pop a pattern with a moody vibe",
+    "output": "i v iv VI"
+  },
+  {
+    "input": "i want a pop a pattern that sounds sad",
+    "output": "i v iv VI"
+  },
+  {
+    "input": "can i get a open bright rnb a chord progression",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "open pop a progression",
+    "output": "IV vi I V"
+  },
+  {
+    "input": "generate a trap a chord progression that sounds sad",
+    "output": "i iidim VII i"
+  },
+  {
+    "input": "make a pop a loop with a moody vibe",
+    "output": "VII iv i v"
+  },
+  {
+    "input": "create a major key deep rnb a chord progression",
+    "output": "I iii vi V"
+  },
+  {
+    "input": "i want a moody bittersweet pop a chord sequence",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "show me a melancholic cinematic pop a sequence",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "menacing rnb some chords",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "uplifting rnb a pattern",
+    "output": "I IV ii vi"
+  },
+  {
+    "input": "write a hopeful brooding trap a pattern",
+    "output": "ii V IV I"
+  },
+  {
+    "input": "neo-soul rnb a loop",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "create a rnb a loop in a major key",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "produce a pop a 4-bar loop with a bittersweet vibe",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "minor key trap a chord sequence",
+    "output": "VI i v VII"
+  },
+  {
+    "input": "show me a pop a pattern with a anthemic vibe",
+    "output": "VII III VI i"
+  },
+  {
+    "input": "deep rnb a progression",
+    "output": "iv i VI III"
+  },
+  {
+    "input": "generate a uplifting ruthless trap a 4-bar loop",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "soulful rnb a chord sequence",
+    "output": "iv i VI III"
+  },
+  {
+    "input": "i need a sunny midnight rnb a pattern",
+    "output": "vi V IV V"
+  },
+  {
+    "input": "drill trap a chord sequence",
+    "output": "i iidim v VI"
+  },
+  {
+    "input": "major key pop some chords",
+    "output": "IV vi I V"
+  },
+  {
+    "input": "write a melancholic epic pop a progression",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "generate a rnb a loop with a sensual vibe",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "create a rnb a chord progression with a minor feel",
+    "output": "i III VI VII"
+  },
+  {
+    "input": "dark pop some chords",
+    "output": "i i iv VI"
+  },
+  {
+    "input": "i need a rnb a loop with a soulful vibe",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "bright rnb a progression",
+    "output": "i III VI VII"
+  },
+  {
+    "input": "draft a pop a chord sequence with a major feel",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "write a dark emotional pop a 4-bar loop",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "serious pop a chord progression",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "serious trap a sequence",
+    "output": "i VI i VI"
+  },
+  {
+    "input": "give me a trap a pattern that sounds happy",
+    "output": "vi vi I I"
+  },
+  {
+    "input": "draft a trap a chord sequence in a major key",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "moody pop a loop",
+    "output": "iv i VI v"
+  },
+  {
+    "input": "create a rnb a chord sequence with a wavy vibe",
+    "output": "VII v i III"
+  },
+  {
+    "input": "warm trap a loop",
+    "output": "vi IV V I"
+  },
+  {
+    "input": "draft a pop some chords with a minor feel",
+    "output": "VI III iv i"
+  },
+  {
+    "input": "menacing pop a sequence",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "write a melancholic melancholy rnb a sequence",
+    "output": "v iv i III"
+  },
+  {
+    "input": "serious rnb a pattern",
+    "output": "i VII v VI"
+  },
+  {
+    "input": "can i get a trap a loop with a ruthless vibe",
+    "output": "IV I V vi"
+  },
+  {
+    "input": "can i get a tense smooth rnb a 4-bar loop",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "bright rnb some chords",
+    "output": "I IV ii vi"
+  },
+  {
+    "input": "show me a rnb a progression that sounds sad",
+    "output": "III VII VI i"
+  },
+  {
+    "input": "draft a pop a pattern with a minor feel",
+    "output": "VII v i VI"
+  },
+  {
+    "input": "draft a pop a sequence with a uplifting vibe",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "lifted rnb a progression",
+    "output": "ii V I vi"
+  },
+  {
+    "input": "minor key trap a pattern",
+    "output": "v VI VII i"
+  },
+  {
+    "input": "write a pop a chord sequence with a epic vibe",
+    "output": "VII iv VI i"
+  },
+  {
+    "input": "can i get a rnb a sequence with a warm vibe",
+    "output": "I IV ii vi"
+  },
+  {
+    "input": "major key rnb a progression",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "give me a rnb a loop with a luxurious vibe",
+    "output": "III VII VI i"
+  },
+  {
+    "input": "create a trap a sequence with a major feel",
+    "output": "IV vi V I"
+  },
+  {
+    "input": "write a pop a sequence with a major feel",
+    "output": "V vi IV I"
+  },
+  {
+    "input": "show me a pop a pattern with a dreamy vibe",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "melancholic rnb a chord sequence",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "produce a sunny emotional pop a loop",
+    "output": "I iii IV vi"
+  },
+  {
+    "input": "major key rnb a 4-bar loop",
+    "output": "I vi ii V"
+  },
+  {
+    "input": "produce a rnb a chord sequence that sounds sad",
+    "output": "i VII VI v"
+  },
+  {
+    "input": "draft a pop some chords with a chill vibe",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "make a rnb a sequence with a dreamy vibe",
+    "output": "VI iv III i"
+  },
+  {
+    "input": "melancholic rnb a 4-bar loop",
+    "output": "VI iv III i"
+  },
+  {
+    "input": "serious trap a loop",
+    "output": "i VII iv VI"
+  },
+  {
+    "input": "uplifting rnb a pattern",
+    "output": "vi iii V iii"
+  },
+  {
+    "input": "create a rnb a chord progression with a major feel",
+    "output": "I V IV ii"
+  },
+  {
+    "input": "i want a pop a pattern that sounds sad",
+    "output": "VII III VI i"
+  },
+  {
+    "input": "i need a trap a pattern with a atmospheric vibe",
+    "output": "ii vi IV IV"
+  },
+  {
+    "input": "i want a trap a chord progression that sounds happy",
+    "output": "I iii vi IV"
+  },
+  {
+    "input": "happy trap a chord progression",
+    "output": "I vi I vi"
+  },
+  {
+    "input": "draft a rnb a loop in a minor key",
+    "output": "i v i iv"
+  },
+  {
+    "input": "major key rnb a sequence",
+    "output": "vi iii IV I"
+  },
+  {
+    "input": "write a trap a sequence with a minimal vibe",
+    "output": "IV V I vi"
+  },
+  {
+    "input": "generate a trap a loop with a menacing vibe",
+    "output": "i i v VI"
+  },
+  {
+    "input": "make a trap a pattern that sounds sad",
+    "output": "i v iv iv"
+  },
+  {
+    "input": "compose a major key brooding trap a 4-bar loop",
+    "output": "I I V vi"
+  },
+  {
+    "input": "draft a rnb a pattern with a smooth vibe",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "write a bright nostalgic rnb a sequence",
+    "output": "V iii I IV"
+  },
+  {
+    "input": "i want a emotional moody pop some chords",
+    "output": "iv i VI v"
+  },
+  {
+    "input": "create a trap some chords that sounds sad",
+    "output": "i i v VI"
+  },
+  {
+    "input": "write a open romantic rnb a sequence",
+    "output": "I V IV ii"
+  },
+  {
+    "input": "i need a pop a sequence with a emotional vibe",
+    "output": "IV I vi V"
+  },
+  {
+    "input": "uplifting rnb a chord progression",
+    "output": "I IV V vi"
+  },
+  {
+    "input": "moody pop a sequence",
+    "output": "VII iv i v"
+  },
+  {
+    "input": "draft a pop some chords with a major feel",
+    "output": "iii I IV vi"
+  },
+  {
+    "input": "compose a warm indie pop a 4-bar loop",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "generate a trap a chord progression with a drill vibe",
+    "output": "VI v i VII"
+  },
+  {
+    "input": "draft a trap a sequence in a major key",
+    "output": "I ii viidim V"
+  },
+  {
+    "input": "create a sad emotional pop some chords",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "produce a serious chill pop a progression",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "show me a emotional ethereal rnb a sequence",
+    "output": "VI III VII iv"
+  },
+  {
+    "input": "write a pop a chord progression with a minor feel",
+    "output": "iv i VI v"
+  },
+  {
+    "input": "give me a uplifting melodic trap a progression",
+    "output": "iii IV I V"
+  },
+  {
+    "input": "generate a open brooding trap a chord sequence",
+    "output": "ii V IV I"
+  },
+  {
+    "input": "melancholic rnb a chord sequence",
+    "output": "i v i iv"
+  },
+  {
+    "input": "i want a tense atmospheric trap a progression",
+    "output": "i VI VII i"
+  },
+  {
+    "input": "sensual rnb a progression",
+    "output": "VI VII i i"
+  },
+  {
+    "input": "can i get a trap a progression in a minor key",
+    "output": "i VI VII i"
+  },
+  {
+    "input": "i need a rnb some chords with a major feel",
+    "output": "ii V iii vi"
+  },
+  {
+    "input": "make a rnb a loop with a minor feel",
+    "output": "i III VI VII"
+  },
+  {
+    "input": "draft a pop a pattern with a cinematic vibe",
+    "output": "iv VI v i"
+  },
+  {
+    "input": "create a minor key minimal trap a loop",
+    "output": "i VI i VI"
+  },
+  {
+    "input": "i need a pop a 4-bar loop with a emotional vibe",
+    "output": "i VI III VII"
+  },
+  {
+    "input": "give me a rnb a 4-bar loop with a major feel",
+    "output": "I IV V vi"
+  },
+  {
+    "input": "major key trap a progression",
+    "output": "IV vi V I"
+  },
+  {
+    "input": "write a trap a loop with a ruthless vibe",
+    "output": "I IV vi V"
+  },
+  {
+    "input": "warm rnb some chords",
+    "output": "iv i VI III"
+  },
+  {
+    "input": "can i get a rnb a sequence with a smooth vibe",
+    "output": "i VI iv VII"
+  },
+  {
+    "input": "create a rnb a chord sequence that sounds sad",
+    "output": "i VII III VI"
+  },
+  {
+    "input": "create a pop a 4-bar loop with a uplifting vibe",
+    "output": "I iii IV V"
+  },
+  {
+    "input": "tense pop some chords",
+    "output": "VII v i iv"
+  },
+  {
+    "input": "bright rnb a progression",
+    "output": "IV iii vi ii"
+  },
+  {
+    "input": "can i get a pop a sequence that sounds sad",
+    "output": "VII v i iv"
+  },
+  {
+    "input": "generate a pop a chord progression with a minor feel",
+    "output": "i v III VII"
+  },
+  {
+    "input": "compose a pop some chords with a wholesome vibe",
+    "output": "I V ii IV"
+  },
+  {
+    "input": "compose a happy fresh pop a chord sequence",
+    "output": "I vi IV V"
+  },
+  {
+    "input": "produce a minor key wavy rnb some chords",
+    "output": "VII v i III"
+  },
+  {
+    "input": "give me a serious romantic pop some chords",
+    "output": "VI v III i"
+  },
+  {
+    "input": "i want a pop a 4-bar loop with a major feel",
+    "output": "vi I V IV"
+  },
+  {
+    "input": "i want a rnb a sequence with a smooth vibe",
+    "output": "i VI iv VII"
+  }
+]
