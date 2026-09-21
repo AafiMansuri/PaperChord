@@ -6,17 +6,23 @@ An AI-powered chord progression generator that uses fine-tuned T5-small to gener
 
 PaperChord is a full-stack application that combines NLP and music theory:
 
-1. **Backend (FastAPI)**: Hosts the fine-tuned T5 model and provides REST API endpoints
-2. **Frontend (Next.js)**: Modern web interface for generating and previewing chord progressions
-3. **Training Pipeline**: Scripts for synthetic data generation and model fine-tuning
+1. **Theory engine (`paperchord_core`)**: Chord vocabulary, transposition, note spelling, voicing, and MIDI writing — shared by the backend and the training scripts
+2. **Backend (FastAPI)**: Hosts the fine-tuned T5 model and provides REST API endpoints
+3. **Frontend (Next.js)**: Web interface for generating and previewing progressions
+4. **Training Pipeline**: Scripts for synthetic data generation and model fine-tuning
 
 ### Workflow
 
 1. User provides a text description (e.g., "dark moody trap progression")
-2. T5 model generates Roman numeral chord progression (e.g., "i iv i VI")
-3. Music theory module transposes to requested key and scale
-4. MIDI generator creates 3 variations with different playing styles
-5. User can preview and download MIDI files
+2. T5 model generates a key-agnostic Roman numeral progression (e.g., `i7 iv7 VImaj7 v7`)
+3. Theory engine transposes it into the requested key and spells the chords
+4. Voicing picks an octave placement so adjacent chords stay close together
+5. MIDI generator renders 3 variations in the chosen playing style
+6. User previews them in the browser and downloads the MIDI
+
+Steps 2 and 3 are deliberately separate: the model learns harmonic *function*
+while the engine guarantees musical correctness. The model never emits a wrong
+note, because it never emits notes at all — only degrees and qualities.
 
 ## Screenshots
 
@@ -32,10 +38,18 @@ PaperChord is a full-stack application that combines NLP and music theory:
 
 ```
 PaperChord/
-├── backend/          # FastAPI server with fine-tuned model
+├── paperchord_core/  # Shared music theory engine (chord vocabulary,
+│                     #   transposition, note spelling, voicing, MIDI)
+├── backend/          # FastAPI server with the fine-tuned model
 ├── frontend/         # Next.js web application
-└── training/         # Model training and data generation scripts
+├── training/         # Data generation, fine-tuning, evaluation
+├── scripts/          # Utilities (audition.py renders sample MIDI)
+└── tests/            # Tests for paperchord_core
 ```
+
+`paperchord_core` is imported by both the backend and the training scripts, so
+chord symbols mean exactly the same thing during data generation and at
+inference time. It is installed with `pip install -e .` from the repo root.
 
 ## Setup
 
@@ -48,15 +62,24 @@ PaperChord/
 ### Backend Setup
 
 ```bash
+# 1. Install the shared theory engine (from the repo root, not backend/)
+#    Both the backend and the training scripts import this.
+pip install -e .
+
+# 2. Install the backend's own dependencies
 cd backend
 pip install -r requirements.txt
 
 # The model should be in backend/model/t5-chord-generator/
-# If not, you'll need to train it first (see Training section)
+# If not, download it or train it (see Model Setup below)
 
-# Run the server
+# 3. Run the server -- must be from backend/, the model path is relative
 uvicorn app.main:app --reload --port 8000
 ```
+
+Step 1 is required. `paperchord_core` is a local package declared in the root
+`pyproject.toml`; without the editable install the backend raises
+`ModuleNotFoundError: No module named 'paperchord_core'`.
 
 ### Frontend Setup
 
@@ -93,29 +116,36 @@ See the [Training Setup](#training-setup) section below for instructions on trai
 **Note**: Training requires a GPU with CUDA support. Training typically takes 30 minutes depending on your GPU.
 
 ```bash
+# Install the shared theory engine first, from the repo root
+pip install -e .
+
 cd training
 pip install -r requirements.txt
 
-# Step 1: Generate synthetic dataset
-# This creates training/validation data from genre patterns
+# Step 1: Generate the synthetic dataset from the genre patterns.
+#         Writes to training/data_generation/datasets/v3/
 python data_generation/generate_data_v3.py
 
-# Step 2: Train the model
-# This will save checkpoints in training/chord-models/t5-chord-generator-v3.1/
+# Step 2: Fine-tune T5-small
 python train_model.py
 
-# Step 3: Evaluate the model (optional)
+# Step 3: Evaluate (optional)
 python evaluate_model.py
 
-# Step 4: Copy the trained model to backend
+# Step 4: Copy the trained model into the backend
 # Windows PowerShell:
-xcopy /E /I training\chord-models\t5-chord-generator-v3.1 backend\model\t5-chord-generator
+xcopy /E /I training\chord-models\t5-chord-generator backend\model\t5-chord-generator
 
 # Linux/Mac:
-cp -r training/chord-models/t5-chord-generator-v3.1/* ../backend/model/t5-chord-generator/
+cp -r training/chord-models/t5-chord-generator/* ../backend/model/t5-chord-generator/
 ```
 
-**Note**: The training script automatically saves the best model based on validation loss. Make sure to copy the final model (not checkpoint folders) to the backend directory.
+**Note**: the training script saves the best model by validation loss. Copy the
+final model directory, not the intermediate `checkpoint-*` folders.
+
+**Known limitation**: dataset generation is not seeded, so each run produces a
+different set of prompts and a different train/validation split. Two training
+runs are therefore not directly comparable.
 
 ## API Endpoints
 
@@ -139,8 +169,8 @@ Generate chord progressions from a text prompt.
   "variations": [
     {
       "id": 0,
-      "roman": "i iv i VI",
-      "chords": ["Cm", "Fm", "Cm", "Ab"],
+      "roman": "i9 iv7 VImaj7 v7",
+      "chords": ["Cm9", "Fm7", "Abmaj7", "Gm7"],
       "midi_filename": "gen_0_abc123.mid",
       "style": "block"
     }
@@ -158,11 +188,14 @@ Health check endpoint.
 
 ## Features
 
-- **Multiple Styles**: Block chords, strum, pulse, rhythmic patterns
-- **Smart Voice Leading**: Automatic octave adjustment for smooth transitions
-- **Key Transposition**: Generate progressions in any key (major/minor)
-- **Real-time Preview**: Play MIDI files directly in the browser
-- **Multiple Variations**: Get 3 different progressions per request
+- **Extended harmony**: 7ths, 9ths, 6ths, suspensions, and borrowed chords — not just triads
+- **Correct note spelling**: Chord names follow the key signature (`C minor` gives `Eb`, not `D#`)
+- **Multiple Styles**: Block chords, strum, pulse, and two rhythmic patterns
+- **Voice leading**: Octave placement keeps adjacent chords close, anchored so no key starts in the wrong register
+- **Key Transposition**: Any of the 12 roots, major or minor — verified across all 24 combinations
+- **Genre-aware tempo**: MIDI files carry a tempo rather than defaulting to 120 BPM
+- **Real-time Preview**: Play MIDI directly in the browser
+- **Multiple Variations**: 3 different progressions per request
 
 ## Dataset Versions
 
@@ -186,14 +219,45 @@ The project includes multiple dataset versions showing the evolution of the data
 - **Characteristics**: Refined prompt templates, better genre-mood alignment, 100 prompts per pattern, cleaner data structure
 - **Purpose**: Final dataset used for training the model
 
+## Chord Vocabulary
+
+Progressions are generated as key-agnostic Roman numerals, then transposed into
+whatever key the user picks. The vocabulary covers **42 symbols** — 25 usable in
+major, 23 in minor, six shared between them.
+
+| Group | Major | Minor |
+|---|---|---|
+| Triads | `I ii iii IV V vi viidim` | `i iidim III iv v VI VII` |
+| Sevenths | `Imaj7 ii7 IVmaj7 V7 vi7` | `i7 iim7b5 IIImaj7 iv7 v7 VImaj7 VII7` |
+| Ninths | `Imaj9 IVmaj9 vi9 V9` | `i9 iv9 VImaj9` |
+| Suspensions | `Isus4 Isus2 Vsus4` | `Isus4 Isus2 Vsus4` |
+| Added / sixth | `Iadd9 IVadd9 I6` | `i6` |
+| Non-diatonic | `iv bVI bVII` (borrowed) | `V V7` (harmonic minor) |
+
+Two deliberate inclusions worth noting. `V` and `V7` in a minor key require the
+raised seventh from harmonic minor — without them the `V7 → i` cadence, the most
+common ending in minor-key music, is unreachable. And minor `iv`, `bVI`, `bVII`
+in a major key are borrowed from the parallel minor; they carry much of the
+emotional weight in pop and R&B.
+
+The engine renders faithfully whatever symbol it is given; a per-mode whitelist
+decides what may be given. That separation is what allows non-diatonic chords
+without loosening correctness elsewhere.
+
+Transposition is verified across all 24 key/mode combinations, and note spelling
+follows the key signature — `C minor` renders `Eb`, not `D#`.
+
 ## Model Details
 
 - **Base Model**: T5-small
 - **Task**: Text-to-chord-progression generation
-- **Input Format**: "generate chord progression: {user prompt}"
-- **Output Format**: Space-separated Roman numerals (e.g., "i iv i VI")
-- **Training Data**: Synthetic dataset with genre-specific patterns (trap, pop, R&B)
-- **Training**: Users must train the model themselves using the provided scripts (requires GPU) or download the pre-trained model from Google Drive
+- **Input Format**: `"generate chord progression: {user prompt}"`
+- **Output Format**: Space-separated Roman numerals, e.g. `i7 iv7 VImaj7 v7`.
+  The backend also accepts an optional leading mode token (`<minor> i9 iv7 ...`)
+  for a future retrained model; the current model does not emit one, so mode
+  comes from the request's `key_type`.
+- **Training Data**: Synthetic dataset built from genre-specific patterns (trap, pop, R&B)
+- **Weights**: train them yourself with the scripts above (GPU recommended), or download the pre-trained model from the Google Drive link in Model Setup
 
 ## Technologies
 

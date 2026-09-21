@@ -100,3 +100,10 @@ tmp/
 temp/
 *.tmp
 
+# Local tooling scratch
+.superpowers/
+
+# Manual audition renders
+audition_out/
+
+docs/

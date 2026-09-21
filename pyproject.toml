@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paperchord-core"
+version = "0.1.0"
+description = "Shared music theory and MIDI rendering engine for PaperChord"
+requires-python = ">=3.10"
+dependencies = ["mido"]
+
+[tool.setuptools]
+packages = ["paperchord_core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

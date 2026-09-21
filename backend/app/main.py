@@ -7,14 +7,21 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
-from .music_theory_rules import transpose_progression
-from .midi_generator import create_midi_file
+from paperchord_core.chord_vocab import MODE_TOKENS
+from paperchord_core.midi_render import render
+from paperchord_core.transpose import chord_name, realize_progression
+from paperchord_core.types import Mode
 
 app = FastAPI()
 
 MODEL_DIR = os.path.join("model", "t5-chord-generator")
 MIDI_DIR = "generated_midi"
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
+
+NOTE_NAME_TO_PC = {
+    "C": 0, "C#": 1, "D": 2, "D#": 3, "E": 4, "F": 5,
+    "F#": 6, "G": 7, "G#": 8, "A": 9, "A#": 10, "B": 11,
+}
 
 os.makedirs(MIDI_DIR, exist_ok=True)
 print(f"Loading model on {DEVICE}...")
@@ -42,6 +49,7 @@ class GenerationRequest(BaseModel):
     key_root: str
     key_type: str
     style: str = "block"
+    bpm: int = 120
 
 
 def cleanup_old_midi_files():
@@ -70,8 +78,7 @@ async def generate_progression(req: GenerationRequest):
 
     try:
         cleanup_old_midi_files()
-        
-        full_key_name = f"{req.key_root} {req.key_type}"
+
         input_text = f"generate chord progression: {req.key_type} key {req.prompt}"
 
         input_ids = tokenizer(
@@ -100,23 +107,32 @@ async def generate_progression(req: GenerationRequest):
                 roman_progression = tokenizer.decode(seq_ids, skip_special_tokens=True)
                 roman_list = roman_progression.split()
 
+                # Strip a leading mode token if the model emitted one.
+                if roman_list and roman_list[0] in MODE_TOKENS:
+                    mode = Mode.MAJOR if roman_list[0] == MODE_TOKENS[0] else Mode.MINOR
+                    roman_list = roman_list[1:]
+                else:
+                    mode = Mode.MAJOR if req.key_type == "major" else Mode.MINOR
+
                 if len(roman_list) != 4:
                     continue
 
-                full_key_name = f"{req.key_root} {req.key_type}"
-                chord_names = transpose_progression(roman_list, full_key_name)
+                key_root_pc = NOTE_NAME_TO_PC[req.key_root]
+                chords = realize_progression(roman_list, key_root_pc, mode)
+                chord_names = [chord_name(c, key_root_pc, mode) for c in chords]
+
                 output_filename = f"gen_{len(variations)}_{os.urandom(4).hex()}.mid"
                 midi_path = os.path.join(MIDI_DIR, output_filename)
-                create_midi_file(chord_names, midi_path, style=req.style)
-                
+                render(chords, midi_path, style=req.style, bpm=req.bpm)
+
                 variations.append({
                     "id": len(variations),
-                    "roman": roman_progression,
+                    "roman": " ".join(roman_list),
                     "chords": chord_names,
                     "midi_filename": output_filename,
                     "style": req.style
                 })
-                
+
             except Exception as e:
                 print(f"⚠️ Variation candidate failed: {e}")
                 continue

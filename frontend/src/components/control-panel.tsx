@@ -10,7 +10,7 @@ import { Select } from "@/components/ui/select"
 const KEY_ROOTS = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]
 const SCALES = ["Major", "Minor"]
 const STYLES = [
-    { label: "Basic", value: "basic" },
+    { label: "Basic", value: "block" },
     { label: "Strum", value: "strum" },
     { label: "Rhythmic Pop 1", value: "rhythmic_1" },
     { label: "Rhythmic Pop 2", value: "rhythmic_2" },
@@ -31,7 +31,7 @@ export function ControlPanel({ onGenerate, isLoading }: ControlPanelProps) {
   const [prompt, setPrompt] = useState("")
   const [keyRoot, setKeyRoot] = useState("C")
   const [scale, setScale] = useState("Minor")
-  const [style, setStyle] = useState("Ambient")
+  const [style, setStyle] = useState("block")
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
